@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+    
+    <url>
+      <loc>https://nos.nl/livestream/2642903-nos-radio-1-journaal</loc>
+      <video:video>
+        <video:thumbnail_loc>https://static.nos.nl/img/nos/nos-social-2026.png</video:thumbnail_loc>
+        <video:title>NOS Radio 1 Journaal</video:title>
+        <video:description>Je wordt bijgepraat over het nieuws van dit moment en de grote nieuwsverhalen van de dag. Met context, duiding, reacties en analyses.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-08T15:00:00.000Z</video:publication_date>
+        <video:tag>NOS Radio 1 Journaal</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2642904-nos-journaal-van-20-uur</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/4/B/U/Y/G/G/eDVZPmZz5B7aBGrTyrXqC4qKQspjFG7W3oBVay1/0x645x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>NOS Journaal van 20 uur</video:title>
+        <video:description>Of kijk in deze stream losse onderwerpen terug via de knop ‘momenten’. De hele uitzending terugkijken kan ook op NPO Start.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-08T18:50:00.000Z</video:publication_date>
+        <video:tag>NPO 1</video:tag><video:tag>Acht uur Journaal</video:tag><video:tag>20.00 journaal</video:tag><video:tag>NOS Journaal van 20 uur</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/nieuwsuur/livestream/2642901-nieuwsuur-over-nieuwe-afd-premier-saksen-anhalt</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/G/C/J/8/d/aD9Uk5VZRegXegUg2eqsK5xDVvuBH224nTXHKRB/0x0x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Nieuwsuur over nieuwe AfD-premier Saksen-Anhalt</video:title>
+        <video:description>Kijk Nieuwsuur online</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-08T20:55:00.000Z</video:publication_date>
+        <video:tag>stream</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638297-marathonschaatsen-vier-van-noord-holland-1</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/1/2/8/h/S/z/RtEpJAccrWv2h2DGeSqewfesgu3pCz5zcxJBNJq/0x73x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Marathonschaatsen: Vier van Noord-Holland #1</video:title>
+        <video:description>Kijk hier live naar de eerste wedstrijden van de Vier van Noord-Holland. Het commentaar is van Thijs Niet. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-10T18:00:00.000Z</video:publication_date>
+        <video:tag>marathonschaatsen</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2630066-schaatsen-wereldbeker-stavanger</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/3/4/y/C/P/a/DdGEUk7UneK4kEj5vW12cJydyDdaffh2DMQYPMg/8x206x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Schaatsen: wereldbeker Stavanger</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker schaatsen in Stavanger.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-11T15:45:00.000Z</video:publication_date>
+        <video:tag>schaatsen</video:tag><video:tag>Wereldbeker</video:tag><video:tag>Stavanger</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2634790-loting-wk-voetbal-2027</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/1/2/8/8/j/o/9k2qRKXENMDpDmMvyNQAia8AUtopQbFETPhkahj/0x208x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Loting WK voetbal 2027</video:title>
+        <video:description>Kijk hier live naar de loting van het WK voetbal 2027 in Brazilië. Het commentaar is van Jan-Vincent van Zuiden. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-11T16:30:00.000Z</video:publication_date>
+        <video:tag>WK voetbal</video:tag><video:tag>2027</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638298-marathonschaatsen-vier-van-noord-holland-2</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/1/2/8/h/S/z/RtEpJAccrWv2h2DGeSqewfesgu3pCz5zcxJBNJq/0x73x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Marathonschaatsen: Vier van Noord-Holland #2</video:title>
+        <video:description>Kijk hier live naar de tweede wedstrijd van de Vier van Noord-Holland. Het commentaar is van Thijs Niet. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-11T18:00:00.000Z</video:publication_date>
+        <video:tag>marathonschaatsen</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2642681-nk-tennis-rolstoelfinales</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/5/2/Q/r/P/a/yi24hvq1eJj7b66w1Vc8dkzURAHbP8eFT4neUdn/0x208x4000x2250-1280x720.jpg</video:thumbnail_loc>
+        <video:title>NK tennis: rolstoelfinales</video:title>
+        <video:description>Kijk hier live naar de rolstoelfinales op de NK tennis in Amstelveen. Het commentaar is van Edwin Peek. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-12T09:00:00.000Z</video:publication_date>
+        <video:tag>rolstoeltennis</video:tag><video:tag>finale</video:tag><video:tag>stream</video:tag><video:tag>NK</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2630067-schaatsen-wereldbeker-stavanger</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/3/4/y/C/P/a/DdGEUk7UneK4kEj5vW12cJydyDdaffh2DMQYPMg/8x206x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Schaatsen: wereldbeker Stavanger</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker schaatsen in Stavanger. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-12T13:05:00.000Z</video:publication_date>
+        <video:tag>schaatsen</video:tag><video:tag>Wereldbeker</video:tag><video:tag>Stavanger</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638299-marathonschaatsen-vier-van-noord-holland-3</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/1/2/8/h/S/z/RtEpJAccrWv2h2DGeSqewfesgu3pCz5zcxJBNJq/0x73x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Marathonschaatsen: Vier van Noord-Holland #3</video:title>
+        <video:description>Kijk hier live naar de eerste wedstrijden van de Vier van Noord-Holland. Het commentaar is van Herbert Dijkstra. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-12T18:00:00.000Z</video:publication_date>
+        <video:tag>marathonschaatsen</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2642683-3x3-world-tour-finals-amsterdam-cibona-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/7/D/q/N/8/i/6GAi8WVxmVNL4Sbc1odPA96udtmHgtZBAjNepWB/111x169x3392x1908-1280x720.jpg</video:thumbnail_loc>
+        <video:title>3x3 World Tour Finals: Amsterdam - Cibona (m)</video:title>
+        <video:description>Kijk hier live mee naar de 3x3 World Tour Finales tussen Amsterdam en Cibona. Het commentaar is van Ronald van Dam.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-12T19:00:00.000Z</video:publication_date>
+        <video:tag>World Tour</video:tag><video:tag>3x3basketbal</video:tag><video:tag>team amsterdam</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2642687-3x3-world-tour-finals-amsterdam-antwerpen-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/7/D/q/N/8/i/6GAi8WVxmVNL4Sbc1odPA96udtmHgtZBAjNepWB/111x169x3392x1908-1280x720.jpg</video:thumbnail_loc>
+        <video:title>3x3 World Tour Finals: Amsterdam - Antwerpen (m)</video:title>
+        <video:description>Kijk hier live mee naar de 3x3 World Tour Finales tussen Amsterdam en Antwerpen. Het commentaar is van Ronald van Dam.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-12T20:55:00.000Z</video:publication_date>
+        <video:tag>3x3 basketbal</video:tag><video:tag>Basketbal</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638685-ek-cross</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/3/6/Z/p/b/i/7kEscVeWUdddREnSwLAsWhYFVDbXtr7iSUcpTdr/7x388x3824x2151-1280x720.webp</video:thumbnail_loc>
+        <video:title>EK cross</video:title>
+        <video:description>Kijk hier live naar de Europese kampioenschappen cross in Belgrado, Servië. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-13T11:30:00.000Z</video:publication_date>
+        <video:tag>cross</video:tag><video:tag>veldlopen</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2629110-veldrijden-wereldbeker-glasgow-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/9/B/T/n/T/gwJDHw5q9XhvuKxUAMyFXWnodo7KT5nQvygSRN3/4x175x2992x1683-1280x720.jpg</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Glasgow (v)</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker veldrijden in Glasgow.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-13T12:40:00.000Z</video:publication_date>
+        <video:tag>Glasgow</video:tag><video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2642841-nk-tennis-finale-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/3/C/T/2/h/G/a4C3PqQmcgkbFExrupFDqb4ctrSNaYh9z3Zq6zu/0x96x4000x2250-1280x720.jpg</video:thumbnail_loc>
+        <video:title>NK tennis: finale (v)</video:title>
+        <video:description>Kijk hier live naar de finale van de NK tennis. Het commentaar is van Jan Roelfs. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-13T13:00:00.000Z</video:publication_date>
+        <video:tag>NK tennis</video:tag><video:tag>finale</video:tag><video:tag>stream</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2630068-schaatsen-wereldbeker-stavanger</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/3/4/y/C/P/a/DdGEUk7UneK4kEj5vW12cJydyDdaffh2DMQYPMg/8x206x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Schaatsen: wereldbeker Stavanger</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker schaatsen in Stavanger.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-13T13:35:00.000Z</video:publication_date>
+        <video:tag>schaatsen</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2629109-veldrijden-wereldbeker-glasgow-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/5/E/n/v/P/4/N6FPyRyx1hq7vaFyk3sWyYdg3z4FWZKdCPN7imi/203x209x2688x1512-1280x720.jpg</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Glasgow (m)</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker veldrijden in Glasgow. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-13T14:10:00.000Z</video:publication_date>
+        <video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2642682-nk-tennis-finale-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/H/g/1/N/m/PNT3iDvkiewb1e3fJQVjePinHLHxK6ZZKPgZnew/256x58x3216x1809-1280x720.jpg</video:thumbnail_loc>
+        <video:title>NK tennis: finale (m)</video:title>
+        <video:description>Kijk hier live naar de finale van de NK tennis bij de mannen. Het commentaar is van Jan Roelfs. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-13T15:00:00.000Z</video:publication_date>
+        <video:tag>NK tennis</video:tag><video:tag>stream</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2636898-marathonschaatsen-vier-van-noord-holland-4</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/1/2/8/h/S/z/RtEpJAccrWv2h2DGeSqewfesgu3pCz5zcxJBNJq/0x73x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Marathonschaatsen: Vier van Noord-Holland #4</video:title>
+        <video:description>Kijk hier live naar de finales van de Vier van Noord-Holland. Het commentaar is van Herbert Dijkstra. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-13T17:00:00.000Z</video:publication_date>
+        <video:tag>marathonschaatsen</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638694-hockey-pro-league-nederland-belgie-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/3/f/M/Q/1/suHUJnYzMYXMd9EpHV85egrJiPTVYLC5eXtqoUN/0x292x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - België (v)</video:title>
+        <video:description>Kijk hier live naar het eerste duel in de Hockey Pro League van de Nederlandse vrouwen. België is de tegenstander. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-14T11:00:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag><video:tag>nederland</video:tag><video:tag>België</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638688-hockey-pro-league-nederland-belgie-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/2/j/C/N/Q/Vx9y6demCeUUyRw5AUU3W1gyAD6JvpuoudSooRc/0x135x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - België (m)</video:title>
+        <video:description>Kijk hier live naar het eerste duel in de Hockey Pro League tussen Nederland en België. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-14T13:30:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag><video:tag>hockey</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638695-hockey-pro-league-nederland-spanje-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/3/f/M/Q/1/suHUJnYzMYXMd9EpHV85egrJiPTVYLC5eXtqoUN/0x292x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Spanje (v)</video:title>
+        <video:description>Kijk hier live naar het duel tussen de hockeysters van Nederland en Spanje op de Hockey Pro League. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-16T16:00:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638689-hockey-pro-league-nederland-spanje-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/2/j/C/N/Q/Vx9y6demCeUUyRw5AUU3W1gyAD6JvpuoudSooRc/0x135x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Spanje (m)</video:title>
+        <video:description>Kijk hier live naar het tweede duel van de Nederlandse hockeyers in de Pro League. Tegenstander in Valencia is Spanje. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-16T18:30:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag><video:tag>Spanje</video:tag><video:tag>Oranje</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2630069-sportverkiezing-2026</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/8/6/R/L/S/Ca44WEA9qnpyWHSEAuSfXwP3ksFd6vquho9Hr6c/2x192x3680x2070-1280x720.webp</video:thumbnail_loc>
+        <video:title>Sportverkiezing 2026</video:title>
+        <video:description>Wie wordt er Sportman en Sportvrouw van het Jaar? Kijk hier live mee. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-16T19:30:00.000Z</video:publication_date>
+        <video:tag>TeamNL</video:tag><video:tag>NOC*NSF</video:tag><video:tag>Sportverkiezing</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638121-champions-league-bayern-munchen-fc-barcelona-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/3/4/Q/m/d/p/REN2XihVyG9u3XHXiKmaYJ7DYUk9cakj2BLkiHt/8x66x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Champions League: Bayern München - FC Barcelona (v)</video:title>
+        <video:description>Kijk hier live naar het duel in de Champions League (v) tussen Bayern München en FC Barcelona. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-16T20:00:00.000Z</video:publication_date>
+        <video:tag>FC Barcelona</video:tag><video:tag>Champions League</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638696-hockey-pro-league-nederland-duitsland-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/3/f/M/Q/1/suHUJnYzMYXMd9EpHV85egrJiPTVYLC5eXtqoUN/0x292x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Duitsland (v)</video:title>
+        <video:description>Kijk hier live naar het duel tussen de hockeysters van Nederland en Duitsland op de Hockey Pro League. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-17T12:00:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638690-hockey-pro-league-nederland-duitsland-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/2/j/C/N/Q/Vx9y6demCeUUyRw5AUU3W1gyAD6JvpuoudSooRc/0x135x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Duitsland (m)</video:title>
+        <video:description>Kijk hier live naar het derde duel in de Hockey Pro League van de Nederlandse hockeyers. In Spanje is Duitsland de tegenstander. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-17T14:30:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag><video:tag>hockey</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638691-hockey-pro-league-nederland-belgie-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/2/j/C/N/Q/Vx9y6demCeUUyRw5AUU3W1gyAD6JvpuoudSooRc/0x135x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - België (m)</video:title>
+        <video:description>Kijk hier live naar het vierde duel van de Nederlandse hockeyers in de Hockey Pro League. België is de tegenstander. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-19T11:00:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2629111-veldrijden-wereldbeker-antwerpen-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/6/5/8/c/4/p/FWWfDStiKRnwoQc5M8imymyP2Ym4Ka4PqdKL5Q5/8x203x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Antwerpen (v)</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker veldrijden in Antwerpen.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-19T12:40:00.000Z</video:publication_date>
+        <video:tag>Veldrijden Antwerpen</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638697-hockey-pro-league-nederland-belgie-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/3/f/M/Q/1/suHUJnYzMYXMd9EpHV85egrJiPTVYLC5eXtqoUN/0x292x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - België (v)</video:title>
+        <video:description>Kijk hier live naar het duel tussen de hockeysters van Nederland en België op de Hockey Pro League. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-19T13:30:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag><video:tag>nederland</video:tag><video:tag>België</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2639974-nk-judo</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/7/S/q/3/o/g1JaaUpg27bTv7e1BqUp8wjrUFz4YZt3oc83isM/3x164x2816x1584-1280x720.webp</video:thumbnail_loc>
+        <video:title>NK judo</video:title>
+        <video:description>Kijk hier live naar de finales op de NK judo in Almere. Het commentaar is van Matthijs Weststrate en Henk Grol. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-19T14:00:00.000Z</video:publication_date>
+        <video:tag>Judo</video:tag><video:tag>NK</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2629112-veldrijden-wereldbeker-antwerpen-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/3/H/r/N/V/i/JdK3j1yToyxjwDJWSLoVaCHTqbiHD7eh2EDTquE/8x39x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Antwerpen (m)</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker in Antwerpen. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-19T14:10:00.000Z</video:publication_date>
+        <video:tag>antwerpen</video:tag><video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638996-volleybal-finale-benecup-apollo-8-asterix-beveren-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/1/E/W/E/H/S/KfFAjZbvjCv6vwDZnnzV3A12yTgA5LvJYFngGU3/0x416x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Volleybal: Finale BeneCup Apollo 8 - Asterix Beveren (v)</video:title>
+        <video:description>Kijk hier live naar de finale om de BeneCup tussen Apollo 8 en Asterix Beveren. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-19T17:00:00.000Z</video:publication_date>
+        <video:tag>Volleybal</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2629113-veldrijden-wereldbeker-koksijde-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/5/Q/6/P/n/A1F19LvhXFkVMZ3PaSoHp5kKkUAPFDS3fusW3dV/1x39x2400x1350-1280x720.webp</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Koksijde (v)</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker veldrijden in Koksijde. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-20T12:40:00.000Z</video:publication_date>
+        <video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638997-volleybal-finale-benecup-orion-stars-maaseik-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/3/p/o/7/Q/MTfuKCmbqXgSFbgaAZy77n7BntSvhjziek2srdu/0x129x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Volleybal: Finale BeneCup Orion Stars - Maaseik (m)</video:title>
+        <video:description>Kijk hier live naar de finale van de BeneCup tussen Orion Stars uit Doetinchem en Greenyard Maaseik. Het commentaar is van Maarten Tip. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-20T14:00:00.000Z</video:publication_date>
+        <video:tag>Volleybal</video:tag><video:tag>Orion Stars</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2639975-nk-judo</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/7/S/q/3/o/g1JaaUpg27bTv7e1BqUp8wjrUFz4YZt3oc83isM/3x164x2816x1584-1280x720.webp</video:thumbnail_loc>
+        <video:title>NK judo</video:title>
+        <video:description>Kijk hier live naar de tweede en laatste dag van de NK judo in Almere. Het commentaar is van Matthijs Weststrate en Henk Grol. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-20T14:00:00.000Z</video:publication_date>
+        <video:tag>Nederlandse Kampioenschappen</video:tag><video:tag>Judo</video:tag><video:tag>NK</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2629115-veldrijden-wereldbeker-koksijde-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/5/G/u/Q/H/4/R25Jq2kXjy6TsScgtqpeGcY5Nu23H58JMeL53Zm/0x103x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Koksijde (m)</video:title>
+        <video:description>Kijk hier live mee naar de wereldbeker veldrijden in Koksijde.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-20T14:10:00.000Z</video:publication_date>
+        <video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638698-hockey-pro-league-nederland-spanje-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/3/f/M/Q/1/suHUJnYzMYXMd9EpHV85egrJiPTVYLC5eXtqoUN/0x292x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Spanje (v)</video:title>
+        <video:description>Kijk hier live naar het duel tussen de hockeysters van Nederland en Spanje op de Hockey Pro League. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-20T17:00:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638692-hockey-pro-league-nederland-spanje-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/2/j/C/N/Q/Vx9y6demCeUUyRw5AUU3W1gyAD6JvpuoudSooRc/0x135x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Spanje (m)</video:title>
+        <video:description>Kijk hier live naar het duel tussen de Nederlandse en Spaanse hockeyers in de Hockey Pro League. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-20T19:30:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag><video:tag>hockey</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638699-hockey-pro-league-nederland-duitsland-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/3/f/M/Q/1/suHUJnYzMYXMd9EpHV85egrJiPTVYLC5eXtqoUN/0x292x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Duitsland (v)</video:title>
+        <video:description>Kijk hier live naar het laatste duel van dit jaar in de Hockey Pro League van Oranje. Tegenstander is Duitsland. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-22T08:00:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2638693-hockey-pro-league-nederland-duitsland-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/2/j/C/N/Q/Vx9y6demCeUUyRw5AUU3W1gyAD6JvpuoudSooRc/0x135x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Hockey Pro League: Nederland - Duitsland (m)</video:title>
+        <video:description>Kijk hier naar het laatste duel van de Nederlandse hockeyers in de Pro League tegen Duitsland. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-22T10:30:00.000Z</video:publication_date>
+        <video:tag>Hockey Pro League</video:tag><video:tag>nederland</video:tag><video:tag>Duitsland</video:tag><video:tag>Oranje</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2639976-veldrijden-wereldbeker-gavere-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/5/2/P/E/i/u/CtxgwE7wG8WQ9NLFJzEhrJ2rK7cPMocnJbuiwkq/0x139x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Gavere (v) </video:title>
+        <video:description>Kijk hier live naar de wereldbekerwedstrijd voor de vrouwen in het Belgische Gavere. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-26T12:40:00.000Z</video:publication_date>
+        <video:tag>Wereldbeker</video:tag><video:tag>veldrijden</video:tag><video:tag>Gavere</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2639977-veldrijden-wereldbeker-gavere-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/8/7/E/i/S/ip8FbvQoD17fUB3fZ5rR4bovQYCDSPTsowGVcsh/0x62x4000x2250-1280x720.webp</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Gavere (m)</video:title>
+        <video:description>Kijk hier live naar de wereldbeker veldrijden in het Belgische Gavere. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-26T14:10:00.000Z</video:publication_date>
+        <video:tag>stream</video:tag><video:tag>Wielrennen</video:tag><video:tag>Wereldbeker</video:tag><video:tag>veldrijden</video:tag><video:tag>Gavere</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2631059-schaatsen-ok-nk-sprint-and-allround-heerenveen</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/4/8/D/s/z/g/Kym5iPRjwLCznZkCAdiwCYNDpttexe9tQfiNLik/8x138x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Schaatsen: OK NK sprint &amp; allround Heerenveen</video:title>
+        <video:description>Kijk hier live mee naar de NK sprint &amp; allround in Heerenveen.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-27T09:50:00.000Z</video:publication_date>
+        <video:tag>allround</video:tag><video:tag>schaatsen</video:tag><video:tag>Heerenveen</video:tag><video:tag>NK</video:tag><video:tag>sprint</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2641647-veldrijden-wereldbeker-namen-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/4/o/2/m/c/m/CvzjFA3bDJh7WAwptnXSK1gyHA8j6udnSYrELA/8x4x3984x2241-1280x720.jpg</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Namen (v)</video:title>
+        <video:description>Kijk hier live naar de wereldbeker veldrijden in het Belgische Namen. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-27T12:40:00.000Z</video:publication_date>
+        <video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2641648-veldrijden-wereldbeker-namen-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/8/5/F/G/z/R/xQiYxvWbSXZduEawPtWZyNfqPTGE1PowDPLWfsc/8x148x3984x2241-1280x720.jpg</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Namen (m)</video:title>
+        <video:description>Kijk hier live naar de wereldbeker veldrijden in het Belgische Namen. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-27T14:10:00.000Z</video:publication_date>
+        <video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2631060-schaatsen-ok-nk-sprint-and-allround-heerenveen</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/4/8/D/s/z/g/Kym5iPRjwLCznZkCAdiwCYNDpttexe9tQfiNLik/8x138x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Schaatsen: OK NK sprint &amp; allround Heerenveen</video:title>
+        <video:description>Kijk hier live mee naar de NK sprint &amp; allround in Heerenveen.</video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-28T09:25:00.000Z</video:publication_date>
+        <video:tag>allround</video:tag><video:tag>schaatsen</video:tag><video:tag>Heerenveen</video:tag><video:tag>NK</video:tag><video:tag>sprint</video:tag>
+        false
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2640299-veldrijden-wereldbeker-besancon-v</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/5/E/F/B/o/F/jFE1oedsMdXzYJp9pDH5cX3cUzDNH97ufVt4tq4/0x96x4000x2250-1280x720.jpg</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Besançon (v) </video:title>
+        <video:description>Kijk hier live naar de wereldbeker veldrijden bij de vrouwen in het Franse Besançon. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-29T12:40:00.000Z</video:publication_date>
+        <video:tag>Besançon</video:tag><video:tag>Wereldbeker</video:tag><video:tag>veldrijden</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2640301-veldrijden-wereldbeker-besancon-m</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/2/2/D/D/a/8/P8tKzxv7kojApk38989h7zxMfwvL3dTjKhBWHBP/8x99x3984x2241-1280x720.jpg</video:thumbnail_loc>
+        <video:title>Veldrijden: wereldbeker Besançon (m) </video:title>
+        <video:description>Kijk hier live naar de wereldbeker in het Franse Besançon. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2026-12-29T14:10:00.000Z</video:publication_date>
+        <video:tag>Mathieu van der Poel</video:tag><video:tag>live</video:tag><video:tag>stream</video:tag><video:tag>Wereldbeker</video:tag><video:tag>veldrijden</video:tag><video:tag>Tibor del Grosso</video:tag>
+        <video:restriction relationship="allow">NL AW CW SX BQ</video:restriction>
+      </video:video>
+    </url>
+    
+    <url>
+      <loc>https://nos.nl/livestream/2631205-odido-nk-shorttrack</loc>
+      <video:video>
+        <video:thumbnail_loc>https://images.cdn.nos.nl/5/E/m/a/j/4/9sBxYhqbjr3CjqbgVD1S3sbJrLUAmTrFKHocngH/8x212x3984x2241-1280x720.webp</video:thumbnail_loc>
+        <video:title>Odido NK shorttrack</video:title>
+        <video:description>Kijk hier live naar de eerste dag van de NK shorttrack in Leeuwarden. Het commentaar is van Joris van den Berg. </video:description>
+        
+        <video:live>yes</video:live>
+        <video:publication_date>2027-01-02T13:00:00.000Z</video:publication_date>
+        <video:tag>NK shorttrack</video:tag>
+        false
+      </video:video>
+    </url>
+    
+   </urlset>
+ 

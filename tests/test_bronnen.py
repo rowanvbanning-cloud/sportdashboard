@@ -1,0 +1,76 @@
+"""Parsers op opgeslagen echte data (tests/fixtures, opgehaald op 08-12-2026)."""
+import datetime as dt
+import json
+import unittest
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from sources import nos, padel, tvgids, umb, wnt, ziggogo
+
+F = Path(__file__).parent / "fixtures"
+TZ = ZoneInfo("Europe/Amsterdam")
+
+
+def lees(naam):
+    return (F / naam).read_text(encoding="utf-8")
+
+
+class Bronnen(unittest.TestCase):
+    def test_ziggogo(self):
+        items = ziggogo.parse(json.loads(lees("ziggogo_segment.json")),
+                              {"NL_000231_000000": "Viaplay TV"})
+        self.assertTrue(items)
+        self.assertEqual({i["zender"] for i in items}, {"Viaplay TV"})
+        pl = next(i for i in items if i["sub"] == "Ipswich Town - Newcastle United")
+        self.assertTrue(pl["live"])
+        self.assertEqual(pl["start"].astimezone(TZ).strftime("%H:%M"), "15:55")
+
+    def test_tvgids_zenders_per_kolom(self):
+        items = tvgids.parse(lees("tvgids_12-12-2026_viaplaytv-ziggosport2-npo1.html"),
+                             ["Viaplay TV", "Ziggo Sport 2", "NPO 1"], dt.date(2026, 12, 12), TZ)
+        schaatsen = [i for i in items if "Stavanger" in i["titel"]]
+        self.assertTrue(schaatsen)
+        self.assertTrue(all(i["zender"] == "NPO 1" for i in schaatsen))
+        self.assertEqual(schaatsen[0]["start"].astimezone(TZ).strftime("%H:%M"), "14:05")
+        self.assertTrue(schaatsen[0]["live"])
+
+    def test_tvgids_verkeerde_dag(self):
+        with self.assertRaises(tvgids.VerkeerdeDag):
+            tvgids.parse(lees("tvgids_12-12-2026_viaplaytv-ziggosport2-npo1.html"),
+                         ["Viaplay TV", "Ziggo Sport 2", "NPO 1"], dt.date(2026, 12, 20), TZ)
+
+    def test_nos(self):
+        items = nos.parse(lees("nos_livestreams.xml").encode())
+        st = [i for i in items if i["titel"] == "Schaatsen: wereldbeker Stavanger"]
+        self.assertTrue(st)
+        self.assertEqual(st[0]["start"].tzinfo, dt.timezone.utc)
+        self.assertNotIn("url", st[0])
+
+    def test_padel_dag(self):
+        data = json.loads(lees("padel_mexico_2026-11-28.json"))["data"]
+        t = {"naam": "MEXICO MAJOR"}
+        items = padel.parse_dag(data, t, dt.date(2026, 11, 28))
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["zender"], "Red Bull TV")
+        self.assertEqual(items[0]["start"], dt.datetime(2026, 11, 28, 22, 0, tzinfo=dt.timezone.utc))
+        self.assertIn("Halve finales", items[0]["sub"])
+
+    def test_umb(self):
+        lijst = umb.parse_umb(lees("umb_calendar.html"))
+        h = next(t for t in lijst if "HURGHADA" in t["plaats"])
+        self.assertEqual((h["start"], h["eind"]), (dt.date(2026, 12, 6), dt.date(2026, 12, 12)))
+
+    def test_umb_kaarten(self):
+        lijst = umb.parse_umb(lees("umb_calendar_kaarten.html"))
+        h = next(t for t in lijst if "HURGHADA" in t["plaats"])
+        self.assertEqual((h["start"], h["eind"]), (dt.date(2026, 12, 6), dt.date(2026, 12, 12)))
+
+    def test_wnt(self):
+        lijst = wnt.parse_wnt(lees("wnt_schedule.html"))
+        hanoi = next(t for t in lijst if "Hanoi" in t["plaats"])
+        self.assertEqual((hanoi["start"], hanoi["eind"]), (dt.date(2026, 12, 10), dt.date(2026, 12, 13)))
+        self.assertEqual(hanoi["sub"], "pool")
+
+
+if __name__ == "__main__":
+    unittest.main()

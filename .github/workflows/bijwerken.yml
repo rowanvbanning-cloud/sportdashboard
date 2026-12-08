@@ -1,0 +1,82 @@
+# Elke ochtend rond 07:00 NL-tijd: bronnen ophalen, data committen, site publiceren.
+# Cron werkt in UTC en GitHub start geplande runs soms later. Daarom vier tijden;
+# run.py --ochtend draait alleen tussen 07:00 en 09:00 NL-tijd en maar één keer per dag.
+#   zomertijd: 05:02 UTC = 07:02   wintertijd: 06:02 UTC = 07:02
+name: Bijwerken
+on:
+  schedule:
+    - cron: "2 5 * * *"
+    - cron: "2 6 * * *"
+    - cron: "32 6 * * *"
+    - cron: "2 7 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "config/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: bijwerken
+  cancel-in-progress: false
+
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tests
+        run: python -m unittest discover -s tests -t .
+
+      - name: Data ophalen
+        id: ophalen
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python run.py ${{ github.event_name == 'schedule' && '--ochtend' || '' }}
+
+      - name: Data committen
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "nieuw=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Data bijgewerkt $(TZ=Europe/Amsterdam date '+%Y-%m-%d %H:%M')"
+            git push
+            echo "nieuw=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Site samenstellen
+        if: steps.commit.outputs.nieuw == 'true' || github.event_name != 'schedule'
+        run: |
+          mkdir _site
+          cp -R site/. _site/
+          cp -R data config _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.commit.outputs.nieuw == 'true' || github.event_name != 'schedule'
+        with:
+          path: _site
+
+      - id: deploy
+        if: steps.commit.outputs.nieuw == 'true' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v4
+
+      - name: Melden als de update mislukt is
+        if: steps.ophalen.outcome == 'failure'
+        run: |
+          echo "Update mislukt, zie data/rapport.json"
+          exit 1

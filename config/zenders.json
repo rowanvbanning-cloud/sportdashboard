@@ -1,0 +1,39 @@
+{
+  "_uitleg": "heb_ik = standaard aan in 'Alleen wat ik kan kijken' (op de site zelf te wijzigen via het tandwieltje). gratis = zonder abonnement te kijken. ziggogo/tvgids = de id van de zender bij die bron.",
+  "diensten": {
+    "npo":         {"naam": "NOS / NPO",          "gratis": true,  "heb_ik": true},
+    "ziggo":       {"naam": "Ziggo",               "gratis": false, "heb_ik": true},
+    "rtl":         {"naam": "RTL",                 "gratis": false, "heb_ik": true},
+    "espn":        {"naam": "ESPN",                "gratis": false, "heb_ik": false},
+    "viaplay":     {"naam": "Viaplay",             "gratis": false, "heb_ik": true},
+    "hbo_max":     {"naam": "HBO Max (Eurosport)", "gratis": false, "heb_ik": false},
+    "youtube":     {"naam": "YouTube",             "gratis": true,  "heb_ik": true},
+    "redbull":     {"naam": "Red Bull TV",         "gratis": false, "heb_ik": true},
+    "kozoom":      {"naam": "Kozoom",              "gratis": false, "heb_ik": false},
+    "biljart_tv":  {"naam": "biljart.tv",          "gratis": false, "heb_ik": false},
+    "matchroom":   {"naam": "Matchroom",           "gratis": false, "heb_ik": false}
+  },
+  "zenders": {
+    "NPO 1":           {"dienst": "npo",     "ziggogo": ["NL_000001_019401"], "tvgids": "npo1"},
+    "NPO 2":           {"dienst": "npo",     "ziggogo": ["NL_000002_019402"], "tvgids": "npo2"},
+    "NPO 3":           {"dienst": "npo",     "ziggogo": ["NL_000003_019405"], "tvgids": "npo3"},
+    "NOS Live":        {"dienst": "npo"},
+    "RTL 7":           {"dienst": "rtl",     "ziggogo": ["NL_000007_019181"], "tvgids": "rtl7"},
+    "Ziggo Sport":     {"dienst": "ziggo",   "ziggogo": ["NL_000094_019321", "NL_000014_019661"], "tvgids": "ziggosport"},
+    "Ziggo Sport 2":   {"dienst": "ziggo",   "ziggogo": ["NL_000095_019371"], "tvgids": "ziggosport2"},
+    "Ziggo Sport 3":   {"dienst": "ziggo",   "ziggogo": ["NL_000096_019382"], "tvgids": "ziggosport3"},
+    "Ziggo Sport 4":   {"dienst": "ziggo",   "ziggogo": ["NL_000097_019370"], "tvgids": "ziggosport4"},
+    "Ziggo Sport 5":   {"dienst": "ziggo",   "ziggogo": ["NL_000098_019255"], "tvgids": "ziggosport5"},
+    "Ziggo Sport 6":   {"dienst": "ziggo",   "ziggogo": ["NL_000099_019256"], "tvgids": "ziggosport6"},
+    "ESPN":            {"dienst": "espn",    "ziggogo": ["NL_900016_019441", "NL_000107_019441"], "tvgids": "espn"},
+    "ESPN 2":          {"dienst": "espn",    "ziggogo": ["NL_000108_019561"], "tvgids": "espn2"},
+    "ESPN 3":          {"dienst": "espn",    "ziggogo": ["NL_000109_019464"], "tvgids": "espn3"},
+    "ESPN 4":          {"dienst": "espn",    "ziggogo": ["NL_000110_019562"], "tvgids": "espn4"},
+    "Viaplay TV":      {"dienst": "viaplay", "ziggogo": ["NL_000231_000000", "NL_900017_000000"], "tvgids": "viaplaytv"},
+    "Viaplay TV+":     {"dienst": "viaplay", "ziggogo": ["NL_000232_000000"], "tvgids": "viaplaytvplus"},
+    "Eurosport 1":     {"dienst": "hbo_max", "ziggogo": ["NL_000020_019432"], "tvgids": "eurosport1"},
+    "Eurosport 2":     {"dienst": "hbo_max", "ziggogo": ["NL_000103_019581"], "tvgids": "eurosport2"},
+    "YouTube (Premier Padel)": {"dienst": "youtube"},
+    "Red Bull TV":     {"dienst": "redbull"}
+  }
+}

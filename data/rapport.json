@@ -1,0 +1,51 @@
+{
+ "run": "2026-12-08T17:01+01:00",
+ "bronnen": {
+  "ziggogo": {
+   "ok": true,
+   "items": 4502
+  },
+  "tvgids": {
+   "ok": true,
+   "items": 5295
+  },
+  "nos": {
+   "ok": true,
+   "items": 50
+  },
+  "padel-kalender": {
+   "ok": true,
+   "items": 25
+  },
+  "padel-schema": {
+   "ok": true,
+   "items": 4
+  },
+  "uefa": {
+   "ok": true,
+   "items": 18
+  },
+  "wta": {
+   "ok": true,
+   "items": 32
+  },
+  "umb": {
+   "ok": true,
+   "items": 32
+  },
+  "wnt": {
+   "ok": true,
+   "items": 44
+  },
+  "f1": {
+   "ok": true,
+   "items": 23
+  }
+ },
+ "meldingen": [],
+ "uitzendingen": 46,
+ "onzeker": 0,
+ "conflicten": 0,
+ "toernooien": 51,
+ "ongeldig": []
+}

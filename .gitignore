@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Alleen lokaal: bevatten naam, citaten en Mac-paden
+CLAUDE.md
+OPDRACHT.md
+PLAN.md

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Sport op tv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="kop">
+  <div class="kop-regel">
+    <h1>Sport op tv</h1>
+    <span id="bijgewerkt" class="bijgewerkt"></span>
+    <button id="instellingen-knop" class="ikoon-knop" type="button" aria-label="Instellingen">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.4 7.4 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.4 7.4 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7.4 7.4 0 0 0 1.7-1l2.4 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>
+    </button>
+  </div>
+  <div id="melding" class="melding" hidden></div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="vandaag">Vandaag</button>
+    <button role="tab" data-tab="week">Week</button>
+    <button role="tab" data-tab="toernooien">Toernooien</button>
+  </nav>
+  <div id="filters" class="filters"></div>
+</header>
+<main id="inhoud" aria-live="polite"></main>
+
+<dialog id="instellingen" class="paneel">
+  <form method="dialog">
+    <div class="paneel-kop">
+      <h2>Instellingen</h2>
+      <button class="tekst-knop" value="sluit">Klaar</button>
+    </div>
+    <section>
+      <h3>Extra sporten</h3>
+      <p class="uitleg">Zet een sport aan om er een filter voor te krijgen.</p>
+      <div id="extra-sporten" class="schakel-lijst"></div>
+    </section>
+    <section>
+      <h3>Wat ik kan kijken</h3>
+      <p class="uitleg">Gebruikt door "Alleen wat ik kan kijken".</p>
+      <div id="diensten" class="schakel-lijst"></div>
+    </section>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
