@@ -1,7 +1,7 @@
 """Dagelijkse run: bronnen ophalen, herkennen, samenvoegen, controleren en wegschrijven.
 
 python3 run.py            altijd draaien
-python3 run.py --ochtend  alleen tussen 07:00 en 09:00 NL-tijd en als vandaag nog niet gelukt
+python3 run.py --dagelijks  alleen als er vandaag (NL-datum) nog geen gelukte run was
 """
 import argparse
 import datetime as dt
@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from sources import f1, nos, padel, tvgids, uefa, umb, wnt, wta, ziggogo
+from sources import f1, nos, padel, tvgids, uefa, umb, viaplay, wnt, wta, ziggogo
 from verwerk import controleer, herken, samenvoeg, toernooien
 
 TZ = ZoneInfo("Europe/Amsterdam")
@@ -55,11 +55,6 @@ def al_gedaan(vandaag):
         return False
 
 
-def ochtend(nu):
-    """Het venster van de dagelijkse run: 07:00 tot 09:00 NL-tijd, zomer en winter."""
-    return 7 <= nu.astimezone(TZ).hour < 9
-
-
 def naar_json(u, zcfg):
     diensten = zcfg["diensten"]
     if u["start"]:
@@ -82,13 +77,15 @@ def naar_json(u, zcfg):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ochtend", action="store_true")
+    ap.add_argument("--dagelijks", action="store_true")
     args = ap.parse_args(argv)
 
     nu = dt.datetime.now(TZ)
     vandaag = nu.date()
-    if args.ochtend and (not ochtend(nu) or al_gedaan(vandaag)):
-        print(f"Overgeslagen: {nu:%H:%M} NL-tijd, vandaag al bijgewerkt: {al_gedaan(vandaag)}")
+    # Geen uurvenster: GitHub start geplande runs soms uren te laat (december 2026: 18:38
+    # tot 23:18 UTC). Met een venster van 07:00-09:00 sloeg elke run zichzelf over.
+    if args.dagelijks and al_gedaan(vandaag):
+        print(f"Overgeslagen: vandaag al bijgewerkt ({nu:%H:%M} NL-tijd)")
         return 0
 
     zcfg, fcfg = laad("zenders.json"), laad("filters.json")
@@ -108,6 +105,7 @@ def main(argv=None):
     padel_kal = r.bron("padel-kalender", padel.toernooien,
                        sorted({vandaag.year, (vandaag + toernooien.HORIZON).year})) or []
     ruw += r.bron("padel-schema", padel.uitzendingen, padel_kal, vandaag, laatste) or []
+    darts = r.bron("viaplay", viaplay.darts, datums) or []
     cl = r.bron("uefa", uefa.champions_league, vandaag, laatste) or []
     kalender = list(padel_kal)
     kalender += r.bron("wta", wta.wta, vandaag, vandaag + toernooien.HORIZON) or []
@@ -143,6 +141,7 @@ def main(argv=None):
 
     items = [naar_json(u, zcfg) for u in uitz if tonen(u)]
     items.sort(key=lambda i: (i["start"], i["sport"], i["titel"]))
+    viaplay.koppel(items, darts)
     goed, ongeldig = controleer.splits(items, fcfg["sporten"], zcfg["zenders"])
     lijst = toernooien.bouw(kalender, goed, vandaag, laatste)
 

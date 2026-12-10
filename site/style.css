@@ -105,6 +105,9 @@ details:not([open]) > summary::after { content: "+"; }
 .label.live { color: var(--live); }
 .gratis { color: var(--tekst); }
 .waarschuwing { color: var(--onzeker); font-size: 13px; margin-top: 3px; }
+.rij .partijen { margin: 6px 0 0; padding-left: 1.4em; font-size: 14px; }
+.rij .partijen li { margin: 1px 0; }
+.rij .partijen-uitleg { color: var(--zacht); font-size: 12.5px; margin-top: 2px; }
 .rij.nu { border-left: 3px solid var(--live); padding-left: 10px; margin-left: -13px; }
 .rij.nu .tijd { color: var(--live); }
 .rij.uit { opacity: .4; }

@@ -61,6 +61,12 @@ function zenderTekst(u) {
 }
 
 // ---- rijen --------------------------------------------------------------
+// Darts: Viaplay noemt per sessie de partijen in speelvolgorde, zonder tijd per partij.
+function partijen(u) {
+  if (!u.partijen?.length) return "";
+  return `<ol class="partijen">${u.partijen.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>
+    <div class="partijen-uitleg">Speelvolgorde. De eerste partij begint om ${fTijd.format(new Date(u.start))}, de rest volgt na elkaar.</div>`;
+}
 function rij(u, nu) {
   const start = new Date(u.start);
   const bezig = !u.tijd_volgt && u.soort === "live" && start <= nu && nu < eind(u);
@@ -79,6 +85,7 @@ function rij(u, nu) {
     <div class="wat">
       <div class="titel">${esc(hoofd)}${label}</div>
       <div class="onder">${comp ? `<span>${esc(comp)}</span>` : ""}<span class="sport" ${kleur}>${esc(sportNaam(u.sport))}</span><span class="waar-klein">${zenderTekst(u)}</span></div>
+      ${partijen(u)}
       ${waarschuwing}
     </div>
     <div class="waar">${zenderTekst(u)}</div>

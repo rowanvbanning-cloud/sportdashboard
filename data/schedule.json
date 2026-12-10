@@ -1,265 +1,17 @@
 {
- "bijgewerkt": "2026-12-08T17:01+01:00",
+ "bijgewerkt": "2026-12-11T00:23+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
   {
-   "id": "f75b634615",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Champions League",
-   "titel": "Viking FK - Feyenoord",
-   "start": "2026-12-08T18:35+01:00",
-   "eind": "2026-12-08T20:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "c6b60396dd",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Champions League Highlights",
-   "titel": "Viking FK - Feyenoord",
-   "start": "2026-12-09T06:15+01:00",
-   "eind": "2026-12-09T06:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "samenvatting",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "9c64cf0bc9",
-   "sport": "tennis",
-   "sub": "atp",
-   "competitie": "2026 Next Gen ATP Finals",
-   "titel": "Dag 1",
-   "start": "2026-12-09T14:00+01:00",
-   "eind": "2026-12-09T18:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport",
-    "Ziggo Sport 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "265b0f4454",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Champions League",
-   "titel": "PSV - Atlético Madrid",
-   "start": "2026-12-09T20:50+01:00",
-   "eind": "2026-12-09T23:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "cfff2d0427",
+   "id": "6042828bf5",
    "sport": "padel",
    "sub": null,
    "competitie": "Premier Padel Finals",
-   "titel": "",
-   "start": "2026-12-10T00:00+01:00",
-   "eind": null,
-   "tijd_volgt": true,
-   "zenders": [
-    "YouTube (Premier Padel)"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "padel"
-   ]
-  },
-  {
-   "id": "06f511995a",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Champions League Highlights",
-   "titel": "PSV - Atlético Madrid",
-   "start": "2026-12-10T06:45+01:00",
-   "eind": "2026-12-10T07:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "samenvatting",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "ec363e576f",
-   "sport": "tennis",
-   "sub": "atp",
-   "competitie": "2026 Next Gen ATP Finals",
-   "titel": "Dag 2",
-   "start": "2026-12-10T14:00+01:00",
-   "eind": "2026-12-10T18:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport",
-    "Ziggo Sport 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "8822b7cc49",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Europa League",
-   "titel": "AZ - SK Sturm Graz",
-   "start": "2026-12-10T18:45+01:00",
-   "eind": "2026-12-10T20:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "fccfcdc70f",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Europa League",
-   "titel": "FC Ararat-Armenia - N.E.C.",
-   "start": "2026-12-10T18:45+01:00",
-   "eind": "2026-12-10T20:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "fa63e762e2",
-   "sport": "schaatsen",
-   "sub": null,
-   "competitie": "Vier van Noord-Holland #1",
-   "titel": "",
-   "start": "2026-12-10T19:00+01:00",
+   "titel": "Kwartfinales",
+   "start": "2026-12-11T13:00+01:00",
    "eind": null,
    "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "91537c6826",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Conference League",
-   "titel": "Aarhus GF - FC Twente",
-   "start": "2026-12-10T20:55+01:00",
-   "eind": "2026-12-10T23:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 3"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "e19294541b",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Conference League",
-   "titel": "STVV - Ajax",
-   "start": "2026-12-10T21:00+01:00",
-   "eind": "2026-12-10T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "fde85470e2",
-   "sport": "padel",
-   "sub": null,
-   "competitie": "Premier Padel Finals",
-   "titel": "",
-   "start": "2026-12-11T00:00+01:00",
-   "eind": null,
-   "tijd_volgt": true,
    "zenders": [
     "YouTube (Premier Padel)"
    ],
@@ -278,7 +30,7 @@
    "competitie": "2026 Next Gen ATP Finals",
    "titel": "Dag 3",
    "start": "2026-12-11T14:00+01:00",
-   "eind": "2026-12-11T18:00+01:00",
+   "eind": "2026-12-11T18:05+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport",
@@ -294,13 +46,13 @@
    ]
   },
   {
-   "id": "75d9a57d7f",
+   "id": "ae67317399",
    "sport": "schaatsen",
    "sub": null,
    "competitie": "ISU World Cup Speed Skating",
    "titel": "Stavanger",
-   "start": "2026-12-11T16:45+01:00",
-   "eind": "2026-12-11T19:30+01:00",
+   "start": "2026-12-11T16:50+01:00",
+   "eind": "2026-12-11T19:35+01:00",
    "tijd_volgt": false,
    "zenders": [
     "NPO 1",
@@ -337,16 +89,35 @@
    ]
   },
   {
-   "id": "dd286cb150",
+   "id": "6a697feba6",
+   "sport": "tennis",
+   "sub": "atp",
+   "competitie": "Next Gen ATP Finals\n                                                                            Dag 3",
+   "titel": "",
+   "start": "2026-12-11T19:30+01:00",
+   "eind": "2026-12-11T20:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
+   "id": "5534342d37",
    "sport": "tennis",
    "sub": "atp",
    "competitie": "2026 Next Gen ATP Finals",
    "titel": "Dag 3",
    "start": "2026-12-11T19:30+01:00",
-   "eind": "2026-12-11T23:30+01:00",
+   "eind": "2026-12-11T23:35+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Ziggo Sport",
     "Ziggo Sport 4"
    ],
    "soort": "live",
@@ -376,7 +147,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Joe Cullen – Tommy Morris",
+    "Max Hopp – Greg Ritchie",
+    "Luke Littler – Christian Kist",
+    "Jeffrey de Graaf – David Fidler"
    ]
   },
   {
@@ -437,7 +215,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Scott Williams – Jeffrey de Zwaan",
+    "Cameron Menzies – Jack Drayton",
+    "Callan Rydz – Kaya Baysal",
+    "Wessel Nijman – Jamai van den Herik"
    ]
   },
   {
@@ -522,7 +307,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Maik Kuivenhoven – Adam Sevada",
+    "Niels Zonneveld – Gary Mawson",
+    "James Wade – Beau Greaves",
+    "Gabriel Clemens – Mal Cuming"
    ]
   },
   {
@@ -563,7 +355,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Ian White – Kam Weng Cheng",
+    "Connor Scutt – Carl Wilson",
+    "Andrew Gilding – Lok Yin Lee",
+    "Chris Dobey – Cor Dekker"
    ]
   },
   {
@@ -770,7 +569,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Madars Razma – Paolo Nebrida",
+    "Lukas Wenig – Vicky Pruim",
+    "Gian van Veen – Fred Krueger",
+    "Gary Anderson – Jurjen van der Velde"
    ]
   },
   {
@@ -872,7 +678,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Kim Huybrechts – Haruki Muramatsu",
+    "Rob Cross – Derek Coulson",
+    "Ross Smith – Rusty-Jake Rodriguez",
+    "Michael Smith – Brody Klinge"
    ]
   },
   {
@@ -915,7 +728,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Justin Hood – Daniel Larsson",
+    "Daryl Gurney – Andras Borbely",
+    "Alan Soutar – Alexander Merkx",
+    "Ryan Searle – Tom Sykes"
    ]
   },
   {
@@ -936,7 +756,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Cristo Reyes – Archie Self",
+    "James Hurrell – Charlie Manby",
+    "Jonny Clayton – Joe Hunt",
+    "Damon Heta – Anton Ostlund"
    ]
   },
   {
@@ -947,6 +774,362 @@
    "titel": "Dag 5: Eerste Ronde",
    "start": "2026-12-15T23:00+01:00",
    "eind": "2026-12-16T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "cb64e84fc3",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 6: Eerste Ronde",
+   "start": "2026-12-16T13:30+01:00",
+   "eind": "2026-12-16T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Sebastian Bialecki – Christian Perez",
+    "Rob Owen – David Cameron",
+    "Kevin Doets – Dawid Herberg",
+    "Josh Rock – Adam Gawlas"
+   ]
+  },
+  {
+   "id": "920f9409b2",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Spanje (v)",
+   "start": "2026-12-16T17:00+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "a9d1e0c01d",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Spanje (m)",
+   "start": "2026-12-16T19:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "71aab3a75c",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 6: Eerste Ronde",
+   "start": "2026-12-16T20:00+01:00",
+   "eind": "2026-12-17T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Karel Sedlacek – David Munyua",
+    "Raymond van Barneveld – Gemma Hayter",
+    "Luke Humphries – Owen Bates",
+    "Niko Springer – Tom Bissell"
+   ]
+  },
+  {
+   "id": "838c451ab8",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 6: Eerste Ronde",
+   "start": "2026-12-16T22:55+01:00",
+   "eind": "2026-12-17T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "87b60b53be",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Duitsland (v)",
+   "start": "2026-12-17T13:00+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "80bda19a64",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 7: Eerste Ronde",
+   "start": "2026-12-17T13:30+01:00",
+   "eind": "2026-12-17T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Mensur Suljovic – Stef Kosters",
+    "Ritchie Edhouse – Darius Labanauskas",
+    "Dirk van Duijvenbode – Rudie van Staden",
+    "Stephen Bunting – Motomu Sakai"
+   ]
+  },
+  {
+   "id": "3aa112d200",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Duitsland (m)",
+   "start": "2026-12-17T15:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "b5246ae54b",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 7: Eerste Ronde",
+   "start": "2026-12-17T20:00+01:00",
+   "eind": "2026-12-18T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Bradley Brooks – Paul Krohne",
+    "Jermaine Wattimena – Jesus Salate",
+    "Gerwyn Price – Raymond Smith",
+    "Ricky Evans – Darryl Pilgrim"
+   ]
+  },
+  {
+   "id": "e83f1b7712",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "UEFA Conference League",
+   "titel": "Ajax - Getafe CF",
+   "start": "2026-12-17T21:00+01:00",
+   "eind": "2026-12-17T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "059bd0168d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "UEFA Conference League",
+   "titel": "FC Twente - Kairat Almaty",
+   "start": "2026-12-17T21:00+01:00",
+   "eind": "2026-12-17T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "57446d74dc",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 7: Eerste Ronde",
+   "start": "2026-12-17T22:55+01:00",
+   "eind": "2026-12-18T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "58d376fec7",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 8: Eerste Ronde",
+   "start": "2026-12-18T13:30+01:00",
+   "eind": "2026-12-18T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Brendan Dolan – Ryuta Arihara",
+    "Ryan Joyce – Leon Weber",
+    "Peter Wright – Henry Coates",
+    "Martin Schindler – Mario Vandenbogaerde"
+   ]
+  },
+  {
+   "id": "636a7863fa",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 8: Eerste Ronde",
+   "start": "2026-12-18T20:00+01:00",
+   "eind": "2026-12-19T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Mickey Mansell – Cam Crabtree",
+    "Keane Barry – Fallon Sherrock",
+    "Michael van Gerwen – Jose Marques",
+    "William O’Connor – Lihao Wen"
+   ]
+  },
+  {
+   "id": "8eb72d7c9e",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 8: Eerste Ronde",
+   "start": "2026-12-18T22:30+01:00",
+   "eind": "2026-12-19T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV+"
@@ -978,32 +1161,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-2026-next-gen-atp-finals-2026-12-09",
-   "sport": "tennis",
-   "sub": "atp",
-   "naam": "2026 Next Gen ATP Finals",
-   "start": "2026-12-09",
-   "eind": "2026-12-13",
-   "plaats": "",
-   "zenders": [
-    "Ziggo Sport",
-    "Ziggo Sport 4",
-    "Ziggo Sport 5"
-   ],
-   "uitzendingen": [
-    "9c64cf0bc9",
-    "ec363e576f",
-    "249e7e2724",
-    "dd286cb150",
-    "d2f887dc46",
-    "7509cd92d1"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "biljart-99-davidloman-x-cpba-titan-championship-2026-2026-12-10",
    "sport": "biljart",
    "sub": "pool",
@@ -1015,7 +1172,7 @@
    "uitzendingen": [],
    "bron": "wnt",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -1030,36 +1187,38 @@
     "YouTube (Premier Padel)"
    ],
    "uitzendingen": [
-    "cfff2d0427",
-    "fde85470e2",
+    "6042828bf5",
     "747766c4f8",
     "b07bbca53a"
    ],
    "bron": "padel",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
-   "id": "schaatsen-vier-van-noord-holland-2026-12-10",
-   "sport": "schaatsen",
-   "sub": null,
-   "naam": "Vier van Noord-Holland",
-   "start": "2026-12-10",
+   "id": "tennis-2026-next-gen-atp-finals-2026-12-11",
+   "sport": "tennis",
+   "sub": "atp",
+   "naam": "2026 Next Gen ATP Finals",
+   "start": "2026-12-11",
    "eind": "2026-12-13",
    "plaats": "",
    "zenders": [
-    "NOS Live"
+    "Ziggo Sport",
+    "Ziggo Sport 4",
+    "Ziggo Sport 5"
    ],
    "uitzendingen": [
-    "fa63e762e2",
-    "9e66d6a23a",
-    "3b3646f178",
-    "28b60f7386"
+    "249e7e2724",
+    "5534342d37",
+    "d2f887dc46",
+    "7509cd92d1",
+    "6a697feba6"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -1068,7 +1227,7 @@
    "sub": null,
    "naam": "2027 PDC World Darts Championship",
    "start": "2026-12-11",
-   "eind": "2026-12-15",
+   "eind": "2026-12-18",
    "plaats": "",
    "zenders": [
     "Viaplay TV",
@@ -1084,11 +1243,20 @@
     "b34ec55ebb",
     "b13b3c591f",
     "07dde323c6",
-    "cb18db6837"
+    "cb18db6837",
+    "cb64e84fc3",
+    "71aab3a75c",
+    "838c451ab8",
+    "80bda19a64",
+    "b5246ae54b",
+    "57446d74dc",
+    "58d376fec7",
+    "636a7863fa",
+    "8eb72d7c9e"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": true
   },
   {
@@ -1104,13 +1272,34 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "75d9a57d7f",
+    "ae67317399",
     "fc2520ae23",
     "f5ad0b2f38"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "schaatsen-vier-van-noord-holland-2026-12-11",
+   "sport": "schaatsen",
+   "sub": null,
+   "naam": "Vier van Noord-Holland",
+   "start": "2026-12-11",
+   "eind": "2026-12-13",
+   "plaats": "",
+   "zenders": [
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "9e66d6a23a",
+    "3b3646f178",
+    "28b60f7386"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -1163,14 +1352,18 @@
    "sub": null,
    "naam": "Hockey Pro League",
    "start": "2026-12-14",
-   "eind": "2026-12-14",
+   "eind": "2026-12-17",
    "plaats": "",
    "zenders": [
     "NOS Live"
    ],
    "uitzendingen": [
     "79c0567037",
-    "e0f65be1ec"
+    "e0f65be1ec",
+    "920f9409b2",
+    "a9d1e0c01d",
+    "87b60b53be",
+    "3aa112d200"
    ],
    "bron": "gids",
    "niveau": null,

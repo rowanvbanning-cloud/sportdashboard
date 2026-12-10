@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from sources import nos, padel, tvgids, umb, wnt, ziggogo
+from sources import nos, padel, tvgids, umb, viaplay, wnt, ziggogo
 
 F = Path(__file__).parent / "fixtures"
 TZ = ZoneInfo("Europe/Amsterdam")
@@ -70,6 +70,25 @@ class Bronnen(unittest.TestCase):
         hanoi = next(t for t in lijst if "Hanoi" in t["plaats"])
         self.assertEqual((hanoi["start"], hanoi["eind"]), (dt.date(2026, 12, 10), dt.date(2026, 12, 13)))
         self.assertEqual(hanoi["sub"], "pool")
+
+    def test_viaplay_darts_partijen_in_volgorde(self):
+        sessies = viaplay.parse(json.loads(lees("viaplay_darts_2026-12-15.json")))
+        self.assertEqual([s["start"].astimezone(TZ).strftime("%H:%M") for s in sessies], ["13:30", "19:55"])
+        self.assertEqual(sessies[1]["partijen"], ["Cristo Reyes – Archie Self", "James Hurrell – Charlie Manby",
+                                                   "Jonny Clayton – Joe Hunt", "Damon Heta – Anton Ostlund"])
+
+    def test_viaplay_koppel_aan_tv_uitzending(self):
+        sessies = viaplay.parse(json.loads(lees("viaplay_darts_2026-12-15.json")))
+        items = [
+            {"sport": "darts", "tijd_volgt": False, "start": "2026-12-15T20:00+01:00", "bronnen": ["ziggogo"]},
+            {"sport": "darts", "tijd_volgt": False, "start": "2026-12-15T23:00+01:00", "bronnen": ["ziggogo"]},
+            {"sport": "tennis", "tijd_volgt": False, "start": "2026-12-15T13:30+01:00", "bronnen": ["ziggogo"]},
+        ]
+        viaplay.koppel(items, sessies)
+        self.assertEqual(items[0]["partijen"][0], "Cristo Reyes – Archie Self")
+        self.assertIn("viaplay", items[0]["bronnen"])
+        self.assertNotIn("partijen", items[1])  # 23:00 is geen sessiestart: niets gokken
+        self.assertNotIn("partijen", items[2])
 
 
 if __name__ == "__main__":

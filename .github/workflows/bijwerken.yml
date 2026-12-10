@@ -1,6 +1,6 @@
-# Elke ochtend rond 07:00 NL-tijd: bronnen ophalen, data committen, site publiceren.
-# Cron werkt in UTC en GitHub start geplande runs soms later. Daarom vier tijden;
-# run.py --ochtend draait alleen tussen 07:00 en 09:00 NL-tijd en maar één keer per dag.
+# Elke ochtend vanaf 07:00 NL-tijd: bronnen ophalen, data committen, site publiceren.
+# Cron werkt in UTC en GitHub start geplande runs soms uren later. Daarom vier tijden;
+# run.py --dagelijks werkt bij zodra er die NL-dag nog geen gelukte run was.
 #   zomertijd: 05:02 UTC = 07:02   wintertijd: 06:02 UTC = 07:02
 name: Bijwerken
 on:
@@ -43,7 +43,7 @@ jobs:
         id: ophalen
         if: github.event_name != 'push'
         continue-on-error: true
-        run: python run.py ${{ github.event_name == 'schedule' && '--ochtend' || '' }}
+        run: python run.py ${{ github.event_name == 'schedule' && '--dagelijks' || '' }}
 
       - name: Data committen
         id: commit

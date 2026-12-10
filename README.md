@@ -1,6 +1,6 @@
 # Sport op tv
 
-Laat zien welke sport er vandaag en de komende week op tv of op een stream is: dag, tijd en zender. Elke ochtend rond 07:00 werkt GitHub het automatisch bij. De site is statisch (HTML, CSS en een beetje JS) en draait op GitHub Pages.
+Laat zien welke sport er vandaag en de komende week op tv of op een stream is: dag, tijd en zender. Elke ochtend vanaf 07:00 werkt GitHub het automatisch bij (GitHub start soms later; de eerste run van de dag telt). De site is statisch (HTML, CSS en een beetje JS) en draait op GitHub Pages.
 
 ## Waar de gegevens vandaan komen
 
