@@ -1,4 +1,4 @@
-"""De run zelf: één keer per dag bijwerken en wat er gebeurt als alle bronnen uitvallen."""
+"""De run zelf: niet te vaak bijwerken en wat er gebeurt als alle bronnen uitvallen."""
 import datetime as dt
 import json
 import tempfile
@@ -12,24 +12,28 @@ UTC = dt.timezone.utc
 
 
 class Run(unittest.TestCase):
-    def test_dagelijks_slaat_over_als_vandaag_al_gedaan(self):
+    def test_gepland_slaat_over_vlak_na_een_run(self):
         with tempfile.TemporaryDirectory() as map_:
             schema = Path(map_) / "schedule.json"
-            vandaag = dt.datetime.now(run.TZ).date().isoformat()
-            schema.write_text(json.dumps({"bijgewerkt": f"{vandaag}T07:02+01:00", "update_mislukt": False}))
+            kort = (dt.datetime.now(run.TZ) - dt.timedelta(minutes=30)).isoformat(timespec="minutes")
+            schema.write_text(json.dumps({"bijgewerkt": kort, "update_mislukt": False}))
             haal = mock.Mock(side_effect=AssertionError("mag niet ophalen"))
             with mock.patch.object(run, "SCHEMA", schema), mock.patch.object(run.ziggogo, "haal", haal):
-                self.assertEqual(run.main(["--dagelijks"]), 0)
+                self.assertEqual(run.main(["--gepland"]), 0)
             haal.assert_not_called()
 
-    def test_dagelijks_draait_ook_laat_op_de_dag(self):
-        # GitHub startte geplande runs in december 2026 pas tussen 18:38 en 23:18 UTC.
+    def test_gepland_draait_na_de_rust(self):
+        # GitHub startte geplande runs in december 2026 uren te laat en vlak na elkaar.
+        nu = dt.datetime(2026, 12, 11, 22, 0, tzinfo=run.TZ)
         with tempfile.TemporaryDirectory() as map_:
             schema = Path(map_) / "schedule.json"
-            schema.write_text(json.dumps({"bijgewerkt": "2026-12-08T17:01+01:00", "update_mislukt": False}))
+            schema.write_text(json.dumps({"bijgewerkt": "2026-12-11T19:30+01:00", "update_mislukt": False}))
             with mock.patch.object(run, "SCHEMA", schema):
-                self.assertFalse(run.al_gedaan(dt.date(2026, 12, 11)))
-                self.assertTrue(run.al_gedaan(dt.date(2026, 12, 8)))
+                self.assertFalse(run.recent_gedaan(nu))
+                self.assertTrue(run.recent_gedaan(nu - dt.timedelta(hours=1)))
+            schema.write_text(json.dumps({"bijgewerkt": "2026-12-11T21:30+01:00", "update_mislukt": True}))
+            with mock.patch.object(run, "SCHEMA", schema):
+                self.assertFalse(run.recent_gedaan(nu))
 
     def test_alles_uitgevallen_houdt_oude_data(self):
         with tempfile.TemporaryDirectory() as map_:

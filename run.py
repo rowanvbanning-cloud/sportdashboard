@@ -1,7 +1,7 @@
 """Dagelijkse run: bronnen ophalen, herkennen, samenvoegen, controleren en wegschrijven.
 
 python3 run.py            altijd draaien
-python3 run.py --dagelijks  alleen als er vandaag (NL-datum) nog geen gelukte run was
+python3 run.py --gepland  alleen als de laatste gelukte run langer dan RUST geleden is
 """
 import argparse
 import datetime as dt
@@ -19,6 +19,9 @@ MAP = Path(__file__).resolve().parent
 SCHEMA = MAP / "data" / "schedule.json"
 RAPPORT = MAP / "data" / "rapport.json"
 DAGEN = 8  # vandaag + 7
+# GitHub plant elke twee uur een run, maar start ze soms uren te laat en dan vlak na
+# elkaar. Een run die binnen RUST na een gelukte run start, slaat zichzelf over.
+RUST = dt.timedelta(minutes=100)
 GIDSEN = ("ziggogo", "tvgids", "nos")
 # Bronnen die gewoon leeg kunnen zijn: UEFA tussen twee speelrondes, Viaplay buiten het
 # darts-seizoen, Premier Padel in een week zonder toernooi. Een kapotte bron valt al uit
@@ -51,11 +54,12 @@ class Rapport:
         return uitkomst
 
 
-def al_gedaan(vandaag):
+def recent_gedaan(nu):
     try:
         vorig = json.loads(SCHEMA.read_text(encoding="utf-8"))
-        return vorig["bijgewerkt"][:10] == vandaag.isoformat() and not vorig.get("update_mislukt")
-    except (OSError, ValueError, KeyError):
+        return not vorig.get("update_mislukt") and \
+            nu - dt.datetime.fromisoformat(vorig["bijgewerkt"]) < RUST
+    except (OSError, ValueError, KeyError, TypeError):
         return False
 
 
@@ -81,15 +85,13 @@ def naar_json(u, zcfg):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dagelijks", action="store_true")
+    ap.add_argument("--gepland", action="store_true")
     args = ap.parse_args(argv)
 
     nu = dt.datetime.now(TZ)
     vandaag = nu.date()
-    # Geen uurvenster: GitHub start geplande runs soms uren te laat (december 2026: 18:38
-    # tot 23:18 UTC). Met een venster van 07:00-09:00 sloeg elke run zichzelf over.
-    if args.dagelijks and al_gedaan(vandaag):
-        print(f"Overgeslagen: vandaag al bijgewerkt ({nu:%H:%M} NL-tijd)")
+    if args.gepland and recent_gedaan(nu):
+        print(f"Overgeslagen: minder dan {RUST.seconds // 60} minuten geleden bijgewerkt ({nu:%H:%M} NL-tijd)")
         return 0
 
     zcfg, fcfg = laad("zenders.json"), laad("filters.json")
@@ -134,19 +136,22 @@ def main(argv=None):
     kandidaten = [k for k in (hk.herken(x) for x in ruw) if k]
     uitz, conflicten = samenvoeg.samenvoegen(kandidaten, TZ)
 
-    begin = dt.datetime.combine(vandaag, dt.time(0), TZ)
     einde = dt.datetime.combine(laatste + dt.timedelta(days=1), dt.time(0), TZ)
 
     def tonen(u):
         if not u["start"]:
             return vandaag <= u["datum"] <= laatste
+        # Wat nog bezig is blijft staan, ook als het gisteravond begon (darts tot 00:30).
         eind = u["eind"] or u["start"] + dt.timedelta(hours=3)
-        return eind > nu and begin <= u["start"] < einde
+        return eind > nu and u["start"] < einde
 
     items = [naar_json(u, zcfg) for u in uitz if tonen(u)]
     items.sort(key=lambda i: (i["start"], i["sport"], i["titel"]))
     viaplay.koppel(items, darts)
     goed, ongeldig = controleer.splits(items, fcfg["sporten"], zcfg["zenders"])
+    if r.bronnen["viaplay"].get("items") == 0 and any(i["sport"] == "darts" for i in goed):
+        # Viaplay mag leeg zijn buiten het seizoen, maar niet als de gids darts toont.
+        r.meldingen.append("viaplay: 0 sessies terwijl de gids darts toont (geblokkeerd of opmaak veranderd?)")
     lijst = toernooien.bouw(kalender, goed, vandaag, laatste)
 
     SCHEMA.write_text(json.dumps({

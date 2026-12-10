@@ -1,14 +1,11 @@
-# Elke ochtend vanaf 07:00 NL-tijd: bronnen ophalen, data committen, site publiceren.
-# Cron werkt in UTC en GitHub start geplande runs soms uren later. Daarom vier tijden;
-# run.py --dagelijks werkt bij zodra er die NL-dag nog geen gelukte run was.
-#   zomertijd: 05:02 UTC = 07:02   wintertijd: 06:02 UTC = 07:02
+# Elke twee uur: bronnen ophalen, data committen, site publiceren.
+# GitHub start geplande runs soms uren te laat, en vlak op het hele uur is het druk.
+# Daarom op :17. run.py --gepland slaat over als de laatste gelukte run minder dan
+# 100 minuten geleden was, zodat runs die tegelijk binnenkomen niet dubbel ophalen.
 name: Bijwerken
 on:
   schedule:
-    - cron: "2 5 * * *"
-    - cron: "2 6 * * *"
-    - cron: "32 6 * * *"
-    - cron: "2 7 * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -43,7 +40,7 @@ jobs:
         id: ophalen
         if: github.event_name != 'push'
         continue-on-error: true
-        run: python run.py ${{ github.event_name == 'schedule' && '--dagelijks' || '' }}
+        run: python run.py ${{ github.event_name == 'schedule' && '--gepland' || '' }}
 
       - name: Data committen
         id: commit
@@ -55,6 +52,7 @@ jobs:
             echo "nieuw=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "Data bijgewerkt $(TZ=Europe/Amsterdam date '+%Y-%m-%d %H:%M')"
+            git pull --rebase
             git push
             echo "nieuw=true" >> "$GITHUB_OUTPUT"
           fi

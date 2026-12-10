@@ -6,7 +6,7 @@ import sys
 import time
 import urllib.request
 
-UA = "Mozilla/5.0 (compatible; sportdashboard/0.1; persoonlijk overzicht, 1x per dag)"
+UA = "Mozilla/5.0 (compatible; sportdashboard/0.1; persoonlijk overzicht, elke 2 uur)"
 _ctx = None
 
 
