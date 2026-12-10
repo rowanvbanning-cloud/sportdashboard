@@ -75,5 +75,13 @@ class Herkennen(unittest.TestCase):
         self.assertEqual((r["competitie"], r["weergave"]), ("Wereldbeker Stavanger", ""))
 
 
+class Splits(unittest.TestCase):
+    def test_tvgids_ronde_apart(self):
+        from verwerk.herken import splits
+        self.assertEqual(splits({"titel": "Tennis: Next Gen ATP Finals · Dag 3", "sub": ""}),
+                         ("Next Gen ATP Finals", "Dag 3"))
+        self.assertEqual(splits({"titel": "Schaatsen: wereldbeker Stavanger", "sub": ""}),
+                         ("Wereldbeker Stavanger", ""))
+
 if __name__ == "__main__":
     unittest.main()

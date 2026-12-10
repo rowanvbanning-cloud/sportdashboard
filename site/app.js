@@ -2,14 +2,20 @@
 
 const TZ = "Europe/Amsterdam";
 const OPSLAG = "sportdashboard.v1";
+// Versie 2 (11-12-2026): standaard alleen padel, darts, voetbal en tennis; alle sporten als chip.
+// Een oudere opgeslagen sportkeuze gaat één keer terug naar die standaard.
+const VERSIE = 2;
+const VERVERS = 10 * 60e3; // zo vaak kijkt de app of er nieuwe data is
+const OUD = 8 * 3600e3; // elke twee uur bijwerken, plus speling omdat GitHub soms laat start
 const fmt = (opties) => new Intl.DateTimeFormat("nl-NL", { timeZone: TZ, ...opties });
 const fTijd = fmt({ hour: "2-digit", minute: "2-digit" });
 const fDag = fmt({ weekday: "short", day: "numeric", month: "short" });
+const fDagLang = fmt({ weekday: "long", day: "numeric", month: "long" });
 const fDatum = fmt({ day: "numeric", month: "short" });
 const fSleutel = fmt({ year: "numeric", month: "2-digit", day: "2-digit" });
 
 let data = null, filters = null, zenders = null, st = null;
-const openToernooien = new Set(); // blijft open bij het verversen van elke minuut
+const openToernooien = new Set(); // blijft open bij het opnieuw tekenen
 
 // ---- opslag -------------------------------------------------------------
 function laadStand() {
@@ -20,28 +26,50 @@ function bewaar() {
 }
 function beginStand() {
   const s = laadStand();
+  if ((s.versie ?? 1) < VERSIE) {
+    s.sport = {};
+    delete s.extra;
+    s.versie = VERSIE;
+  }
   s.tab ??= "vandaag";
   s.sport ??= {};
-  s.extra ??= {};
   s.diensten ??= {};
   s.atp ??= true;
   s.biljart ??= true;
   s.pool ??= true;
   s.kijkbaar ??= false;
   s.dicht ??= {};
-  for (const k of Object.keys(filters.sporten)) s.sport[k] ??= true;
+  for (const [k, v] of Object.entries(filters.sporten)) s.sport[k] ??= !!v.standaard;
   for (const [k, v] of Object.entries(zenders.diensten)) s.diensten[k] ??= v.heb_ik;
+  const vandaagS = dagSleutel(new Date());
+  for (const k of Object.keys(s.dicht)) if (k < vandaagS) delete s.dicht[k];
   return s;
 }
 
 // ---- hulpjes ------------------------------------------------------------
-const dagSleutel = (d) => fSleutel.format(d).split("-").join("");
+function dagSleutel(d) { // "20261211": sorteerbaar
+  const p = Object.fromEntries(fSleutel.formatToParts(d).map((x) => [x.type, x.value]));
+  return p.year + p.month + p.day;
+}
+function dagenVanaf(nu, n) { // middag als anker, zodat zomer- en wintertijd geen dag overslaan
+  const s = dagSleutel(nu);
+  return Array.from({ length: n }, (_, i) => new Date(Date.UTC(+s.slice(0, 4), +s.slice(4, 6) - 1, +s.slice(6) + i, 11)));
+}
+const hoofdletter = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const kort = (t) => String(t ?? "").replace(/^20\d\d\s+/, ""); // "2027 PDC World Darts Championship"
+const kortZender = (z) => z.replace(/\s*\(.*\)$/, ""); // "YouTube (Premier Padel)" -> "YouTube"
 const sportNaam = (k) => filters.sporten[k]?.naam ?? k;
-const isExtra = (k) => !!filters.sporten[k]?.extra;
-const sportAan = (k) => (!isExtra(k) || st.extra[k]) && st.sport[k];
+const sportAan = (k) => !!st.sport[k];
 const eind = (u) => u.eind ? new Date(u.eind) : new Date(new Date(u.start).getTime() + 3 * 3600e3);
+const opStart = (a, b) => a.tijd_volgt - b.tijd_volgt || a.start.localeCompare(b.start);
+const bezig = (u, nu) => !u.tijd_volgt && new Date(u.start) <= nu && nu < eind(u);
 
+function volgorde() {
+  const alle = Object.keys(filters.sporten);
+  const vast = (filters.volgorde ?? []).filter((k) => alle.includes(k));
+  return [...vast, ...alle.filter((k) => !vast.includes(k))];
+}
 function zichtbaar(u) {
   if (!sportAan(u.sport)) return false;
   if (u.sport === "tennis" && u.sub === "atp" && !st.atp) return false;
@@ -55,9 +83,8 @@ function kijkbaar(lijstZenders) {
     return !d || st.diensten[d];
   });
 }
-function zenderTekst(u) {
-  const t = u.zenders.join(", ");
-  return u.gratis ? `${esc(t)} · <span class="gratis">gratis</span>` : esc(t);
+function lopend(nu) {
+  return data.uitzendingen.filter((u) => zichtbaar(u) && (u.tijd_volgt || eind(u) > nu));
 }
 
 // ---- rijen --------------------------------------------------------------
@@ -65,67 +92,63 @@ function zenderTekst(u) {
 function partijen(u) {
   if (!u.partijen?.length) return "";
   return `<ol class="partijen">${u.partijen.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>
-    <div class="partijen-uitleg">Speelvolgorde. De eerste partij begint om ${fTijd.format(new Date(u.start))}, de rest volgt na elkaar.</div>`;
+    <div class="partijen-uitleg">In deze volgorde, vanaf ${fTijd.format(new Date(u.start))}.</div>`;
 }
 function rij(u, nu) {
-  const start = new Date(u.start);
-  const bezig = !u.tijd_volgt && u.soort === "live" && start <= nu && nu < eind(u);
+  const nuLive = u.soort === "live" && bezig(u, nu);
   const uit = st.kijkbaar && !kijkbaar(u.zenders);
-  const hoofd = u.titel || u.competitie;
-  const comp = u.titel ? u.competitie : "";
-  const label = bezig ? '<span class="label live">nu live</span>'
-    : u.soort === "live" ? '<span class="label live">live</span>'
-    : '<span class="label">samenvatting</span>';
-  const kleur = `style="--kleur:var(--${u.sport})"`;
+  // Een wedstrijd ("STVV - Ajax") bovenaan; anders het toernooi bovenaan en de ronde eronder.
+  const wedstrijd = /\s[-–]\s/.test(u.titel);
+  const [boven, onder] = wedstrijd || !u.competitie ? [u.titel, u.competitie] : [u.competitie, u.titel];
+  const hoofd = hoofdletter(kort(boven || onder));
+  const comp = boven ? hoofdletter(kort(onder)) : "";
+  const label = nuLive ? '<span class="label live">nu live</span>'
+    : u.soort === "samenvatting" ? '<span class="label">samenvatting</span>' : "";
   const waarschuwing = u.status === "onzeker"
     ? `<div class="waarschuwing">⚠️ Onzeker${u.afwijking ? ` (${esc(u.afwijking)})` : ""}</div>` : "";
-  return `<div class="rij${bezig ? " nu" : ""}${uit ? " uit" : ""}">
-    <div class="tijd${u.tijd_volgt ? " volgt" : ""}">${u.tijd_volgt ? "tijd volgt" : fTijd.format(start)}</div>
-    <div class="sport" ${kleur}>${esc(sportNaam(u.sport))}</div>
+  return `<div class="rij${nuLive ? " nu" : ""}${uit ? " uit" : ""}">
+    <div class="tijd${u.tijd_volgt ? " volgt" : ""}">${u.tijd_volgt ? "tijd volgt" : fTijd.format(new Date(u.start))}</div>
     <div class="wat">
       <div class="titel">${esc(hoofd)}${label}</div>
-      <div class="onder">${comp ? `<span>${esc(comp)}</span>` : ""}<span class="sport" ${kleur}>${esc(sportNaam(u.sport))}</span><span class="waar-klein">${zenderTekst(u)}</span></div>
+      <div class="onder"><span class="sport" style="--kleur:var(--${u.sport})">${esc(sportNaam(u.sport))}</span>${comp ? `<span class="comp">${esc(comp)}</span>` : ""}</div>
       ${partijen(u)}
       ${waarschuwing}
     </div>
-    <div class="waar">${zenderTekst(u)}</div>
+    <div class="waar">${u.zenders.map((z) => `<span>${esc(kortZender(z))}</span>`).join("")}${u.gratis ? '<span class="gratis">gratis</span>' : ""}</div>
   </div>`;
 }
-
-function lopend(nu) {
-  return data.uitzendingen.filter((u) => zichtbaar(u) && (u.tijd_volgt || eind(u) > nu));
-}
+const rijen = (lijst, nu) => lijst.map((u) => rij(u, nu)).join("");
 
 // ---- schermen -----------------------------------------------------------
 function vandaag(nu) {
-  const vandaagS = dagSleutel(nu);
-  const lijst = lopend(nu).filter((u) => dagSleutel(new Date(u.start)) === vandaagS);
-  if (!lijst.length) return '<p class="leeg">Vandaag niets gevonden voor deze filters.</p>';
-  const isNu = (u) => !u.tijd_volgt && u.soort === "live" && new Date(u.start) <= nu;
-  const nuBezig = lijst.filter(isNu);
-  const straks = lijst.filter((u) => !isNu(u)).sort((a, b) => a.tijd_volgt - b.tijd_volgt || a.start.localeCompare(b.start));
+  const [vandaagS, morgenS] = dagenVanaf(nu, 2).map(dagSleutel);
+  const lijst = lopend(nu);
+  const opDag = (s) => (u) => dagSleutel(new Date(u.start)) === s;
+  // Wat nu live is staat bovenaan, ook als het gisteravond begon.
+  const nuLive = lijst.filter((u) => u.soort === "live" && bezig(u, nu)).sort(opStart);
+  const straks = lijst.filter((u) => opDag(vandaagS)(u) && !nuLive.includes(u)).sort(opStart);
+  const morgen = lijst.filter(opDag(morgenS)).sort(opStart);
   let html = "";
-  if (nuBezig.length) html += `<h2 class="dag nu-kop">Nu bezig</h2>${nuBezig.map((u) => rij(u, nu)).join("")}`;
-  if (straks.length) html += `<h2 class="dag">${nuBezig.length ? "Straks" : "Vandaag"}</h2>${straks.map((u) => rij(u, nu)).join("")}`;
+  if (nuLive.length) html += `<h2 class="dag nu-kop">Nu live</h2>${rijen(nuLive, nu)}`;
+  html += `<h2 class="dag">${nuLive.length ? "Straks" : "Vandaag"}</h2>`;
+  html += straks.length ? rijen(straks, nu) : `<p class="leeg">${nuLive.length ? "Verder niets meer vandaag." : "Vandaag niets voor deze sporten."}</p>`;
+  html += `<h2 class="dag">Morgen <span class="aantal">· ${esc(fDag.format(dagenVanaf(nu, 2)[1]))}</span></h2>`;
+  html += morgen.length ? rijen(morgen, nu) : '<p class="leeg">Morgen niets voor deze sporten.</p>';
+  html += '<button type="button" class="verder" data-tab="week">Hele week bekijken</button>';
   return html;
 }
 
 function week(nu) {
   const lijst = lopend(nu);
-  let html = "";
-  for (let i = 0; i < 7; i++) {
-    const dag = new Date(nu.getTime() + i * 864e5);
+  return dagenVanaf(nu, 7).map((dag, i) => {
     const s = dagSleutel(dag);
-    const items = lijst.filter((u) => dagSleutel(new Date(u.start)) === s)
-      .sort((a, b) => a.tijd_volgt - b.tijd_volgt || a.start.localeCompare(b.start));
-    const naam = i === 0 ? "Vandaag" : i === 1 ? "Morgen" : fDag.format(dag);
-    const open = !st.dicht[s];
-    html += `<details data-dag="${s}" ${open ? "open" : ""}>
-      <summary class="dag"><span>${esc(naam)}${i > 1 ? "" : ` · ${esc(fDag.format(dag))}`} <span class="aantal">· ${items.length}</span></span></summary>
-      ${items.length ? items.map((u) => rij(u, nu)).join("") : '<p class="leeg">Niets voor deze filters.</p>'}
+    const items = lijst.filter((u) => dagSleutel(new Date(u.start)) === s).sort(opStart);
+    const naam = i === 0 ? `Vandaag · ${fDag.format(dag)}` : i === 1 ? `Morgen · ${fDag.format(dag)}` : fDag.format(dag);
+    return `<details data-dag="${s}" ${st.dicht[s] ? "" : "open"}>
+      <summary class="dag"><span>${esc(naam)} <span class="aantal">· ${items.length}</span></span></summary>
+      ${items.length ? rijen(items, nu) : '<p class="leeg">Niets voor deze sporten.</p>'}
     </details>`;
-  }
-  return html;
+  }).join("");
 }
 
 function periode(t) {
@@ -137,16 +160,16 @@ function periode(t) {
 function toernooien(nu) {
   const perId = new Map(data.uitzendingen.map((u) => [u.id, u]));
   const lijst = data.toernooien.filter((t) => zichtbaar({ sport: t.sport, sub: t.sub }));
-  if (!lijst.length) return '<p class="leeg">Geen toernooien voor deze filters.</p>';
+  if (!lijst.length) return '<p class="leeg">Geen toernooien voor deze sporten.</p>';
   return lijst.map((t) => {
     const uitz = t.uitzendingen.map((id) => perId.get(id)).filter((u) => u && (u.tijd_volgt || eind(u) > nu));
-    const info = [periode(t), t.plaats, t.zenders.length ? t.zenders.join(", ") : "zender nog onbekend"]
+    const info = [periode(t), t.plaats, t.zenders.length ? t.zenders.map(kortZender).join(", ") : "zender nog onbekend"]
       .filter(Boolean).map(esc).join(" · ");
     const binnen = uitz.length
       ? uitz.map((u) => rij({ ...u, titel: u.titel || u.competitie, competitie: fDag.format(new Date(u.start)) }, nu)).join("")
       : '<p class="leeg">Nog geen uitzendingen in de gids.</p>';
     return `<details class="toernooi" data-toernooi="${esc(t.id)}" ${openToernooien.has(t.id) ? "open" : ""}>
-      <summary><span class="naam">${esc(t.naam)}${t.lopend ? '<span class="lopend">bezig</span>' : ""}</span>
+      <summary><span class="naam">${esc(kort(t.naam))}${t.lopend ? '<span class="lopend">bezig</span>' : ""}</span>
       <span class="info"><span class="sport" style="--kleur:var(--${t.sport})">${esc(sportNaam(t.sport))}</span> · ${info}</span></summary>
       <div class="uitz">${binnen}</div>
     </details>`;
@@ -154,48 +177,55 @@ function toernooien(nu) {
 }
 
 // ---- filters en instellingen -------------------------------------------
-function chip(tekst, aan, actie, klein = false) {
-  return `<button type="button" class="chip${klein ? " klein" : ""}" aria-pressed="${aan}" data-actie="${actie}">${esc(tekst)}</button>`;
-}
 function tekenFilters() {
-  let html = "";
-  for (const k of Object.keys(filters.sporten)) {
-    if (isExtra(k) && !st.extra[k]) continue;
-    html += chip(sportNaam(k), st.sport[k], `sport:${k}`);
-  }
-  const subs = [];
-  if (sportAan("tennis")) subs.push(chip("ATP", st.atp, "atp", true));
-  if (sportAan("biljart")) subs.push(chip("Biljart", st.biljart, "biljart", true), chip("Pool", st.pool, "pool", true));
-  if (subs.length) html += `<span class="scheiding"></span>${subs.join("")}`;
-  html += `<span class="scheiding"></span><label class="schakel"><input type="checkbox" data-actie="kijkbaar" ${st.kijkbaar ? "checked" : ""}>Alleen wat ik kan kijken</label>`;
-  document.getElementById("filters").innerHTML = html;
+  document.getElementById("filters").innerHTML = volgorde().map((k) =>
+    `<button type="button" class="chip" aria-pressed="${sportAan(k)}" data-actie="sport:${k}">${esc(sportNaam(k))}</button>`).join("");
 }
 function tekenInstellingen() {
   const schakel = (tekst, aan, actie) =>
     `<label class="schakel"><span>${esc(tekst)}</span><input type="checkbox" data-actie="${actie}" ${aan ? "checked" : ""}></label>`;
-  document.getElementById("extra-sporten").innerHTML = Object.keys(filters.sporten).filter(isExtra)
-    .map((k) => schakel(sportNaam(k), st.extra[k], `extra:${k}`)).join("");
-  document.getElementById("diensten").innerHTML = Object.entries(zenders.diensten)
+  const diensten = Object.entries(zenders.diensten)
     .map(([k, d]) => schakel(d.naam + (d.gratis ? " (gratis)" : ""), st.diensten[k], `dienst:${k}`)).join("");
+  const b = data.bijgewerkt ? new Date(data.bijgewerkt) : null;
+  document.getElementById("instellingen-inhoud").innerHTML = `
+    <section>
+      <h3>Wat ik kan kijken</h3>
+      <div class="schakel-lijst">${schakel("Alleen wat ik kan kijken", st.kijkbaar, "kijkbaar")}</div>
+      <p class="uitleg">Staat dit aan, dan wordt wat je niet kunt kijken grijs. Dit heb je:</p>
+      <div class="schakel-lijst">${diensten}</div>
+    </section>
+    <section>
+      <h3>Binnen een sport</h3>
+      <div class="schakel-lijst">
+        ${schakel("Tennis: ATP", st.atp, "atp")}
+        ${schakel("Biljart: driebanden", st.biljart, "biljart")}
+        ${schakel("Biljart: pool", st.pool, "pool")}
+      </div>
+    </section>
+    <section>
+      <h3>Gegevens</h3>
+      <p class="uitleg">${b ? `Bijgewerkt ${esc(fDagLang.format(b))} om ${esc(fTijd.format(b))}. ` : ""}Elke twee uur komt er nieuwe data; de app haalt die zelf op.</p>
+    </section>`;
 }
 
-function bijgewerkt(nu) {
-  const el = document.getElementById("bijgewerkt");
+function kop(nu) {
+  document.getElementById("datum").textContent = hoofdletter(fDagLang.format(nu));
+  document.getElementById("klok").textContent = fTijd.format(nu);
   const melding = document.getElementById("melding");
-  if (!data.bijgewerkt) { el.textContent = ""; return; }
-  const b = new Date(data.bijgewerkt);
-  const dagen = { [dagSleutel(nu)]: "vandaag", [dagSleutel(new Date(nu - 864e5))]: "gisteren" };
-  el.textContent = `Bijgewerkt: ${dagen[dagSleutel(b)] ?? fDatum.format(b)} ${fTijd.format(b)}`;
   let tekst = "";
-  if (data.update_mislukt) tekst = `Update mislukt. Je ziet de stand van ${fDatum.format(b)} ${fTijd.format(b)}.`;
-  else if (nu - b > 24 * 3600e3) tekst = "De gegevens zijn ouder dan 24 uur. De dagelijkse update is waarschijnlijk niet gelukt.";
+  if (data.bijgewerkt) {
+    const b = new Date(data.bijgewerkt);
+    const wanneer = `${fDag.format(b)} ${fTijd.format(b)}`;
+    if (data.update_mislukt) tekst = `Bijwerken lukte niet. Je ziet de stand van ${wanneer}.`;
+    else if (nu - b > OUD) tekst = `Deze gegevens zijn van ${wanneer}. Het bijwerken loopt achter.`;
+  }
   melding.hidden = !tekst;
   melding.textContent = tekst;
 }
 
 function teken() {
   const nu = new Date();
-  bijgewerkt(nu);
+  kop(nu);
   document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === st.tab));
   tekenFilters();
   const scherm = { vandaag, week, toernooien }[st.tab] ?? vandaag;
@@ -205,49 +235,72 @@ function teken() {
 function actie(a, waarde) {
   const [soort, sleutel] = a.split(":");
   if (soort === "sport") st.sport[sleutel] = !st.sport[sleutel];
-  else if (soort === "extra") { st.extra[sleutel] = waarde; st.sport[sleutel] = waarde; }
   else if (soort === "dienst") st.diensten[sleutel] = waarde;
-  else if (soort === "kijkbaar") st.kijkbaar = waarde;
-  else if (soort in st) st[soort] = !st[soort];
+  else if (soort in st) st[soort] = waarde ?? !st[soort];
   bewaar();
   teken();
+}
+function naarTab(tab) {
+  st.tab = tab;
+  bewaar();
+  teken();
+  window.scrollTo(0, 0);
+}
+
+// ---- gegevens ophalen ---------------------------------------------------
+const haal = (pad) => fetch(pad, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(pad); return r.json(); });
+let laatstGehaald = Date.now();
+async function ververs() {
+  // Een app op het beginscherm blijft in het geheugen staan: zelf nieuwe data ophalen.
+  if (Date.now() - laatstGehaald < 60e3) return;
+  laatstGehaald = Date.now();
+  try {
+    const nieuw = await haal("data/schedule.json");
+    if (nieuw.bijgewerkt !== data.bijgewerkt) { data = nieuw; teken(); }
+  } catch { /* geen verbinding: de vorige gegevens blijven staan */ }
 }
 
 // ---- start --------------------------------------------------------------
 async function start() {
   try {
-    const haal = (pad) => fetch(pad, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(pad); return r.json(); });
     [data, filters, zenders] = await Promise.all([haal("data/schedule.json"), haal("config/filters.json"), haal("config/zenders.json")]);
   } catch (e) {
     document.getElementById("inhoud").innerHTML = '<p class="leeg">De gegevens konden niet worden geladen. Probeer het later opnieuw.</p>';
     return;
   }
   st = beginStand();
+  bewaar();
 
   document.querySelector(".tabs").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-tab]");
-    if (b) { st.tab = b.dataset.tab; bewaar(); teken(); }
+    if (b) naarTab(b.dataset.tab);
   });
   document.getElementById("filters").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-actie]");
     if (b) actie(b.dataset.actie);
   });
-  document.getElementById("filters").addEventListener("change", (e) => {
-    if (e.target.dataset.actie) actie(e.target.dataset.actie, e.target.checked);
-  });
   const paneel = document.getElementById("instellingen");
   document.getElementById("instellingen-knop").addEventListener("click", () => { tekenInstellingen(); paneel.showModal(); });
   paneel.addEventListener("change", (e) => { if (e.target.dataset.actie) actie(e.target.dataset.actie, e.target.checked); });
   paneel.addEventListener("click", (e) => { if (e.target === paneel) paneel.close(); });
-  document.getElementById("inhoud").addEventListener("toggle", (e) => {
+  const inhoud = document.getElementById("inhoud");
+  inhoud.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-tab]");
+    if (b) naarTab(b.dataset.tab);
+  });
+  inhoud.addEventListener("toggle", (e) => {
     const d = e.target.closest("details[data-dag]");
     if (d) { st.dicht[d.dataset.dag] = !d.open; bewaar(); }
     const t = e.target.closest("details[data-toernooi]");
     if (t) t.open ? openToernooien.add(t.dataset.toernooi) : openToernooien.delete(t.dataset.toernooi);
   }, true);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") { teken(); ververs(); }
+  });
 
   teken();
-  setInterval(teken, 60e3);
+  setInterval(teken, 30e3);
+  setInterval(ververs, VERVERS);
 }
 
 start();

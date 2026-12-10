@@ -1,6 +1,6 @@
 # Sport op tv
 
-Laat zien welke sport er vandaag en de komende week op tv of op een stream is: dag, tijd en zender. Elke ochtend vanaf 07:00 werkt GitHub het automatisch bij (GitHub start soms later; de eerste run van de dag telt). De site is statisch (HTML, CSS en een beetje JS) en draait op GitHub Pages.
+Laat zien welke sport er vandaag en de komende week op tv of op een stream is: dag, tijd en zender. GitHub werkt het elke twee uur bij (GitHub start geplande runs soms later), en de app haalt nieuwe data zelf op zodra je hem opent. De site is statisch (HTML, CSS en een beetje JS) en draait op GitHub Pages.
 
 ## Waar de gegevens vandaan komen
 
@@ -17,7 +17,7 @@ Laat zien welke sport er vandaag en de komende week op tv of op een stream is: d
 
 ## Aanpassen
 
-- `config/filters.json`: welke sporten, trefwoorden, wat eruit moet (geen snooker), en de voetbalregels (Ajax, klassiekers, Oranje, Europees, beker). Clubs en schrijfwijzen staan onder `voetbal.clubs`.
+- `config/filters.json`: welke sporten (`standaard` = chip standaard aan, `volgorde` = volgorde van de chips), trefwoorden, wat eruit moet (geen snooker), en de voetbalregels (Ajax, klassiekers, Oranje, Europees, beker). Clubs en schrijfwijzen staan onder `voetbal.clubs`.
 - `config/zenders.json`: zenders, bij welke dienst ze horen, wat gratis is en wat je standaard hebt (`heb_ik`). Op de site zelf kun je dit ook per apparaat wijzigen via het tandwieltje.
 
 Na een wijziging in `config/` of `site/` publiceert GitHub de site vanzelf opnieuw.
@@ -30,7 +30,7 @@ Na een wijziging in `config/` of `site/` publiceert GitHub de site vanzelf opnie
 
 ## Als er iets misgaat
 
-`data/rapport.json` laat per bron zien of hij werkte, hoeveel items hij gaf, en hoeveel conflicten er waren. Valt één bron uit, dan gaat de run door. Vallen alle gidsen uit, dan blijft de data van gisteren staan en toont de site "update mislukt". Is de data ouder dan 24 uur, dan zie je bovenaan een melding.
+`data/rapport.json` laat per bron zien of hij werkte, hoeveel items hij gaf, en hoeveel conflicten er waren. Valt één bron uit, dan gaat de run door. Vallen alle gidsen uit, dan blijft de data van gisteren staan en toont de site "update mislukt". Is de data ouder dan 8 uur, dan zie je bovenaan een melding.
 
 ## Bekende gaten
 

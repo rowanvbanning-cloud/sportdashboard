@@ -39,7 +39,9 @@ def splits(item):
     if not rest:
         return item["titel"], ""
     if comp.lower() in ALLEEN_SPORT:
-        return rest[:1].upper() + rest[1:], ""
+        # tvgids: 'Tennis: Next Gen ATP Finals · Dag 3' -> toernooi en ronde apart
+        toernooi, _, ronde = rest.partition(" · ")
+        return toernooi[:1].upper() + toernooi[1:], ronde
     return comp, rest
 
 

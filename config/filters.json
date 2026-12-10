@@ -1,13 +1,14 @@
 {
-  "_uitleg": "Per sport: 'zoek' = trefwoorden (regex, hoofdletters maken niet uit) in titel of ondertitel uit de tv-gids. 'uit' = wat er nooit in mag. 'alleen_als' = minstens één hiervan moet erin staan. Volgorde telt: de eerste sport die past, wint. 'standaard' = filterchip standaard aan.",
+  "_uitleg": "Per sport: 'zoek' = trefwoorden (regex, hoofdletters maken niet uit) in titel of ondertitel uit de tv-gids. 'uit' = wat er nooit in mag. 'alleen_als' = minstens één hiervan moet erin staan. Volgorde telt: de eerste sport die past, wint. 'standaard' = filterchip standaard aan (Rowan, 11-12: padel, darts, voetbal en tennis). 'volgorde' = volgorde van de chips in de app.",
   "samenvatting": "hoogtepunten|highlights|samenvatting",
+  "volgorde": ["padel", "darts", "voetbal", "tennis", "schaatsen", "biljart", "shorttrack", "f1", "hockey", "wielrennen"],
   "sporten": {
     "shorttrack": {
-      "naam": "Shorttrack", "standaard": false, "extra": true,
+      "naam": "Shorttrack", "standaard": false,
       "zoek": ["short ?track"]
     },
     "schaatsen": {
-      "naam": "Schaatsen", "standaard": true,
+      "naam": "Schaatsen", "standaard": false,
       "zoek": ["schaats", "speed skating", "langebaan"],
       "uit": ["kunstschaats", "figure skating"]
     },
@@ -23,7 +24,7 @@
       "uit": ["darts helden", "darts show", "years of PDC", "gevangen door darts", "brothers in darts"]
     },
     "biljart": {
-      "naam": "Biljart & pool", "standaard": true,
+      "naam": "Biljart & pool", "standaard": false,
       "zoek": ["biljart", "driebanden", "carambole", "3-cushion", "three cushion", "\\bpool\\b", "9-ball", "nine-?ball", "mosconi"],
       "uit": ["snooker"],
       "sub": {"pool": ["\\bpool\\b", "9-ball", "nine-?ball", "mosconi"], "biljart": ["."]}
@@ -33,18 +34,18 @@
       "zoek": ["padel"]
     },
     "f1": {
-      "naam": "Formule 1", "standaard": false, "extra": true,
+      "naam": "Formule 1", "standaard": false,
       "zoek": ["formule 1", "formula 1", "\\bF1\\b"],
       "uit": ["F1 Academy", "faster food", "slipstream", "race café", "macau"]
     },
     "hockey": {
-      "naam": "Hockey", "standaard": false, "extra": true,
+      "naam": "Hockey", "standaard": false,
       "zoek": ["hockey"],
       "uit": ["ijshockey", "ice hockey", "\\bNHL\\b", "rolstoel"],
       "alleen_als": ["pro league", "nederland", "oranje", "\\bWK\\b", "\\bEK\\b", "world cup", "olympi", "hoofdklasse.*finale", "finale.*hoofdklasse"]
     },
     "wielrennen": {
-      "naam": "Wielrennen", "standaard": false, "extra": true,
+      "naam": "Wielrennen", "standaard": false,
       "zoek": ["wielren", "cycling", "cyclo-?cross", "veldrijden", "tour de france", "giro d", "vuelta"],
       "uit": ["cycling show"],
       "alleen_als": ["tour de france", "giro d", "vuelta", "\\bWK\\b", "world championship", "wereldbeker", "world cup", "omloop", "strade bianche", "sanremo", "san remo", "e3", "gent-wevelgem", "ronde van vlaanderen", "tour of flanders", "roubaix", "amstel", "waalse pijl", "fl[eè]che wallonne", "luik", "li[eè]ge"]
