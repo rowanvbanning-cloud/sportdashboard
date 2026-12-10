@@ -10,6 +10,13 @@ TOKEN = re.compile(r'data-chidx="(\d+)"|data-episode="\d+"')
 TITEL = re.compile(r'program__title">\s*(.*?)\s*</h3>', re.S)
 TIJD = re.compile(r'data-start="(\d+)" data-eind="(\d+)"')
 LABEL = re.compile(r'label--(live|rerun)\b')
+DISCIPLINE = re.compile(r'<p class="program__description--discipline">(.*?)</p>', re.S)
+
+
+def _titel(ruw):
+    """'Tennis: Next Gen ATP Finals<p ...discipline>Dag 3</p>' -> 'Tennis: Next Gen ATP Finals · Dag 3'."""
+    t = DISCIPLINE.sub(r" · \1", ruw)
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", "", t)).split())
 
 
 class VerkeerdeDag(Exception):
@@ -37,7 +44,7 @@ def parse(pagina, namen, datum, tz):
             "zender": namen[kanaal - 1],
             "start": dt.datetime.fromtimestamp(int(tijd[1]), dt.timezone.utc),
             "eind": dt.datetime.fromtimestamp(int(tijd[2]), dt.timezone.utc),
-            "titel": html.unescape(re.sub(r"<[^>]+>", "", titel[1])).strip(),
+            "titel": _titel(titel[1]),
             "sub": "",
             "live": "live" in labels,
             "eerste": "rerun" not in labels,
@@ -49,8 +56,8 @@ def parse(pagina, namen, datum, tz):
 
 
 def haal(datums, zenders, tz, per_pagina=3):
-    vandaag = datums[0]
     """zenders: {tvgids-id: zendernaam}. Drie zenders per pagina scheelt verzoeken."""
+    vandaag = datums[0]
     ids = list(zenders)
     groepen = [ids[i:i + per_pagina] for i in range(0, len(ids), per_pagina)]
     items, fouten = [], []
@@ -63,9 +70,13 @@ def haal(datums, zenders, tz, per_pagina=3):
                 items += parse(http.get_text(url), [zenders[g] for g in groep], datum, tz)
             except VerkeerdeDag as e:
                 fouten.append(str(e))
-                break  # verder vooruit heeft geen zin
+                return _klaar(items, fouten)  # verder vooruit heeft geen zin
             except Exception as e:
                 fouten.append(f"{url}: {type(e).__name__}: {e}"[:200])
+    return _klaar(items, fouten)
+
+
+def _klaar(items, fouten):
     if not items:
         raise RuntimeError("; ".join(fouten) or "tvgids.nl leverde niets")
     return items, fouten

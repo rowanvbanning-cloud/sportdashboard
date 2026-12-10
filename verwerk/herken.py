@@ -19,7 +19,7 @@ def norm(naam):
 
 def teams(tekst):
     """'Serie A: Cagliari - Venezia FC' -> ['Cagliari', 'Venezia FC']."""
-    deel = tekst.split(": ", 1)[-1]
+    deel = tekst.split(": ", 1)[-1].split(" · ")[-1]  # tvgids: 'Voetbal: LaLiga · A - B'
     stukken = re.split(r"\s+[-–]\s+|\s+vs\.?\s+", deel)
     return [s.strip() for s in stukken] if len(stukken) == 2 else []
 

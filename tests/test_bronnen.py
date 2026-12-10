@@ -34,6 +34,12 @@ class Bronnen(unittest.TestCase):
         self.assertEqual(schaatsen[0]["start"].astimezone(TZ).strftime("%H:%M"), "14:05")
         self.assertTrue(schaatsen[0]["live"])
 
+    def test_tvgids_ronde_in_titel_zonder_witruimte(self):
+        items = tvgids.parse(lees("tvgids_12-12-2026_viaplaytv-ziggosport2-npo1.html"),
+                             ["Viaplay TV", "Ziggo Sport 2", "NPO 1"], dt.date(2026, 12, 12), TZ)
+        self.assertFalse([i["titel"] for i in items if "\n" in i["titel"] or "  " in i["titel"]])
+        self.assertTrue(any(" · " in i["titel"] for i in items))
+
     def test_tvgids_verkeerde_dag(self):
         with self.assertRaises(tvgids.VerkeerdeDag):
             tvgids.parse(lees("tvgids_12-12-2026_viaplaytv-ziggosport2-npo1.html"),
