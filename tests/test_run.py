@@ -51,5 +51,14 @@ class Run(unittest.TestCase):
             self.assertFalse(json.loads(rapport.read_text())["bronnen"]["ziggogo"]["ok"])
 
 
+class Meldingen(unittest.TestCase):
+    def test_lege_seizoensbron_geeft_geen_melding(self):
+        r = run.Rapport()
+        r.bron("uefa", lambda: [])
+        r.bron("wta", lambda: [])
+        self.assertEqual(r.bronnen["uefa"], {"ok": True, "items": 0})
+        self.assertEqual(r.meldingen, ["wta: leverde 0 items (opmaak van de site veranderd?)"])
+
+
 if __name__ == "__main__":
     unittest.main()

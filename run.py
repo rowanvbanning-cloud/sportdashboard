@@ -20,6 +20,10 @@ SCHEMA = MAP / "data" / "schedule.json"
 RAPPORT = MAP / "data" / "rapport.json"
 DAGEN = 8  # vandaag + 7
 GIDSEN = ("ziggogo", "tvgids", "nos")
+# Bronnen die gewoon leeg kunnen zijn: UEFA tussen twee speelrondes, Viaplay buiten het
+# darts-seizoen, Premier Padel in een week zonder toernooi. Een kapotte bron valt al uit
+# met een fout (ok: false); 0 items is hier dus geen alarm.
+MAG_LEEG = {"uefa", "viaplay", "padel-schema"}
 
 
 def laad(naam):
@@ -42,7 +46,7 @@ class Rapport:
             return None
         aantal = len(uitkomst[0] if isinstance(uitkomst, tuple) else uitkomst)
         self.bronnen[naam] = {"ok": True, "items": aantal}
-        if not aantal:
+        if not aantal and naam not in MAG_LEEG:
             self.meldingen.append(f"{naam}: leverde 0 items (opmaak van de site veranderd?)")
         return uitkomst
 
