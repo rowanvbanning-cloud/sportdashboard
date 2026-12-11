@@ -1,13 +1,13 @@
 {
- "run": "2026-12-11T00:23+01:00",
+ "run": "2026-12-11T15:58+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4515
+   "items": 4526
   },
   "tvgids": {
    "ok": true,
-   "items": 5377
+   "items": 5409
   },
   "nos": {
    "ok": true,
@@ -46,12 +46,10 @@
    "items": 23
   }
  },
- "meldingen": [
-  "uefa: leverde 0 items (opmaak van de site veranderd?)"
- ],
- "uitzendingen": 50,
- "onzeker": 1,
- "conflicten": 0,
+ "meldingen": [],
+ "uitzendingen": 51,
+ "onzeker": 3,
+ "conflicten": 1,
  "toernooien": 51,
  "ongeldig": []
 }
