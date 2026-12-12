@@ -1,13 +1,13 @@
 {
- "run": "2026-12-11T15:58+01:00",
+ "run": "2026-12-12T09:12+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4526
+   "items": 4500
   },
   "tvgids": {
    "ok": true,
-   "items": 5409
+   "items": 5320
   },
   "nos": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "padel-schema": {
    "ok": true,
-   "items": 3
+   "items": 2
   },
   "viaplay": {
    "ok": true,
@@ -48,8 +48,8 @@
  },
  "meldingen": [],
  "uitzendingen": 51,
- "onzeker": 3,
- "conflicten": 1,
+ "onzeker": 1,
+ "conflicten": 0,
  "toernooien": 51,
  "ongeldig": []
 }
