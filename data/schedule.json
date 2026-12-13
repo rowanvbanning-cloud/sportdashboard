@@ -1,35 +1,15 @@
 {
- "bijgewerkt": "2026-12-13T01:02+01:00",
+ "bijgewerkt": "2026-12-13T14:21+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
   {
-   "id": "d8914d3284",
-   "sport": "padel",
-   "sub": null,
-   "competitie": "Premier Padel Finals",
-   "titel": "Finale",
-   "start": "2026-12-13T11:00+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "YouTube (Premier Padel)"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "padel"
-   ]
-  },
-  {
-   "id": "69d8f7fe28",
+   "id": "e60b72c77d",
    "sport": "tennis",
    "sub": null,
    "competitie": "NK tennis",
-   "titel": "finale (m)",
-   "start": "2026-12-13T12:00+01:00",
+   "titel": "kijk live naar de finale bij de mannen tussen Visker en Jong",
+   "start": "2026-12-13T12:40+01:00",
    "eind": null,
    "tijd_volgt": false,
    "zenders": [
@@ -72,6 +52,26 @@
    ]
   },
   {
+   "id": "3caa2a4e67",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Kijk live naar de wereldbeker in Glasgow met van Empel voorin (v)",
+   "titel": "",
+   "start": "2026-12-13T13:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
    "id": "e941eb8a66",
    "sport": "wielrennen",
    "sub": null,
@@ -93,32 +93,12 @@
    ]
   },
   {
-   "id": "5e3eb3bccb",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Glasgow (v)",
-   "titel": "",
-   "start": "2026-12-13T13:40+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "b15b98605a",
+   "id": "6b1471684a",
    "sport": "tennis",
    "sub": null,
    "competitie": "NK tennis",
    "titel": "finale (v)",
-   "start": "2026-12-13T14:00+01:00",
+   "start": "2026-12-13T14:15+01:00",
    "eind": null,
    "tijd_volgt": false,
    "zenders": [
@@ -1246,9 +1226,7 @@
    "zenders": [
     "YouTube (Premier Padel)"
    ],
-   "uitzendingen": [
-    "d8914d3284"
-   ],
+   "uitzendingen": [],
    "bron": "padel",
    "niveau": null,
    "lopend": true,
@@ -1325,8 +1303,8 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "69d8f7fe28",
-    "b15b98605a"
+    "e60b72c77d",
+    "6b1471684a"
    ],
    "bron": "gids",
    "niveau": null,
@@ -1372,12 +1350,12 @@
     "1cb259d805",
     "a00af6572b",
     "9c85d63812",
-    "5e3eb3bccb",
-    "e4518ffb99",
     "b1f284ab01",
     "4fb4c3994a",
     "eba0836f60",
-    "72f9db78ed"
+    "72f9db78ed",
+    "3caa2a4e67",
+    "e4518ffb99"
    ],
    "bron": "gids",
    "niveau": null,
