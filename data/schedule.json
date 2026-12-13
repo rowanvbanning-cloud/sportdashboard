@@ -1,15 +1,15 @@
 {
- "bijgewerkt": "2026-12-12T09:12+01:00",
+ "bijgewerkt": "2026-12-13T01:02+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
   {
-   "id": "072e50b9ef",
+   "id": "d8914d3284",
    "sport": "padel",
    "sub": null,
    "competitie": "Premier Padel Finals",
-   "titel": "Halve finales",
-   "start": "2026-12-12T11:00+01:00",
+   "titel": "Finale",
+   "start": "2026-12-13T11:00+01:00",
    "eind": null,
    "tijd_volgt": false,
    "zenders": [
@@ -24,143 +24,23 @@
    ]
   },
   {
-   "id": "45d399a8af",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 2",
-   "start": "2026-12-12T13:30+01:00",
-   "eind": "2026-12-12T17:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "Scott Williams – Jeffrey de Zwaan",
-    "Cameron Menzies – Jack Drayton",
-    "Callan Rydz – Kaya Baysal",
-    "Wessel Nijman – Jamai van den Herik"
-   ]
-  },
-  {
-   "id": "fc2520ae23",
-   "sport": "schaatsen",
-   "sub": null,
-   "competitie": "ISU World Cup Speed Skating",
-   "titel": "Stavanger",
-   "start": "2026-12-12T14:05+01:00",
-   "eind": "2026-12-12T17:56+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "NPO 1",
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nos"
-   ]
-  },
-  {
-   "id": "3b3646f178",
-   "sport": "schaatsen",
-   "sub": null,
-   "competitie": "Vier van Noord-Holland #3",
-   "titel": "",
-   "start": "2026-12-12T19:00+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "d2f887dc46",
+   "id": "69d8f7fe28",
    "sport": "tennis",
-   "sub": "atp",
-   "competitie": "2026 Next Gen ATP Finals",
-   "titel": "Halve Finale",
-   "start": "2026-12-12T19:00+01:00",
-   "eind": "2026-12-12T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 5"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "d444b0069d",
-   "sport": "darts",
    "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 2",
-   "start": "2026-12-12T20:00+01:00",
-   "eind": "2026-12-13T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "Maik Kuivenhoven – Adam Sevada",
-    "Niels Zonneveld – Gary Mawson",
-    "James Wade – Beau Greaves",
-    "Gabriel Clemens – Mal Cuming"
-   ]
-  },
-  {
-   "id": "b07bbca53a",
-   "sport": "padel",
-   "sub": null,
-   "competitie": "Premier Padel Finals",
-   "titel": "",
-   "start": "2026-12-13T00:00+01:00",
+   "competitie": "NK tennis",
+   "titel": "finale (m)",
+   "start": "2026-12-13T12:00+01:00",
    "eind": null,
-   "tijd_volgt": true,
+   "tijd_volgt": false,
    "zenders": [
-    "YouTube (Premier Padel)"
+    "NOS Live"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "padel"
+    "nos"
    ]
   },
   {
@@ -303,26 +183,6 @@
    "competitie": "Wereldbeker Glasgow (m)",
    "titel": "",
    "start": "2026-12-13T15:10+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "896e69a7b1",
-   "sport": "tennis",
-   "sub": null,
-   "competitie": "NK tennis",
-   "titel": "finale (m)",
-   "start": "2026-12-13T16:00+01:00",
    "eind": null,
    "tijd_volgt": false,
    "zenders": [
@@ -1152,24 +1012,214 @@
     "ziggogo",
     "tvgids"
    ]
+  },
+  {
+   "id": "8f754ddaf6",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "17",
+   "start": "2026-12-20T13:30+01:00",
+   "eind": "2026-12-20T17:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "a00af6572b",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "UCI Cyclo-cross World Cup",
+   "titel": "Koksijde: Vrouwen",
+   "start": "2026-12-20T13:30+01:00",
+   "eind": "2026-12-20T14:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "eba0836f60",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Koksijde (v)",
+   "titel": "",
+   "start": "2026-12-20T13:40+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "9c85d63812",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "UCI Cyclo-cross World Cup",
+   "titel": "Koksijde: Mannen",
+   "start": "2026-12-20T15:00+01:00",
+   "eind": "2026-12-20T16:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "72f9db78ed",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Koksijde (m)",
+   "titel": "",
+   "start": "2026-12-20T15:10+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "97f3c5a005",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Eredivisie",
+   "titel": "Go Ahead Eagles - Ajax · Go Ahead Eagles - Ajax",
+   "start": "2026-12-20T16:45+01:00",
+   "eind": "2026-12-20T18:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
+   "id": "ec3b1665a8",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Spanje (v)",
+   "start": "2026-12-20T18:00+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "bcdda34885",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "18",
+   "start": "2026-12-20T20:30+01:00",
+   "eind": "2026-12-21T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "a01d7d03fa",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Spanje (m)",
+   "start": "2026-12-20T20:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "95fdfc4f4f",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 10: Tweede Ronde",
+   "start": "2026-12-20T21:30+01:00",
+   "eind": "2026-12-21T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
   }
  ],
  "toernooien": [
-  {
-   "id": "biljart-world-cup-3-cushion-2026-12-06",
-   "sport": "biljart",
-   "sub": "biljart",
-   "naam": "World Cup 3-Cushion",
-   "start": "2026-12-06",
-   "eind": "2026-12-12",
-   "plaats": "HURGHADA / Egypt",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "umb",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
   {
    "id": "biljart-99-davidloman-x-cpba-titan-championship-2026-2026-12-10",
    "sport": "biljart",
@@ -1197,8 +1247,7 @@
     "YouTube (Premier Padel)"
    ],
    "uitzendingen": [
-    "072e50b9ef",
-    "b07bbca53a"
+    "d8914d3284"
    ],
    "bron": "padel",
    "niveau": null,
@@ -1206,18 +1255,17 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-2026-next-gen-atp-finals-2026-12-12",
+   "id": "tennis-2026-next-gen-atp-finals-2026-12-13",
    "sport": "tennis",
    "sub": "atp",
    "naam": "2026 Next Gen ATP Finals",
-   "start": "2026-12-12",
+   "start": "2026-12-13",
    "eind": "2026-12-13",
    "plaats": "",
    "zenders": [
     "Ziggo Sport 5"
    ],
    "uitzendingen": [
-    "d2f887dc46",
     "7509cd92d1"
    ],
    "bron": "gids",
@@ -1226,20 +1274,18 @@
    "eind_onbekend": false
   },
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-12",
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-13",
    "sport": "darts",
    "sub": null,
    "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-12",
-   "eind": "2026-12-19",
+   "start": "2026-12-13",
+   "eind": "2026-12-20",
    "plaats": "",
    "zenders": [
     "Viaplay TV+",
     "Viaplay TV"
    ],
    "uitzendingen": [
-    "45d399a8af",
-    "d444b0069d",
     "ccf58a9611",
     "a4779ee63a",
     "81b4fa32d2",
@@ -1257,53 +1303,15 @@
     "636a7863fa",
     "8eb72d7c9e",
     "0ba988fed2",
-    "8e74ab61b2"
+    "8e74ab61b2",
+    "8f754ddaf6",
+    "bcdda34885",
+    "95fdfc4f4f"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
    "eind_onbekend": true
-  },
-  {
-   "id": "schaatsen-isu-world-cup-speed-skating-2026-12-12",
-   "sport": "schaatsen",
-   "sub": null,
-   "naam": "ISU World Cup Speed Skating",
-   "start": "2026-12-12",
-   "eind": "2026-12-13",
-   "plaats": "",
-   "zenders": [
-    "NPO 1",
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "fc2520ae23",
-    "f5ad0b2f38"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "schaatsen-vier-van-noord-holland-2026-12-12",
-   "sport": "schaatsen",
-   "sub": null,
-   "naam": "Vier van Noord-Holland",
-   "start": "2026-12-12",
-   "eind": "2026-12-13",
-   "plaats": "",
-   "zenders": [
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "3b3646f178",
-    "28b60f7386"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
   },
   {
    "id": "tennis-nk-tennis-2026-12-13",
@@ -1317,12 +1325,32 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "b15b98605a",
-    "896e69a7b1"
+    "69d8f7fe28",
+    "b15b98605a"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "schaatsen-schaatsen-wb-stavanger-2026-12-13",
+   "sport": "schaatsen",
+   "sub": null,
+   "naam": "Schaatsen WB Stavanger",
+   "start": "2026-12-13",
+   "eind": "2026-12-13",
+   "plaats": "",
+   "zenders": [
+    "NPO 1",
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "f5ad0b2f38"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -1331,7 +1359,7 @@
    "sub": null,
    "naam": "UCI Cyclo-cross World Cup",
    "start": "2026-12-13",
-   "eind": "2026-12-19",
+   "eind": "2026-12-20",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -1342,15 +1370,38 @@
     "76d6742ee3",
     "a3b7ead38c",
     "1cb259d805",
+    "a00af6572b",
+    "9c85d63812",
     "5e3eb3bccb",
     "e4518ffb99",
     "b1f284ab01",
-    "4fb4c3994a"
+    "4fb4c3994a",
+    "eba0836f60",
+    "72f9db78ed"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": true
+  },
+  {
+   "id": "schaatsen-vier-van-noord-holland-2026-12-13",
+   "sport": "schaatsen",
+   "sub": null,
+   "naam": "Vier van Noord-Holland",
+   "start": "2026-12-13",
+   "eind": "2026-12-13",
+   "plaats": "",
+   "zenders": [
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "28b60f7386"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
   },
   {
    "id": "hockey-hockey-pro-league-2026-12-14",
@@ -1358,7 +1409,7 @@
    "sub": null,
    "naam": "Hockey Pro League",
    "start": "2026-12-14",
-   "eind": "2026-12-19",
+   "eind": "2026-12-20",
    "plaats": "",
    "zenders": [
     "NOS Live"
@@ -1371,7 +1422,9 @@
     "87b60b53be",
     "3aa112d200",
     "0105602757",
-    "a6e171e6b6"
+    "a6e171e6b6",
+    "ec3b1665a8",
+    "a01d7d03fa"
    ],
    "bron": "gids",
    "niveau": null,
@@ -1986,6 +2039,36 @@
    "start": "2027-04-06",
    "eind": "2027-04-11",
    "plaats": "Linz, AUT",
+   "zenders": [],
+   "uitzendingen": [],
+   "bron": "wta",
+   "niveau": "WTA 500",
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "tennis-open-capfinances-rouen-m-tropole-2027-04-12",
+   "sport": "tennis",
+   "sub": "wta",
+   "naam": "Open Capfinances Rouen Métropole",
+   "start": "2027-04-12",
+   "eind": "2027-04-18",
+   "plaats": "Rouen, FRA",
+   "zenders": [],
+   "uitzendingen": [],
+   "bron": "wta",
+   "niveau": "WTA 250",
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "tennis-porsche-tennis-grand-prix-2027-04-12",
+   "sport": "tennis",
+   "sub": "wta",
+   "naam": "Porsche Tennis Grand Prix",
+   "start": "2027-04-12",
+   "eind": "2027-04-18",
+   "plaats": "Stuttgart, GER",
    "zenders": [],
    "uitzendingen": [],
    "bron": "wta",
