@@ -12,6 +12,15 @@ UTC = dt.timezone.utc
 
 
 class Run(unittest.TestCase):
+    def test_open_zender_van_betaalde_dienst_is_gratis(self):
+        zcfg = run.laad("zenders.json")
+        start = dt.datetime(2026, 12, 15, 19, tzinfo=UTC)
+        u = {"sport": "darts", "sub": None, "competitie": "PDC", "titel": "Dag 5", "start": start,
+             "eind": None, "datum": None, "soort": "live", "status": "bevestigd", "afwijking": None,
+             "bronnen": ["ziggogo"]}
+        self.assertTrue(run.naar_json({**u, "zenders": ["Viaplay TV", "Viaplay TV+"]}, zcfg)["gratis"])
+        self.assertFalse(run.naar_json({**u, "zenders": ["Viaplay TV+"]}, zcfg)["gratis"])
+
     def test_gepland_slaat_over_vlak_na_een_run(self):
         with tempfile.TemporaryDirectory() as map_:
             schema = Path(map_) / "schedule.json"

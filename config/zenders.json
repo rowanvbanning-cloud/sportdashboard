@@ -1,5 +1,5 @@
 {
-  "_uitleg": "heb_ik = standaard aan in 'Alleen wat ik kan kijken' (op de site zelf te wijzigen via het tandwieltje). gratis = zonder abonnement te kijken. ziggogo/tvgids = de id van de zender bij die bron.",
+  "_uitleg": "heb_ik = standaard aan in 'Alleen wat ik kan kijken' (op de site zelf te wijzigen via het tandwieltje). gratis = zonder abonnement te kijken; bij een zender gaat dat voor de dienst (Viaplay TV is de open zender van Viaplay, tvgids.nl 2026). ziggogo/tvgids = de id van de zender bij die bron.",
   "diensten": {
     "npo":         {"naam": "NOS / NPO",          "gratis": true,  "heb_ik": true},
     "ziggo":       {"naam": "Ziggo",               "gratis": false, "heb_ik": true},
@@ -29,7 +29,7 @@
     "ESPN 2":          {"dienst": "espn",    "ziggogo": ["NL_000108_019561"], "tvgids": "espn2"},
     "ESPN 3":          {"dienst": "espn",    "ziggogo": ["NL_000109_019464"], "tvgids": "espn3"},
     "ESPN 4":          {"dienst": "espn",    "ziggogo": ["NL_000110_019562"], "tvgids": "espn4"},
-    "Viaplay TV":      {"dienst": "viaplay", "ziggogo": ["NL_000231_000000", "NL_900017_000000"], "tvgids": "viaplaytv"},
+    "Viaplay TV":      {"dienst": "viaplay", "gratis": true, "ziggogo": ["NL_000231_000000", "NL_900017_000000"], "tvgids": "viaplaytv"},
     "Viaplay TV+":     {"dienst": "viaplay", "ziggogo": ["NL_000232_000000"], "tvgids": "viaplaytvplus"},
     "Eurosport 1":     {"dienst": "hbo_max", "ziggogo": ["NL_000020_019432"], "tvgids": "eurosport1"},
     "Eurosport 2":     {"dienst": "hbo_max", "ziggogo": ["NL_000103_019581"], "tvgids": "eurosport2"},
