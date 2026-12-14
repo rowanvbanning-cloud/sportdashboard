@@ -54,6 +54,36 @@ class Samenvoegen(unittest.TestCase):
         self.assertEqual(len(u), 1)
         self.assertEqual(u[0]["zenders"], ["Ziggo Sport", "Ziggo Sport 2"])
 
+    def test_lege_of_nummertitel_krijgt_ronde_uit_tvgids(self):
+        # Ziggo GO gaf op 19 en 20-12 bij Viaplay TV+ "" en "17" als titel (14-12 gemeten).
+        for zwak in ("", "17"):
+            z = k("ziggogo", "Viaplay TV+", 12, 30, sub=zwak)
+            t = k("tvgids", "Viaplay TV+", 12, 30, titel="WK darts · Dag 10 - Tweede Ronde", sub="")
+            u, _ = samenvoegen([z, t], TZ)
+            self.assertEqual(u[0]["titel"], "Dag 10: Tweede Ronde")
+
+    def test_nummertitel_niet_meer_dubbel(self):
+        # 21-12 13:30 stond twee keer: Viaplay TV "Dag 11: Tweede Ronde" en Viaplay TV+ "19".
+        u, _ = samenvoegen([
+            k("ziggogo", "Viaplay TV", 12, 30, sub="Dag 11: Tweede Ronde", duur=240),
+            k("ziggogo", "Viaplay TV+", 12, 30, sub="19", duur=240),
+            k("tvgids", "Viaplay TV+", 12, 30, titel="WK darts · Dag 11 - Tweede Ronde", sub="", duur=240)], TZ)
+        self.assertEqual(len(u), 1)
+        self.assertEqual(u[0]["zenders"], ["Viaplay TV", "Viaplay TV+"])
+
+    def test_tweede_zender_stapt_later_in(self):
+        # Dag 4: Viaplay TV vanaf 20:00, Viaplay TV+ vanaf 23:00, zelfde sessie = één regel.
+        u, _ = samenvoegen([k("ziggogo", "Viaplay TV", 19, sub="Dag 4: Eerste Ronde", duur=240),
+                            k("ziggogo", "Viaplay TV+", 22, sub="Dag 4: Eerste Ronde", duur=60)], TZ)
+        self.assertEqual(len(u), 1)
+        self.assertEqual(u[0]["zenders"], ["Viaplay TV", "Viaplay TV+"])
+        self.assertEqual(u[0]["vanaf"]["Viaplay TV+"].hour, 22)
+
+    def test_middag_en_avond_zelfde_titel_blijven_los(self):
+        u, _ = samenvoegen([k("ziggogo", "Viaplay TV", 12, 30, sub="Dag 5: Eerste Ronde", duur=240),
+                            k("ziggogo", "Viaplay TV", 19, sub="Dag 5: Eerste Ronde", duur=240)], TZ)
+        self.assertEqual(len(u), 2)
+
     def test_verschillende_wedstrijden_zelfde_tijd_blijven_los(self):
         u, _ = samenvoegen([k("ziggogo", "ESPN", 13, sport="voetbal", teams=("ajax", "psv")),
                             k("ziggogo", "ESPN 2", 13, sport="voetbal", teams=("az", "nec"))], TZ)

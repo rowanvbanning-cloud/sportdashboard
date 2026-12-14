@@ -114,7 +114,7 @@ function rij(u, nu) {
       ${partijen(u)}
       ${waarschuwing}
     </div>
-    <div class="waar">${u.zenders.map((z) => `<span>${esc(kortZender(z))}</span>`).join("")}${u.gratis ? '<span class="gratis">gratis</span>' : ""}</div>
+    <div class="waar">${u.zenders.map((z) => `<span>${esc(kortZender(z))}${u.vanaf?.[z] ? ` <small>vanaf ${esc(u.vanaf[z])}</small>` : ""}</span>`).join("")}${u.gratis ? '<span class="gratis">gratis</span>' : ""}</div>
   </div>`;
 }
 const rijen = (lijst, nu) => lijst.map((u) => rij(u, nu)).join("");

@@ -80,6 +80,8 @@ def naar_json(u, zcfg):
         "gratis": any(diensten[zcfg["zenders"][z]["dienst"]]["gratis"] for z in u["zenders"]
                       if z in zcfg["zenders"]),
         "status": u["status"], "afwijking": u["afwijking"], "bronnen": u["bronnen"],
+        **({"vanaf": {z: f"{t.astimezone(TZ):%H:%M}" for z, t in u["vanaf"].items()}}
+           if u.get("vanaf") else {}),
     }
 
 

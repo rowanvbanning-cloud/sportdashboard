@@ -96,6 +96,13 @@ class Bronnen(unittest.TestCase):
         self.assertNotIn("partijen", items[1])  # 23:00 is geen sessiestart: niets gokken
         self.assertNotIn("partijen", items[2])
 
+    def test_viaplay_koppel_als_tv_later_instapt(self):
+        # 19-12: Viaplay TV+ om 20:30, de stream om 19:55. Dat is dezelfde sessie.
+        sessies = viaplay.parse(json.loads(lees("viaplay_darts_2026-12-15.json")))
+        items = [{"sport": "darts", "tijd_volgt": False, "start": "2026-12-15T20:30+01:00", "bronnen": ["ziggogo"]}]
+        viaplay.koppel(items, sessies)
+        self.assertEqual(items[0]["partijen"][0], "Cristo Reyes – Archie Self")
+
 
 if __name__ == "__main__":
     unittest.main()

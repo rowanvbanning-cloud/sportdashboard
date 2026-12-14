@@ -59,9 +59,10 @@ def darts(dagen):
     return sessies
 
 
-def koppel(items, sessies, marge=dt.timedelta(minutes=30)):
-    """Hang de partijen aan de darts-uitzending die binnen de marge begint (Viaplay begint
-    vaak 5 minuten eerder dan de tv-gids). Een uitzending zonder sessie blijft zoals hij is."""
+def koppel(items, sessies, marge=dt.timedelta(minutes=45)):
+    """Hang de partijen aan de darts-uitzending die binnen de marge begint. Viaplay begint
+    vaak 5 minuten eerder dan de tv-gids, en Viaplay TV+ stapt soms pas om 20:30 in bij een
+    stream van 19:55. Een uitzending zonder sessie blijft zoals hij is."""
     for item in items:
         if item["sport"] != "darts" or item["tijd_volgt"]:
             continue

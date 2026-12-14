@@ -1,55 +1,15 @@
 {
- "bijgewerkt": "2026-12-14T06:00+01:00",
+ "bijgewerkt": "2026-12-14T14:22+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
   {
-   "id": "4b2f00f65d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "VriendenLoterij Eredivisie Hoogtepunten",
-   "titel": "Ajax - SC Cambuur",
-   "start": "2026-12-14T06:00+01:00",
-   "eind": "2026-12-14T06:14+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "samenvatting",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "79c0567037",
-   "sport": "hockey",
-   "sub": null,
-   "competitie": "Hockey Pro League",
-   "titel": "Nederland - België (v)",
-   "start": "2026-12-14T12:00+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "e0f65be1ec",
+   "id": "43d9425ff1",
    "sport": "hockey",
    "sub": null,
    "competitie": "Hockey Pro League",
    "titel": "Nederland - België (m)",
-   "start": "2026-12-14T14:30+01:00",
+   "start": "2026-12-14T14:25+01:00",
    "eind": null,
    "tijd_volgt": false,
    "zenders": [
@@ -73,7 +33,8 @@
    "eind": "2026-12-15T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": false,
@@ -84,32 +45,14 @@
     "tvgids",
     "viaplay"
    ],
+   "vanaf": {
+    "Viaplay TV+": "23:00"
+   },
    "partijen": [
     "Kim Huybrechts – Haruki Muramatsu",
     "Rob Cross – Derek Coulson",
     "Ross Smith – Rusty-Jake Rodriguez",
     "Michael Smith – Brody Klinge"
-   ]
-  },
-  {
-   "id": "b34ec55ebb",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 4: Eerste Ronde",
-   "start": "2026-12-14T23:00+01:00",
-   "eind": "2026-12-15T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -151,7 +94,8 @@
    "eind": "2026-12-16T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": false,
@@ -162,32 +106,14 @@
     "tvgids",
     "viaplay"
    ],
+   "vanaf": {
+    "Viaplay TV+": "23:00"
+   },
    "partijen": [
     "Cristo Reyes – Archie Self",
     "James Hurrell – Charlie Manby",
     "Jonny Clayton – Joe Hunt",
     "Damon Heta – Anton Ostlund"
-   ]
-  },
-  {
-   "id": "cb18db6837",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 5: Eerste Ronde",
-   "start": "2026-12-15T23:00+01:00",
-   "eind": "2026-12-16T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -269,7 +195,8 @@
    "eind": "2026-12-17T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": false,
@@ -280,32 +207,14 @@
     "tvgids",
     "viaplay"
    ],
+   "vanaf": {
+    "Viaplay TV+": "22:55"
+   },
    "partijen": [
     "Karel Sedlacek – David Munyua",
     "Raymond van Barneveld – Gemma Hayter",
     "Luke Humphries – Owen Bates",
     "Niko Springer – Tom Bissell"
-   ]
-  },
-  {
-   "id": "838c451ab8",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 6: Eerste Ronde",
-   "start": "2026-12-16T22:55+01:00",
-   "eind": "2026-12-17T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -387,7 +296,8 @@
    "eind": "2026-12-18T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": false,
@@ -398,6 +308,9 @@
     "tvgids",
     "viaplay"
    ],
+   "vanaf": {
+    "Viaplay TV+": "22:55"
+   },
    "partijen": [
     "Bradley Brooks – Paul Krohne",
     "Jermaine Wattimena – Jesus Salate",
@@ -448,27 +361,6 @@
    ]
   },
   {
-   "id": "57446d74dc",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 7: Eerste Ronde",
-   "start": "2026-12-17T22:55+01:00",
-   "eind": "2026-12-18T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "58d376fec7",
    "sport": "darts",
    "sub": null,
@@ -507,7 +399,8 @@
    "eind": "2026-12-19T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": false,
@@ -518,32 +411,14 @@
     "tvgids",
     "viaplay"
    ],
+   "vanaf": {
+    "Viaplay TV+": "22:30"
+   },
    "partijen": [
     "Mickey Mansell – Cam Crabtree",
     "Keane Barry – Fallon Sherrock",
     "Michael van Gerwen – Jose Marques",
     "William O’Connor – Lihao Wen"
-   ]
-  },
-  {
-   "id": "8eb72d7c9e",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 8: Eerste Ronde",
-   "start": "2026-12-18T22:30+01:00",
-   "eind": "2026-12-19T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -567,11 +442,11 @@
    ]
   },
   {
-   "id": "0ba988fed2",
+   "id": "30fc38bb0b",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 9: Eerste Ronde",
    "start": "2026-12-19T13:30+01:00",
    "eind": "2026-12-19T17:30+01:00",
    "tijd_volgt": false,
@@ -690,11 +565,11 @@
    ]
   },
   {
-   "id": "8e74ab61b2",
+   "id": "de5b81b7f9",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 9: Eerste Ronde",
    "start": "2026-12-19T20:30+01:00",
    "eind": "2026-12-20T00:00+01:00",
    "tijd_volgt": false,
@@ -707,15 +582,22 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Mike De Decker – Nitin Kumar",
+    "Ricardo Pietreczko – Daniel Klose",
+    "Nathan Aspinall – Jimmy van Schie",
+    "Luke Woodhouse – Ben Robb"
    ]
   },
   {
-   "id": "8f754ddaf6",
+   "id": "623bf175dc",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "17",
+   "titel": "Dag 10: Tweede Ronde",
    "start": "2026-12-20T13:30+01:00",
    "eind": "2026-12-20T17:25+01:00",
    "tijd_volgt": false,
@@ -854,16 +736,17 @@
    ]
   },
   {
-   "id": "bcdda34885",
+   "id": "ef155bd94a",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "18",
+   "titel": "Dag 10: Tweede Ronde",
    "start": "2026-12-20T20:30+01:00",
    "eind": "2026-12-21T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay TV+",
+    "Viaplay TV"
    ],
    "soort": "live",
    "gratis": false,
@@ -872,7 +755,10 @@
    "bronnen": [
     "ziggogo",
     "tvgids"
-   ]
+   ],
+   "vanaf": {
+    "Viaplay TV": "21:30"
+   }
   },
   {
    "id": "a01d7d03fa",
@@ -892,27 +778,6 @@
    "afwijking": null,
    "bronnen": [
     "nos"
-   ]
-  },
-  {
-   "id": "95fdfc4f4f",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 10: Tweede Ronde",
-   "start": "2026-12-20T21:30+01:00",
-   "eind": "2026-12-21T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -936,27 +801,6 @@
    ]
   },
   {
-   "id": "2f7313e33c",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "19",
-   "start": "2026-12-21T13:30+01:00",
-   "eind": "2026-12-21T17:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "c84674a3c8",
    "sport": "darts",
    "sub": null,
@@ -966,7 +810,8 @@
    "eind": "2026-12-21T17:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": false,
@@ -1008,27 +853,7 @@
    "eind": "2026-12-22T00:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "e310d73328",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 11: Tweede Ronde",
-   "start": "2026-12-21T23:00+01:00",
-   "eind": "2026-12-22T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
+    "Viaplay TV",
     "Viaplay TV+"
    ],
    "soort": "live",
@@ -1038,7 +863,10 @@
    "bronnen": [
     "ziggogo",
     "tvgids"
-   ]
+   ],
+   "vanaf": {
+    "Viaplay TV+": "23:00"
+   }
   }
  ],
  "toernooien": [
@@ -1056,28 +884,20 @@
    ],
    "uitzendingen": [
     "81b4fa32d2",
-    "b34ec55ebb",
     "b13b3c591f",
     "07dde323c6",
-    "cb18db6837",
     "cb64e84fc3",
     "71aab3a75c",
-    "838c451ab8",
     "80bda19a64",
     "b5246ae54b",
-    "57446d74dc",
     "58d376fec7",
     "636a7863fa",
-    "8eb72d7c9e",
-    "0ba988fed2",
-    "8e74ab61b2",
-    "8f754ddaf6",
-    "bcdda34885",
-    "95fdfc4f4f",
-    "2f7313e33c",
+    "30fc38bb0b",
+    "de5b81b7f9",
+    "623bf175dc",
+    "ef155bd94a",
     "c84674a3c8",
-    "9e8db0f246",
-    "e310d73328"
+    "9e8db0f246"
    ],
    "bron": "gids",
    "niveau": null,
@@ -1096,8 +916,7 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "79c0567037",
-    "e0f65be1ec",
+    "43d9425ff1",
     "920f9409b2",
     "a9d1e0c01d",
     "87b60b53be",

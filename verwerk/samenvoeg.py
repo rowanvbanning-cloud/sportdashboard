@@ -4,11 +4,16 @@
   zelfde zender + sport binnen 15 min = extra bron; wijkt de tijd af = onzeker.
 - Alleen in tvgids.nl = onzeker.
 - NOS-sitemap en Premier Padel zijn officieel voor hun eigen streams.
-- Dezelfde wedstrijd op meerdere zenders wordt één regel.
+- Dezelfde wedstrijd op meerdere zenders wordt één regel, ook als een tweede zender later
+  instapt (darts: Viaplay TV+ vanaf 23:00); die tijd staat dan bij die zender in "vanaf".
+- Een lege titel of alleen een nummer uit Ziggo GO wordt aangevuld met de ronde uit
+  tvgids.nl ("WK darts · Dag 9 - Eerste Ronde" -> "Dag 9: Eerste Ronde").
 """
 import datetime as dt
+import re
 
 TOL = dt.timedelta(minutes=15)
+ZWAK = re.compile(r"^\s*\d*\s*$")  # Ziggo GO geeft soms een lege titel of alleen een nummer ("17")
 OMTREK = dt.timedelta(hours=2)
 NAAD = dt.timedelta(minutes=10)
 
@@ -40,6 +45,14 @@ def _nieuw(k, status, bronnen):
             "status": status, "afwijking": None, "bronnen": list(bronnen), "teams": k["teams"]}
 
 
+def tvgids_ronde(t):
+    """De ronde uit een tvgids-titel: wat na de laatste ' · ' staat, of de weergave."""
+    if not ZWAK.match(t.get("weergave") or ""):
+        return t["weergave"]
+    _, punt, rest = t["titel"].rpartition(" · ")
+    return rest.replace(" - ", ": ", 1).strip() if punt else ""
+
+
 def _past(a, b):
     return a["zender"] == b["zender"] and a["sport"] == b["sport"] \
         and a["start"] and b["start"] and abs(a["start"] - b["start"]) <= TOL
@@ -65,6 +78,8 @@ def samenvoegen(kandidaten, tz, npo_zenders=("NPO 1", "NPO 2", "NPO 3")):
         if gelijk:
             u["bronnen"].append("tvgids")
             gebruikt.update(id(t) for t in gelijk)
+            if ZWAK.match(u["titel"] or ""):
+                u["titel"] = next((r for r in map(tvgids_ronde, gelijk) if r), u["titel"])
         else:
             anders = [t for t in tvg if id(t) not in bij_ziggo and id(t) not in gebruikt
                       and t["zender"] == z["zender"] and t["sport"] == z["sport"]
@@ -109,6 +124,12 @@ def _sleutel(u):
     return tuple(u["teams"]) if u["teams"] else (u["competitie"].lower(), u["titel"].lower())
 
 
+def _stapt_in(v, u):
+    """Live uitzending u begint terwijl v (zelfde titel, andere zender) al loopt."""
+    return u["soort"] == "live" and v["eind"] and v["start"] < u["start"] < v["eind"] \
+        and not set(u["zenders"]) & set(v["zenders"])
+
+
 def ontdubbel(uitz):
     """Zelfde uitzending op meerdere zenders = één regel (zelfde teams, of zelfde
     competitie en titel). Van een samenvatting blijft alleen de eerste uitzending staan."""
@@ -121,10 +142,14 @@ def ontdubbel(uitz):
             samenvattingen.add(sleutel)
         doel = next((v for v in uit if v["sport"] == u["sport"] and v["soort"] == u["soort"]
                      and _sleutel(v) == _sleutel(u) and u["start"] and v["start"]
-                     and abs(v["start"] - u["start"]) <= TOL), None)
+                     and (abs(v["start"] - u["start"]) <= TOL or _stapt_in(v, u))), None)
         if not doel:
             uit.append(u)
             continue
+        if u["start"] - doel["start"] > TOL:
+            for z in u["zenders"]:
+                if z not in doel["zenders"]:
+                    doel.setdefault("vanaf", {})[z] = u["start"]
         doel["zenders"] += [z for z in u["zenders"] if z not in doel["zenders"]]
         doel["bronnen"] += [b for b in u["bronnen"] if b not in doel["bronnen"]]
         if u["status"] == "onzeker":
