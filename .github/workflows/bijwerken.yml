@@ -23,9 +23,8 @@ concurrency:
 jobs:
   bijwerken:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      publiceren: ${{ steps.commit.outputs.nieuw == 'true' || github.event_name != 'schedule' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -69,12 +68,21 @@ jobs:
         with:
           path: _site
 
-      - id: deploy
-        if: steps.commit.outputs.nieuw == 'true' || github.event_name != 'schedule'
-        uses: actions/deploy-pages@v4
-
       - name: Melden als de update mislukt is
         if: steps.ophalen.outcome == 'failure'
         run: |
           echo "Update mislukt, zie data/rapport.json"
           exit 1
+
+  # Publiceren in een eigen job, zoals de handleiding van deploy-pages het doet. In dezelfde job als de upload vond
+  # deploy-pages het bestand soms niet (14 en 15-12: "No artifacts named github-pages", terwijl het er wel stond).
+  publiceren:
+    needs: bijwerken
+    if: ${{ !cancelled() && needs.bijwerken.outputs.publiceren == 'true' }}   # ook na een mislukte update: dan toont de site de melding
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
