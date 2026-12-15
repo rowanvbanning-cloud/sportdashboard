@@ -1,60 +1,8 @@
 {
- "bijgewerkt": "2026-12-14T14:25+01:00",
+ "bijgewerkt": "2026-12-15T02:31+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "43d9425ff1",
-   "sport": "hockey",
-   "sub": null,
-   "competitie": "Hockey Pro League",
-   "titel": "Nederland - België (m)",
-   "start": "2026-12-14T14:25+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "81b4fa32d2",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 4: Eerste Ronde",
-   "start": "2026-12-14T20:00+01:00",
-   "eind": "2026-12-15T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "vanaf": {
-    "Viaplay TV+": "23:00"
-   },
-   "partijen": [
-    "Kim Huybrechts – Haruki Muramatsu",
-    "Rob Cross – Derek Coulson",
-    "Ross Smith – Rusty-Jake Rodriguez",
-    "Michael Smith – Brody Klinge"
-   ]
-  },
   {
    "id": "b13b3c591f",
    "sport": "darts",
@@ -867,70 +815,93 @@
    "vanaf": {
     "Viaplay TV+": "23:00"
    }
-  }
- ],
- "toernooien": [
+  },
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-14",
+   "id": "98ed7b6533",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Duitsland (v)",
+   "start": "2026-12-22T09:00+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "8b432cf2d2",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Hockey Pro League",
+   "titel": "Nederland - Duitsland (m)",
+   "start": "2026-12-22T11:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "951032afc7",
    "sport": "darts",
    "sub": null,
-   "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-14",
-   "eind": "2026-12-21",
-   "plaats": "",
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 12: Tweede Ronde",
+   "start": "2026-12-22T13:30+01:00",
+   "eind": "2026-12-22T17:30+01:00",
+   "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
     "Viaplay TV+"
    ],
-   "uitzendingen": [
-    "81b4fa32d2",
-    "b13b3c591f",
-    "07dde323c6",
-    "cb64e84fc3",
-    "71aab3a75c",
-    "80bda19a64",
-    "b5246ae54b",
-    "58d376fec7",
-    "636a7863fa",
-    "30fc38bb0b",
-    "de5b81b7f9",
-    "623bf175dc",
-    "ef155bd94a",
-    "c84674a3c8",
-    "9e8db0f246"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
   },
   {
-   "id": "hockey-hockey-pro-league-2026-12-14",
-   "sport": "hockey",
+   "id": "144bc52405",
+   "sport": "darts",
    "sub": null,
-   "naam": "Hockey Pro League",
-   "start": "2026-12-14",
-   "eind": "2026-12-20",
-   "plaats": "",
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 12: Tweede Ronde",
+   "start": "2026-12-22T20:00+01:00",
+   "eind": "2026-12-23T00:00+01:00",
+   "tijd_volgt": false,
    "zenders": [
-    "NOS Live"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
-   "uitzendingen": [
-    "43d9425ff1",
-    "920f9409b2",
-    "a9d1e0c01d",
-    "87b60b53be",
-    "3aa112d200",
-    "0105602757",
-    "a6e171e6b6",
-    "ec3b1665a8",
-    "a01d7d03fa"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  }
+ ],
+ "toernooien": [
   {
    "id": "tennis-open-bls-de-limoges-2026-12-14",
    "sport": "tennis",
@@ -945,6 +916,69 @@
    "niveau": "WTA 125",
    "lopend": true,
    "eind_onbekend": false
+  },
+  {
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-15",
+   "sport": "darts",
+   "sub": null,
+   "naam": "2027 PDC World Darts Championship",
+   "start": "2026-12-15",
+   "eind": "2026-12-22",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "uitzendingen": [
+    "b13b3c591f",
+    "07dde323c6",
+    "cb64e84fc3",
+    "71aab3a75c",
+    "80bda19a64",
+    "b5246ae54b",
+    "58d376fec7",
+    "636a7863fa",
+    "30fc38bb0b",
+    "de5b81b7f9",
+    "623bf175dc",
+    "ef155bd94a",
+    "c84674a3c8",
+    "9e8db0f246",
+    "951032afc7",
+    "144bc52405"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": true
+  },
+  {
+   "id": "hockey-hockey-pro-league-2026-12-16",
+   "sport": "hockey",
+   "sub": null,
+   "naam": "Hockey Pro League",
+   "start": "2026-12-16",
+   "eind": "2026-12-22",
+   "plaats": "",
+   "zenders": [
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "920f9409b2",
+    "a9d1e0c01d",
+    "87b60b53be",
+    "3aa112d200",
+    "0105602757",
+    "a6e171e6b6",
+    "ec3b1665a8",
+    "a01d7d03fa",
+    "98ed7b6533",
+    "8b432cf2d2"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-19",
@@ -990,7 +1024,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "tennis-united-cup-2027-01-01",
