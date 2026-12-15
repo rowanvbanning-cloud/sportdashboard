@@ -107,7 +107,7 @@ details:not([open]) > summary::after { content: "+"; }
 }
 .rij .waar span:first-child { color: var(--tekst); font-weight: 500; }
 .rij .waar .gratis { font-size: 12px; }
-.rij .waar small { font-size: 12px; color: var(--zacht, inherit); font-weight: 400; }
+.rij .waar small { display: block; white-space: nowrap; font-size: 12px; color: var(--zacht, inherit); font-weight: 400; }
 .sport::before {
   content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
   background: var(--kleur, var(--zacht)); margin-right: 6px; vertical-align: 1px;
