@@ -1,40 +1,8 @@
 {
- "bijgewerkt": "2026-12-15T22:37+01:00",
+ "bijgewerkt": "2026-12-16T10:49+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "07dde323c6",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 5: Eerste Ronde",
-   "start": "2026-12-15T20:00+01:00",
-   "eind": "2026-12-16T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "vanaf": {
-    "Viaplay TV+": "23:00"
-   },
-   "partijen": [
-    "Cristo Reyes – Archie Self",
-    "James Hurrell – Charlie Manby",
-    "Jonny Clayton – Joe Hunt",
-    "Damon Heta – Anton Ostlund"
-   ]
-  },
   {
    "id": "cb64e84fc3",
    "sport": "darts",
@@ -42,7 +10,7 @@
    "competitie": "2027 PDC World Darts Championship",
    "titel": "Dag 6: Eerste Ronde",
    "start": "2026-12-16T13:30+01:00",
-   "eind": "2026-12-16T17:30+01:00",
+   "eind": "2026-12-16T17:35+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -870,6 +838,50 @@
     "ziggogo",
     "tvgids"
    ]
+  },
+  {
+   "id": "96ef93b82c",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 13: Tweede Ronde",
+   "start": "2026-12-23T13:30+01:00",
+   "eind": "2026-12-23T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "4fb8bbd394",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 13: Tweede Ronde",
+   "start": "2026-12-23T20:00+01:00",
+   "eind": "2026-12-24T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
   }
  ],
  "toernooien": [
@@ -889,19 +901,18 @@
    "eind_onbekend": false
   },
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-15",
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-16",
    "sport": "darts",
    "sub": null,
    "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-15",
-   "eind": "2026-12-22",
+   "start": "2026-12-16",
+   "eind": "2026-12-23",
    "plaats": "",
    "zenders": [
     "Viaplay TV",
     "Viaplay TV+"
    ],
    "uitzendingen": [
-    "07dde323c6",
     "cb64e84fc3",
     "71aab3a75c",
     "80bda19a64",
@@ -915,7 +926,9 @@
     "c84674a3c8",
     "9e8db0f246",
     "951032afc7",
-    "144bc52405"
+    "144bc52405",
+    "96ef93b82c",
+    "4fb8bbd394"
    ],
    "bron": "gids",
    "niveau": null,
@@ -947,8 +960,8 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
-   "eind_onbekend": true
+   "lopend": true,
+   "eind_onbekend": false
   },
   {
    "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-19",

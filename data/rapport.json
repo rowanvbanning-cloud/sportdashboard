@@ -1,13 +1,13 @@
 {
- "run": "2026-12-15T22:37+01:00",
+ "run": "2026-12-16T10:49+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4548
+   "items": 4543
   },
   "tvgids": {
    "ok": true,
-   "items": 5373
+   "items": 5339
   },
   "nos": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 9
+   "items": 7
   },
   "uefa": {
    "ok": true,
@@ -47,7 +47,7 @@
   }
  },
  "meldingen": [],
- "uitzendingen": 38,
+ "uitzendingen": 39,
  "onzeker": 1,
  "conflicten": 0,
  "toernooien": 51,
