@@ -1,13 +1,13 @@
 {
- "run": "2026-12-17T17:30+01:00",
+ "run": "2026-12-17T23:00+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4530
+   "items": 4541
   },
   "tvgids": {
    "ok": true,
-   "items": 5245
+   "items": 5321
   },
   "nos": {
    "ok": true,
@@ -46,10 +46,8 @@
    "items": 24
   }
  },
- "meldingen": [
-  "tvgids: https://www.tvgids.nl/gids/24-12-2026/espn3-espn4-viaplaytv: URLError: <urlopen error [Errno 111] Connection refused>"
- ],
- "uitzendingen": 33,
+ "meldingen": [],
+ "uitzendingen": 32,
  "onzeker": 1,
  "conflicten": 0,
  "toernooien": 52,

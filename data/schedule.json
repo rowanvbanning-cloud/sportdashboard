@@ -1,37 +1,8 @@
 {
- "bijgewerkt": "2026-12-17T17:30+01:00",
+ "bijgewerkt": "2026-12-17T23:00+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "80bda19a64",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 7: Eerste Ronde",
-   "start": "2026-12-17T13:30+01:00",
-   "eind": "2026-12-17T17:35+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "Mensur Suljovic – Stef Kosters",
-    "Ritchie Edhouse – Darius Labanauskas",
-    "Dirk van Duijvenbode – Rudie van Staden",
-    "Stephen Bunting – Motomu Sakai"
-   ]
-  },
   {
    "id": "b5246ae54b",
    "sport": "darts",
@@ -772,7 +743,6 @@
     "Viaplay TV+"
    ],
    "uitzendingen": [
-    "80bda19a64",
     "b5246ae54b",
     "58d376fec7",
     "636a7863fa",
