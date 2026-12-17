@@ -1,13 +1,13 @@
 {
- "run": "2026-12-17T09:23+01:00",
+ "run": "2026-12-17T17:30+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4526
+   "items": 4530
   },
   "tvgids": {
    "ok": true,
-   "items": 5273
+   "items": 5245
   },
   "nos": {
    "ok": true,
@@ -30,8 +30,8 @@
    "items": 0
   },
   "wta": {
-   "ok": false,
-   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+   "ok": true,
+   "items": 34
   },
   "umb": {
    "ok": true,
@@ -46,10 +46,12 @@
    "items": 24
   }
  },
- "meldingen": [],
- "uitzendingen": 35,
+ "meldingen": [
+  "tvgids: https://www.tvgids.nl/gids/24-12-2026/espn3-espn4-viaplaytv: URLError: <urlopen error [Errno 111] Connection refused>"
+ ],
+ "uitzendingen": 33,
  "onzeker": 1,
  "conflicten": 0,
- "toernooien": 18,
+ "toernooien": 52,
  "ongeldig": []
 }
