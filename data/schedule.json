@@ -1,82 +1,8 @@
 {
- "bijgewerkt": "2026-12-17T23:00+01:00",
+ "bijgewerkt": "2026-12-18T02:28+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "b5246ae54b",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 7: Eerste Ronde",
-   "start": "2026-12-17T20:00+01:00",
-   "eind": "2026-12-18T01:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "vanaf": {
-    "Viaplay TV+": "23:00"
-   },
-   "partijen": [
-    "Bradley Brooks – Paul Krohne",
-    "Jermaine Wattimena – Jesus Salate",
-    "Gerwyn Price – Raymond Smith",
-    "Ricky Evans – Darryl Pilgrim"
-   ]
-  },
-  {
-   "id": "1d6b096dc7",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Conference League",
-   "titel": "Ajax - Getafe CF",
-   "start": "2026-12-17T20:50+01:00",
-   "eind": "2026-12-17T23:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "dfd65c0372",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "UEFA Conference League",
-   "titel": "FC Twente - Kairat Almaty",
-   "start": "2026-12-17T20:50+01:00",
-   "eind": "2026-12-17T23:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "58d376fec7",
    "sport": "darts",
@@ -731,11 +657,11 @@
    "eind_onbekend": false
   },
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-17",
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-18",
    "sport": "darts",
    "sub": null,
    "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "eind": "2026-12-23",
    "plaats": "",
    "zenders": [
@@ -743,7 +669,6 @@
     "Viaplay TV+"
    ],
    "uitzendingen": [
-    "b5246ae54b",
     "58d376fec7",
     "636a7863fa",
     "30fc38bb0b",
