@@ -1,37 +1,8 @@
 {
- "bijgewerkt": "2026-12-18T15:58+01:00",
+ "bijgewerkt": "2026-12-18T21:30+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "58d376fec7",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 8: Eerste Ronde",
-   "start": "2026-12-18T13:30+01:00",
-   "eind": "2026-12-18T17:35+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "Brendan Dolan – Ryuta Arihara",
-    "Ryan Joyce – Leon Weber",
-    "Peter Wright – Henry Coates",
-    "Martin Schindler – Mario Vandenbogaerde"
-   ]
-  },
   {
    "id": "636a7863fa",
    "sport": "darts",
@@ -669,7 +640,6 @@
     "Viaplay TV+"
    ],
    "uitzendingen": [
-    "58d376fec7",
     "636a7863fa",
     "30fc38bb0b",
     "de5b81b7f9",

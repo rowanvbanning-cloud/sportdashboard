@@ -1,13 +1,13 @@
 {
- "run": "2026-12-18T15:58+01:00",
+ "run": "2026-12-18T21:30+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4492
+   "items": 4496
   },
   "tvgids": {
    "ok": true,
-   "items": 5249
+   "items": 5251
   },
   "nos": {
    "ok": true,
@@ -47,7 +47,7 @@
   }
  },
  "meldingen": [],
- "uitzendingen": 29,
+ "uitzendingen": 28,
  "onzeker": 1,
  "conflicten": 0,
  "toernooien": 52,
