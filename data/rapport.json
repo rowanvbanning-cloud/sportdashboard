@@ -1,9 +1,9 @@
 {
- "run": "2026-12-19T02:15+01:00",
+ "run": "2026-12-19T08:51+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4386
+   "items": 4392
   },
   "tvgids": {
    "ok": true,
@@ -30,8 +30,8 @@
    "items": 0
   },
   "wta": {
-   "ok": true,
-   "items": 34
+   "ok": false,
+   "fout": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "umb": {
    "ok": true,
@@ -50,6 +50,6 @@
  "uitzendingen": 31,
  "onzeker": 1,
  "conflicten": 0,
- "toernooien": 52,
+ "toernooien": 18,
  "ongeldig": []
 }
