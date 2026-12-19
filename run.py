@@ -18,7 +18,8 @@ TZ = ZoneInfo("Europe/Amsterdam")
 MAP = Path(__file__).resolve().parent
 SCHEMA = MAP / "data" / "schedule.json"
 RAPPORT = MAP / "data" / "rapport.json"
-DAGEN = 8  # vandaag + 7
+DAGEN = 14  # Ziggo GO levert 14 dagen vooruit (getest 19-12); tvgids.nl en Viaplay alleen de eerste GIDS_DAGEN
+GIDS_DAGEN = 8
 # GitHub plant elk half uur een run, maar laat er veel vallen en start ze soms vlak na
 # elkaar. Een run die binnen RUST na een gelukte run start, slaat zichzelf over.
 RUST = dt.timedelta(minutes=50)
@@ -106,7 +107,7 @@ def main(argv=None):
     r = Rapport()
     ruw = []
     for naam, uitkomst in (("ziggogo", r.bron("ziggogo", ziggogo.haal, datums, ziggo_ids)),
-                           ("tvgids", r.bron("tvgids", tvgids.haal, datums, tvgids_ids, TZ))):
+                           ("tvgids", r.bron("tvgids", tvgids.haal, datums[:GIDS_DAGEN], tvgids_ids, TZ))):
         if uitkomst:
             ruw += uitkomst[0]
             r.meldingen += [f"{naam}: {m}" for m in uitkomst[1]]
@@ -114,7 +115,7 @@ def main(argv=None):
     padel_kal = r.bron("padel-kalender", padel.toernooien,
                        sorted({vandaag.year, (vandaag + toernooien.HORIZON).year})) or []
     ruw += r.bron("padel-schema", padel.uitzendingen, padel_kal, vandaag, laatste) or []
-    darts = r.bron("viaplay", viaplay.darts, datums) or []
+    darts = r.bron("viaplay", viaplay.darts, datums[:GIDS_DAGEN]) or []
     cl = r.bron("uefa", uefa.champions_league, vandaag, laatste) or []
     kalender = list(padel_kal)
     kalender += r.bron("wta", wta.wta, vandaag, vandaag + toernooien.HORIZON) or []

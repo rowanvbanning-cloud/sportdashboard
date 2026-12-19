@@ -63,21 +63,24 @@
    "ziggogo": [
     "NL_000001_019401"
    ],
-   "tvgids": "npo1"
+   "tvgids": "npo1",
+   "kanaal": 1
   },
   "NPO 2": {
    "dienst": "npo",
    "ziggogo": [
     "NL_000002_019402"
    ],
-   "tvgids": "npo2"
+   "tvgids": "npo2",
+   "kanaal": 2
   },
   "NPO 3": {
    "dienst": "npo",
    "ziggogo": [
     "NL_000003_019405"
    ],
-   "tvgids": "npo3"
+   "tvgids": "npo3",
+   "kanaal": 3
   },
   "NOS Live": {
    "dienst": "npo"
@@ -87,7 +90,8 @@
    "ziggogo": [
     "NL_000007_019181"
    ],
-   "tvgids": "rtl7"
+   "tvgids": "rtl7",
+   "kanaal": 7
   },
   "Ziggo Sport": {
    "dienst": "ziggo",
@@ -95,42 +99,48 @@
     "NL_000094_019321",
     "NL_000014_019661"
    ],
-   "tvgids": "ziggosport"
+   "tvgids": "ziggosport",
+   "kanaal": 14
   },
   "Ziggo Sport 2": {
    "dienst": "ziggo",
    "ziggogo": [
     "NL_000095_019371"
    ],
-   "tvgids": "ziggosport2"
+   "tvgids": "ziggosport2",
+   "kanaal": 402
   },
   "Ziggo Sport 3": {
    "dienst": "ziggo",
    "ziggogo": [
     "NL_000096_019382"
    ],
-   "tvgids": "ziggosport3"
+   "tvgids": "ziggosport3",
+   "kanaal": 403
   },
   "Ziggo Sport 4": {
    "dienst": "ziggo",
    "ziggogo": [
     "NL_000097_019370"
    ],
-   "tvgids": "ziggosport4"
+   "tvgids": "ziggosport4",
+   "kanaal": 404
   },
   "Ziggo Sport 5": {
    "dienst": "ziggo",
    "ziggogo": [
     "NL_000098_019255"
    ],
-   "tvgids": "ziggosport5"
+   "tvgids": "ziggosport5",
+   "kanaal": 405
   },
   "Ziggo Sport 6": {
    "dienst": "ziggo",
    "ziggogo": [
     "NL_000099_019256"
    ],
-   "tvgids": "ziggosport6"
+   "tvgids": "ziggosport6",
+   "kanaal": 406
   },
   "ESPN": {
    "dienst": "espn",
@@ -139,7 +149,8 @@
     "NL_000107_019441",
     "NL_000202_019006"
    ],
-   "tvgids": "espn"
+   "tvgids": "espn",
+   "kanaal": 18
   },
   "ESPN 2": {
    "dienst": "espn",
@@ -147,7 +158,8 @@
     "NL_000108_019561",
     "NL_200037_100000"
    ],
-   "tvgids": "espn2"
+   "tvgids": "espn2",
+   "kanaal": 422
   },
   "ESPN 3": {
    "dienst": "espn",
@@ -155,7 +167,8 @@
     "NL_000109_019464",
     "NL_200038_100000"
    ],
-   "tvgids": "espn3"
+   "tvgids": "espn3",
+   "kanaal": 423
   },
   "ESPN 4": {
    "dienst": "espn",
@@ -163,7 +176,8 @@
     "NL_000110_019562",
     "NL_200039_100000"
    ],
-   "tvgids": "espn4"
+   "tvgids": "espn4",
+   "kanaal": 424
   },
   "Viaplay TV": {
    "dienst": "viaplay",
@@ -172,28 +186,32 @@
     "NL_000231_000000",
     "NL_900017_000000"
    ],
-   "tvgids": "viaplaytv"
+   "tvgids": "viaplaytv",
+   "kanaal": 13
   },
   "Viaplay TV+": {
    "dienst": "viaplay",
    "ziggogo": [
     "NL_000232_000000"
    ],
-   "tvgids": "viaplaytvplus"
+   "tvgids": "viaplaytvplus",
+   "kanaal": 432
   },
   "Eurosport 1": {
    "dienst": "hbo_max",
    "ziggogo": [
     "NL_000020_019432"
    ],
-   "tvgids": "eurosport1"
+   "tvgids": "eurosport1",
+   "kanaal": 25
   },
   "Eurosport 2": {
    "dienst": "hbo_max",
    "ziggogo": [
     "NL_000103_019581"
    ],
-   "tvgids": "eurosport2"
+   "tvgids": "eurosport2",
+   "kanaal": 411
   },
   "YouTube (Premier Padel)": {
    "dienst": "youtube"
@@ -202,5 +220,6 @@
    "dienst": "redbull"
   }
  },
- "_uitleg_uhd": "19-12: Ziggo GO zet de gids van ESPN 2-4 alleen nog onder de UHD-zenders (426-428); die id's staan erbij. Bron: linear-service/v2/channels van Ziggo GO."
+ "_uitleg_uhd": "19-12: Ziggo GO zet de gids van ESPN 2-4 alleen nog onder de UHD-zenders (426-428); die id's staan erbij. Bron: linear-service/v2/channels van Ziggo GO.",
+ "_uitleg_kanaal": "kanaal = het kanaalnummer bij Ziggo (laagste nummer als een zender er twee heeft). Bron: Ziggo GO linear-service/v2/channels, opgehaald 19-12-2026."
 }
