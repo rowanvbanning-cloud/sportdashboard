@@ -25,7 +25,8 @@ def teams(tekst):
 
 
 ALLEEN_SPORT = {"schaatsen", "marathonschaatsen", "shorttrack", "tennis", "darts", "biljart",
-                "pool", "padel", "hockey", "veldrijden", "wielrennen", "formule 1", "voetbal"}
+                "pool", "padel", "hockey", "veldrijden", "wielrennen", "formule 1", "voetbal",
+                "handbal", "golf", "skiën", "schansspringen", "biathlon", "langlaufen"}
 
 
 def splits(item):
@@ -69,7 +70,8 @@ class Herkenner:
                 return True
         return False
 
-    def voetbal_telt(self, tekst, ploegen, start):
+    def belangrijk(self, tekst, ploegen, start):
+        """De voetbalregels uit OPDRACHT §2: Ajax, klassiekers, Oranje, Europees, eindtoernooi, beker."""
         vb = self.vb
         clubs = [self.club(t) for t in ploegen]
         if any(c in vb["altijd"] for c in clubs):
@@ -92,13 +94,26 @@ class Herkenner:
     def sport(self, item):
         """Geeft (sport, sub) of None."""
         tekst = f"{item['titel']} | {item['sub']}"
+        geraakt = False  # een sport herkende de titel: dan nooit alsnog in het vangnet (snooker blijft eruit)
         for sleutel, s in self.sporten.items():
-            if not _zoek(s["zoek"], tekst) or _zoek(s.get("uit", []), tekst):
+            if s.get("vangnet") and geraakt:
+                return None
+            if not _zoek(s["zoek"], tekst):
+                continue
+            geraakt = True
+            if _zoek(s.get("uit", []), tekst):
                 continue
             if "alleen_als" in s and not _zoek(s["alleen_als"], tekst):
                 return None
-            if sleutel == "voetbal" and not self.voetbal_telt(tekst, teams(item["sub"] or item["titel"]), item["start"]):
-                return None
+            if "alleen_zenders" in s and not _zoek(s["alleen_zenders"], item["zender"]):
+                continue
+            if sleutel == "voetbal":
+                # Sinds 19-12 alle live wedstrijden (Rowan: "er staan heel veel dingen niet in");
+                # de belangrijke krijgen sub "belangrijk", zodat de app daarop kan filteren.
+                ploegen = teams(item["sub"] or item["titel"])
+                if self.belangrijk(tekst, ploegen, item["start"]):
+                    return sleutel, "belangrijk"
+                return (sleutel, None) if ploegen else None
             sub = next((k for k, p in s.get("sub", {}).items() if _zoek(p, tekst)), None)
             return sleutel, sub
         return None
@@ -114,6 +129,9 @@ class Herkenner:
             soort = "samenvatting"
         else:
             soort = None  # herhaling of onduidelijk: telt alleen mee als controle
+        if soort == "samenvatting" and (self.sporten[gevonden[0]].get("samenvatting") is False
+                                        or (gevonden[0] == "voetbal" and gevonden[1] != "belangrijk")):
+            soort = None  # 19-12: anders tientallen samenvattingen van gewone wedstrijden
         comp, titel = splits(item)
         ploegen = teams(item["sub"] or item["titel"])
         return {**item, "sport": gevonden[0], "sub_sport": gevonden[1], "soort": soort,

@@ -6,7 +6,7 @@ const OPSLAG = "sportdashboard.v1";
 // Een oudere opgeslagen sportkeuze gaat één keer terug naar die standaard.
 const VERSIE = 2;
 const VERVERS = 10 * 60e3; // zo vaak kijkt de app of er nieuwe data is
-const OUD = 8 * 3600e3; // elke twee uur bijwerken, plus speling omdat GitHub soms laat start
+const OUD = 4 * 3600e3; // GitHub probeert elk half uur (19-12); vier uur is ruim speling
 const fmt = (opties) => new Intl.DateTimeFormat("nl-NL", { timeZone: TZ, ...opties });
 const fTijd = fmt({ hour: "2-digit", minute: "2-digit" });
 const fDag = fmt({ weekday: "short", day: "numeric", month: "short" });
@@ -38,6 +38,7 @@ function beginStand() {
   s.biljart ??= true;
   s.pool ??= true;
   s.kijkbaar ??= false;
+  s.voetbalTop ??= false; // 19-12: standaard alle live voetbal, dit zet het terug naar de belangrijke
   s.dicht ??= {};
   for (const [k, v] of Object.entries(filters.sporten)) s.sport[k] ??= !!v.standaard;
   for (const [k, v] of Object.entries(zenders.diensten)) s.diensten[k] ??= v.heb_ik;
@@ -72,6 +73,7 @@ function volgorde() {
 }
 function zichtbaar(u) {
   if (!sportAan(u.sport)) return false;
+  if (u.sport === "voetbal" && st.voetbalTop && u.sub !== "belangrijk") return false;
   if (u.sport === "tennis" && u.sub === "atp" && !st.atp) return false;
   if (u.sport === "biljart" && u.sub === "pool" && !st.pool) return false;
   if (u.sport === "biljart" && u.sub !== "pool" && !st.biljart) return false;
@@ -178,7 +180,9 @@ function toernooien(nu) {
 
 // ---- filters en instellingen -------------------------------------------
 function tekenFilters() {
-  document.getElementById("filters").innerHTML = volgorde().map((k) =>
+  const alles = volgorde().every(sportAan);
+  document.getElementById("filters").innerHTML =
+    `<button type="button" class="chip" aria-pressed="${alles}" data-actie="alles">Alles</button>` + volgorde().map((k) =>
     `<button type="button" class="chip" aria-pressed="${sportAan(k)}" data-actie="sport:${k}">${esc(sportNaam(k))}</button>`).join("");
 }
 function tekenInstellingen() {
@@ -197,6 +201,7 @@ function tekenInstellingen() {
     <section>
       <h3>Binnen een sport</h3>
       <div class="schakel-lijst">
+        ${schakel("Voetbal: alleen belangrijke wedstrijden", st.voetbalTop, "voetbalTop")}
         ${schakel("Tennis: ATP", st.atp, "atp")}
         ${schakel("Biljart: driebanden", st.biljart, "biljart")}
         ${schakel("Biljart: pool", st.pool, "pool")}
@@ -204,7 +209,7 @@ function tekenInstellingen() {
     </section>
     <section>
       <h3>Gegevens</h3>
-      <p class="uitleg">${b ? `Bijgewerkt ${esc(fDagLang.format(b))} om ${esc(fTijd.format(b))}. ` : ""}Elke twee uur komt er nieuwe data; de app haalt die zelf op.</p>
+      <p class="uitleg">${b ? `Bijgewerkt ${esc(fDagLang.format(b))} om ${esc(fTijd.format(b))}. ` : ""}Ongeveer elk uur komt er nieuwe data; de app haalt die zelf op.</p>
     </section>`;
 }
 
@@ -234,7 +239,10 @@ function teken() {
 
 function actie(a, waarde) {
   const [soort, sleutel] = a.split(":");
-  if (soort === "sport") st.sport[sleutel] = !st.sport[sleutel];
+  if (soort === "alles") {
+    const aan = !volgorde().every(sportAan);
+    for (const k of volgorde()) st.sport[k] = aan;
+  } else if (soort === "sport") st.sport[sleutel] = !st.sport[sleutel];
   else if (soort === "dienst") st.diensten[sleutel] = waarde;
   else if (soort in st) st[soort] = waarde ?? !st[soort];
   bewaar();

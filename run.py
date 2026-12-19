@@ -19,9 +19,9 @@ MAP = Path(__file__).resolve().parent
 SCHEMA = MAP / "data" / "schedule.json"
 RAPPORT = MAP / "data" / "rapport.json"
 DAGEN = 8  # vandaag + 7
-# GitHub plant elke twee uur een run, maar start ze soms uren te laat en dan vlak na
+# GitHub plant elk half uur een run, maar laat er veel vallen en start ze soms vlak na
 # elkaar. Een run die binnen RUST na een gelukte run start, slaat zichzelf over.
-RUST = dt.timedelta(minutes=100)
+RUST = dt.timedelta(minutes=50)
 GIDSEN = ("ziggogo", "tvgids", "nos")
 # Bronnen die gewoon leeg kunnen zijn: UEFA tussen twee speelrondes, Viaplay buiten het
 # darts-seizoen, Premier Padel in een week zonder toernooi. Een kapotte bron valt al uit

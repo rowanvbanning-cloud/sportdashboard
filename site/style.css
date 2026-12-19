@@ -12,6 +12,7 @@
   --schaatsen: #2b6cb0; --shorttrack: #2c7a7b; --tennis: #5f8a1c; --voetbal: #3d3d3d;
   --darts: #b83232; --biljart: #2f7d4f; --padel: #b7791f; --f1: #9b2c2c;
   --hockey: #2b6cb0; --wielrennen: #805ad5;
+  --wintersport: #3182ce; --handbal: #c05621; --golf: #2f855a; --vechtsport: #742a2a; --overig: #6b6b6b;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -21,6 +22,7 @@
     --schaatsen: #6ea8e6; --shorttrack: #5fbfbf; --tennis: #9cc25a; --voetbal: #b5b5b5;
     --darts: #ec7a7a; --biljart: #6cc095; --padel: #e2b35c; --f1: #e07a7a;
     --hockey: #6ea8e6; --wielrennen: #b59cf0;
+    --wintersport: #7fb6ea; --handbal: #e89a62; --golf: #74c69d; --vechtsport: #e08a8a; --overig: #a0a0a0;
   }
 }
 * { box-sizing: border-box; }

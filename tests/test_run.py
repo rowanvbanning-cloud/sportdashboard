@@ -39,7 +39,7 @@ class Run(unittest.TestCase):
             schema.write_text(json.dumps({"bijgewerkt": "2026-12-11T19:30+01:00", "update_mislukt": False}))
             with mock.patch.object(run, "SCHEMA", schema):
                 self.assertFalse(run.recent_gedaan(nu))
-                self.assertTrue(run.recent_gedaan(nu - dt.timedelta(hours=1)))
+                self.assertTrue(run.recent_gedaan(nu - dt.timedelta(minutes=110)))
             schema.write_text(json.dumps({"bijgewerkt": "2026-12-11T21:30+01:00", "update_mislukt": True}))
             with mock.patch.object(run, "SCHEMA", schema):
                 self.assertFalse(run.recent_gedaan(nu))

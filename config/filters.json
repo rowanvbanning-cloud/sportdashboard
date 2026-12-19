@@ -1,66 +1,438 @@
 {
-  "_uitleg": "Per sport: 'zoek' = trefwoorden (regex, hoofdletters maken niet uit) in titel of ondertitel uit de tv-gids. 'uit' = wat er nooit in mag. 'alleen_als' = minstens één hiervan moet erin staan. Volgorde telt: de eerste sport die past, wint. 'standaard' = filterchip standaard aan (Rowan, 11-12: padel, darts, voetbal en tennis). 'volgorde' = volgorde van de chips in de app.",
+  "_uitleg": "Per sport: 'zoek' = trefwoorden (regex, hoofdletters maken niet uit) in titel of ondertitel uit de tv-gids. 'uit' = wat er nooit in mag. 'alleen_als' = minstens één hiervan moet erin staan. Volgorde telt: de eerste sport die past, wint. 'standaard' = filterchip standaard aan (Rowan, 11-12: padel, darts, voetbal en tennis). 'volgorde' = volgorde van de chips in de app. 'alleen_zenders' = alleen op deze zenders (regex). 'vangnet' = alleen als geen andere sport op de titel past (Overig, 19-12: alle live sport op de sportzenders). Voetbal: sinds 19-12 alle live wedstrijden; de oude regels hieronder markeren de belangrijke (sub 'belangrijk'). 'samenvatting': false = alleen live, geen samenvattingen (de nieuwe sporten van 19-12; bij voetbal alleen samenvattingen van belangrijke wedstrijden).",
   "samenvatting": "hoogtepunten|highlights|samenvatting",
-  "volgorde": ["padel", "darts", "voetbal", "tennis", "schaatsen", "biljart", "shorttrack", "f1", "hockey", "wielrennen"],
+  "volgorde": [
+    "padel",
+    "darts",
+    "voetbal",
+    "tennis",
+    "schaatsen",
+    "wintersport",
+    "biljart",
+    "shorttrack",
+    "f1",
+    "hockey",
+    "wielrennen",
+    "handbal",
+    "golf",
+    "vechtsport",
+    "overig"
+  ],
   "sporten": {
     "shorttrack": {
-      "naam": "Shorttrack", "standaard": false,
-      "zoek": ["short ?track"]
+      "naam": "Shorttrack",
+      "standaard": false,
+      "zoek": [
+        "short ?track"
+      ]
     },
     "schaatsen": {
-      "naam": "Schaatsen", "standaard": false,
-      "zoek": ["schaats", "speed skating", "langebaan"],
-      "uit": ["kunstschaats", "figure skating"]
+      "naam": "Schaatsen",
+      "standaard": false,
+      "zoek": [
+        "schaats",
+        "speed skating",
+        "langebaan"
+      ],
+      "uit": [
+        "kunstschaats",
+        "figure skating"
+      ]
     },
     "tennis": {
-      "naam": "Tennis", "standaard": true,
-      "zoek": ["tennis", "\\bATP\\b", "\\bWTA\\b", "davis cup", "billie jean king", "australian open", "roland garros", "wimbledon", "us open tennis", "united cup"],
-      "uit": ["ultimate tennis showdown", "this week", "impossible tennis shot", "the ring master", "100 ATP Tour titels", "padel", "tafeltennis", "table tennis"],
-      "sub": {"atp": ["\\bATP\\b", "next gen"]}
+      "naam": "Tennis",
+      "standaard": true,
+      "zoek": [
+        "tennis",
+        "\\bATP\\b",
+        "\\bWTA\\b",
+        "davis cup",
+        "billie jean king",
+        "australian open",
+        "roland garros",
+        "wimbledon",
+        "us open tennis",
+        "united cup"
+      ],
+      "uit": [
+        "ultimate tennis showdown",
+        "this week",
+        "impossible tennis shot",
+        "the ring master",
+        "100 ATP Tour titels",
+        "padel",
+        "tafeltennis",
+        "table tennis"
+      ],
+      "sub": {
+        "atp": [
+          "\\bATP\\b",
+          "next gen"
+        ]
+      }
     },
     "darts": {
-      "naam": "Darts", "standaard": true,
-      "zoek": ["darts", "\\bPDC\\b"],
-      "uit": ["darts helden", "darts show", "years of PDC", "gevangen door darts", "brothers in darts"]
+      "naam": "Darts",
+      "standaard": true,
+      "zoek": [
+        "darts",
+        "\\bPDC\\b"
+      ],
+      "uit": [
+        "darts helden",
+        "darts show",
+        "years of PDC",
+        "gevangen door darts",
+        "brothers in darts"
+      ]
     },
     "biljart": {
-      "naam": "Biljart & pool", "standaard": false,
-      "zoek": ["biljart", "driebanden", "carambole", "3-cushion", "three cushion", "\\bpool\\b", "9-ball", "nine-?ball", "mosconi"],
-      "uit": ["snooker"],
-      "sub": {"pool": ["\\bpool\\b", "9-ball", "nine-?ball", "mosconi"], "biljart": ["."]}
+      "naam": "Biljart & pool",
+      "standaard": false,
+      "zoek": [
+        "biljart",
+        "driebanden",
+        "carambole",
+        "3-cushion",
+        "three cushion",
+        "\\bpool\\b",
+        "9-ball",
+        "nine-?ball",
+        "mosconi"
+      ],
+      "uit": [
+        "snooker"
+      ],
+      "sub": {
+        "pool": [
+          "\\bpool\\b",
+          "9-ball",
+          "nine-?ball",
+          "mosconi"
+        ],
+        "biljart": [
+          "."
+        ]
+      }
     },
     "padel": {
-      "naam": "Padel", "standaard": true,
-      "zoek": ["padel"]
+      "naam": "Padel",
+      "standaard": true,
+      "zoek": [
+        "padel"
+      ]
     },
     "f1": {
-      "naam": "Formule 1", "standaard": false,
-      "zoek": ["formule 1", "formula 1", "\\bF1\\b"],
-      "uit": ["F1 Academy", "faster food", "slipstream", "race café", "macau"]
+      "naam": "Formule 1",
+      "standaard": false,
+      "zoek": [
+        "formule 1",
+        "formula 1",
+        "\\bF1\\b"
+      ],
+      "uit": [
+        "F1 Academy",
+        "faster food",
+        "slipstream",
+        "race café",
+        "macau"
+      ]
     },
     "hockey": {
-      "naam": "Hockey", "standaard": false,
-      "zoek": ["hockey"],
-      "uit": ["ijshockey", "ice hockey", "\\bNHL\\b", "rolstoel"],
-      "alleen_als": ["pro league", "nederland", "oranje", "\\bWK\\b", "\\bEK\\b", "world cup", "olympi", "hoofdklasse.*finale", "finale.*hoofdklasse"]
+      "naam": "Hockey",
+      "standaard": false,
+      "zoek": [
+        "hockey"
+      ],
+      "uit": [
+        "ijshockey",
+        "ice hockey",
+        "\\bNHL\\b",
+        "rolstoel"
+      ],
+      "alleen_als": [
+        "pro league",
+        "nederland",
+        "oranje",
+        "\\bWK\\b",
+        "\\bEK\\b",
+        "world cup",
+        "olympi",
+        "hoofdklasse.*finale",
+        "finale.*hoofdklasse"
+      ]
     },
     "wielrennen": {
-      "naam": "Wielrennen", "standaard": false,
-      "zoek": ["wielren", "cycling", "cyclo-?cross", "veldrijden", "tour de france", "giro d", "vuelta"],
-      "uit": ["cycling show"],
-      "alleen_als": ["tour de france", "giro d", "vuelta", "\\bWK\\b", "world championship", "wereldbeker", "world cup", "omloop", "strade bianche", "sanremo", "san remo", "e3", "gent-wevelgem", "ronde van vlaanderen", "tour of flanders", "roubaix", "amstel", "waalse pijl", "fl[eè]che wallonne", "luik", "li[eè]ge"]
+      "naam": "Wielrennen",
+      "standaard": false,
+      "zoek": [
+        "wielren",
+        "cycling",
+        "cyclo-?cross",
+        "veldrijden",
+        "tour de france",
+        "giro d",
+        "vuelta"
+      ],
+      "uit": [
+        "cycling show"
+      ],
+      "alleen_als": [
+        "tour de france",
+        "giro d",
+        "vuelta",
+        "\\bWK\\b",
+        "world championship",
+        "wereldbeker",
+        "world cup",
+        "omloop",
+        "strade bianche",
+        "sanremo",
+        "san remo",
+        "e3",
+        "gent-wevelgem",
+        "ronde van vlaanderen",
+        "tour of flanders",
+        "roubaix",
+        "amstel",
+        "waalse pijl",
+        "fl[eè]che wallonne",
+        "luik",
+        "li[eè]ge"
+      ]
+    },
+    "wintersport": {
+      "naam": "Wintersport",
+      "standaard": false,
+      "zoek": [
+        "\\bFIS\\b",
+        "alpine ski",
+        "ski ?jumping",
+        "schansspring",
+        "biathlon",
+        "langlauf",
+        "cross-country ski",
+        "nordic combined",
+        "noordse combinatie",
+        "\\bluge\\b",
+        "rodelen",
+        "snowboard",
+        "freestyle ski",
+        "bobslee",
+        "bobsleigh",
+        "skeleton",
+        "skicross",
+        "ski[eë]n\\b",
+        "schansspringen",
+        "rodelen",
+        "langlaufen",
+        "noordse combinatie",
+        "snowboarden",
+        "freestyleski"
+      ],
+      "samenvatting": false
+    },
+    "handbal": {
+      "naam": "Handbal",
+      "standaard": false,
+      "zoek": [
+        "handbal",
+        "handball"
+      ],
+      "samenvatting": false
+    },
+    "golf": {
+      "naam": "Golf",
+      "standaard": false,
+      "zoek": [
+        "\\bgolf\\b",
+        "\\bPGA\\b",
+        "\\bTGL\\b",
+        "ryder cup",
+        "\\bthe masters\\b"
+      ],
+      "alleen_zenders": [
+        "^(Ziggo Sport|ESPN|Eurosport|Viaplay)"
+      ],
+      "samenvatting": false
+    },
+    "vechtsport": {
+      "naam": "Vechtsport",
+      "standaard": false,
+      "zoek": [
+        "boxing",
+        "boksen",
+        "\\bUFC\\b",
+        "kickbox",
+        "enfusion",
+        "\\bglory\\b",
+        "\\bMMA\\b"
+      ],
+      "uit": [
+        "documentaire",
+        "\\bdoc\\b"
+      ],
+      "samenvatting": false
     },
     "voetbal": {
-      "naam": "Voetbal", "standaard": true,
-      "zoek": ["voetbal", "soccer", "eredivisie", "champions league", "europa league", "conference league", "knvb", "interland", "nations league", "vriendschappelijk", "oefenwedstrijd", "friendly", "world cup", "\\bWK\\b", "\\bEK\\b", "\\bEURO 20"],
-      "uit": ["magazine", "youth league", "\\bO1[0-9]\\b", "\\bO2[0-9]\\b", "onder 2[01]", "vrouwen", "women", "\\(v\\)", "\\bjong ", "switch", "goedemorgen", "matchday", "voetbalpraat", "eretribune", "studio sport", "handbal", "handball", "basketbal", "volleybal", "waterpolo", "rugby", "korfbal", "futsal", "\\bNFL\\b", "beach"]
+      "naam": "Voetbal",
+      "standaard": true,
+      "zoek": [
+        "voetbal",
+        "soccer",
+        "eredivisie",
+        "champions league",
+        "europa league",
+        "conference league",
+        "knvb",
+        "interland",
+        "nations league",
+        "vriendschappelijk",
+        "oefenwedstrijd",
+        "friendly",
+        "world cup",
+        "\\bWK\\b",
+        "\\bEK\\b",
+        "\\bEURO 20",
+        "premier league",
+        "\\bserie a\\b",
+        "bundesliga",
+        "la ?liga",
+        "primera division",
+        "ligue 1",
+        "\\bEFL\\b",
+        "eerste divisie",
+        "fa cup",
+        "carabao",
+        "copa del rey",
+        "coppa italia",
+        "dfb.?pokal",
+        "super ?cup",
+        "primeira liga",
+        "liga portugal",
+        "super ?coppa",
+        "jupiler",
+        "scottish premiership",
+        "s[üu]per lig"
+      ],
+      "uit": [
+        "magazine",
+        "youth league",
+        "\\bO1[0-9]\\b",
+        "\\bO2[0-9]\\b",
+        "onder 2[01]",
+        "vrouwen",
+        "women",
+        "\\(v\\)",
+        "switch",
+        "goedemorgen",
+        "matchday",
+        "voetbalpraat",
+        "eretribune",
+        "studio sport",
+        "handbal",
+        "handball",
+        "basketbal",
+        "volleybal",
+        "waterpolo",
+        "rugby",
+        "korfbal",
+        "futsal",
+        "\\bNFL\\b",
+        "beach",
+        "beschouwing",
+        "snooker",
+        "darts"
+      ]
+    },
+    "overig": {
+      "naam": "Overig",
+      "standaard": false,
+      "vangnet": true,
+      "zoek": [
+        "."
+      ],
+      "alleen_zenders": [
+        "^(Ziggo Sport|ESPN|Eurosport|Viaplay)"
+      ],
+      "uit": [
+        "beschouwing",
+        "matchday",
+        "eretribune",
+        "vandaag",
+        "studio",
+        "magazine",
+        "journaal",
+        "goedemorgen",
+        "dit was het weekend",
+        "\\bdoc\\b",
+        "snooker",
+        "vrouwen",
+        "women",
+        "soccer",
+        "voetbal",
+        "praat",
+        "podcast",
+        "premium",
+        "hoogtepunten",
+        "highlights",
+        "samenvatting",
+        "show\\b",
+        "gameday",
+        "countdown",
+        "^ESPN live",
+        "\\| ESPN live",
+        "afscheid",
+        "talk",
+        "redzone",
+        "first take",
+        "big day",
+        "nba today",
+        "nfl live",
+        "blitz",
+        "kickoff",
+        "rondo"
+      ],
+      "samenvatting": false,
+      "alleen_als": [
+        "\\s[-–]\\s",
+        "\\bvs\\.?\\s",
+        "final",
+        "finale",
+        "world cup",
+        "wereldbeker",
+        "grand prix",
+        "championship",
+        "kampioenschap",
+        "\\bbowl\\b",
+        "\\bopen\\b",
+        "\\bmasters\\b"
+      ]
     }
   },
   "voetbal": {
     "_uitleg": "Een voetbaluitzending komt erin als één van deze regels klopt. Clubnamen: alle schrijfwijzen die in de gidsen voorkomen.",
-    "altijd": ["Ajax"],
-    "klassiekers": [["Ajax", "Feyenoord"], ["Ajax", "PSV"], ["PSV", "Feyenoord"]],
-    "oranje": ["Nederland", "Netherlands"],
+    "altijd": [
+      "Ajax"
+    ],
+    "klassiekers": [
+      [
+        "Ajax",
+        "Feyenoord"
+      ],
+      [
+        "Ajax",
+        "PSV"
+      ],
+      [
+        "PSV",
+        "Feyenoord"
+      ]
+    ],
+    "oranje": [
+      "Nederland",
+      "Netherlands"
+    ],
     "europees": "champions league|europa league|conference league",
     "champions_league": "champions league",
     "eindtoernooi": "fifa world cup|wk voetbal|\\bWK 20\\d\\d|\\bEK 20\\d\\d|euro 20\\d\\d|\\bEK voetbal",
@@ -68,24 +440,79 @@
     "beker": "knvb.?beker|\\bbeker\\b",
     "beker_vanaf": "kwartfinale|halve finale|halve finales|\\bfinale",
     "clubs": {
-      "Ajax": ["Ajax", "AFC Ajax", "Ajax Amsterdam"],
-      "PSV": ["PSV", "PSV Eindhoven"],
-      "Feyenoord": ["Feyenoord", "Feyenoord Rotterdam"],
-      "AZ": ["AZ", "AZ Alkmaar"],
-      "FC Twente": ["FC Twente", "Twente", "FC Twente '65"],
-      "FC Utrecht": ["FC Utrecht", "Utrecht"],
-      "NEC": ["NEC", "N.E.C.", "NEC Nijmegen"],
-      "Go Ahead Eagles": ["Go Ahead Eagles"],
-      "PEC Zwolle": ["PEC Zwolle"],
-      "Sparta Rotterdam": ["Sparta Rotterdam", "Sparta"],
-      "sc Heerenveen": ["sc Heerenveen", "SC Heerenveen", "Heerenveen"],
-      "FC Groningen": ["FC Groningen", "Groningen"],
-      "Fortuna Sittard": ["Fortuna Sittard"],
-      "Excelsior": ["Excelsior", "SBV Excelsior"],
-      "Telstar": ["Telstar", "Telstar 1963"],
-      "Willem II": ["Willem II", "Willem II Tilburg"],
-      "ADO Den Haag": ["ADO Den Haag"],
-      "SC Cambuur": ["SC Cambuur", "Cambuur", "SC Cambuur-Leeuwarden"]
+      "Ajax": [
+        "Ajax",
+        "AFC Ajax",
+        "Ajax Amsterdam"
+      ],
+      "PSV": [
+        "PSV",
+        "PSV Eindhoven"
+      ],
+      "Feyenoord": [
+        "Feyenoord",
+        "Feyenoord Rotterdam"
+      ],
+      "AZ": [
+        "AZ",
+        "AZ Alkmaar"
+      ],
+      "FC Twente": [
+        "FC Twente",
+        "Twente",
+        "FC Twente '65"
+      ],
+      "FC Utrecht": [
+        "FC Utrecht",
+        "Utrecht"
+      ],
+      "NEC": [
+        "NEC",
+        "N.E.C.",
+        "NEC Nijmegen"
+      ],
+      "Go Ahead Eagles": [
+        "Go Ahead Eagles"
+      ],
+      "PEC Zwolle": [
+        "PEC Zwolle"
+      ],
+      "Sparta Rotterdam": [
+        "Sparta Rotterdam",
+        "Sparta"
+      ],
+      "sc Heerenveen": [
+        "sc Heerenveen",
+        "SC Heerenveen",
+        "Heerenveen"
+      ],
+      "FC Groningen": [
+        "FC Groningen",
+        "Groningen"
+      ],
+      "Fortuna Sittard": [
+        "Fortuna Sittard"
+      ],
+      "Excelsior": [
+        "Excelsior",
+        "SBV Excelsior"
+      ],
+      "Telstar": [
+        "Telstar",
+        "Telstar 1963"
+      ],
+      "Willem II": [
+        "Willem II",
+        "Willem II Tilburg"
+      ],
+      "ADO Den Haag": [
+        "ADO Den Haag"
+      ],
+      "SC Cambuur": [
+        "SC Cambuur",
+        "Cambuur",
+        "SC Cambuur-Leeuwarden"
+      ]
     }
   }
 }

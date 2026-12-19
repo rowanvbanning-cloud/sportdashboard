@@ -1,11 +1,11 @@
-# Elke twee uur: bronnen ophalen, data committen, site publiceren.
-# GitHub start geplande runs soms uren te laat, en vlak op het hele uur is het druk.
-# Daarom op :17. run.py --gepland slaat over als de laatste gelukte run minder dan
-# 100 minuten geleden was, zodat runs die tegelijk binnenkomen niet dubbel ophalen.
+# Ongeveer elk uur: bronnen ophalen, data committen, site publiceren.
+# GitHub laat geplande runs vaak vallen of start ze uren te laat (11 t/m 19-12: zo'n vier
+# per dag van de twaalf). Daarom elk half uur een poging, buiten het drukke hele uur.
+# run.py --gepland slaat over als de laatste gelukte run minder dan 50 minuten geleden was.
 name: Bijwerken
 on:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
