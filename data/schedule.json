@@ -1,49 +1,8 @@
 {
- "bijgewerkt": "2026-12-19T15:08+01:00",
+ "bijgewerkt": "2026-12-19T15:36+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "63919bf9ff",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "EFL Championship",
-   "titel": "Birmingham City - West Ham United",
-   "start": "2026-12-19T13:25+01:00",
-   "eind": "2026-12-19T15:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "26ff899517",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Kijk live mee naar de wereldbeker in Antwerpen, met o.a. Brand en Alvarado (v)",
-   "titel": "",
-   "start": "2026-12-19T13:25+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
   {
    "id": "30fc38bb0b",
    "sport": "darts",
@@ -87,11 +46,11 @@
    ]
   },
   {
-   "id": "b9830e0a35",
+   "id": "d293b2a700",
    "sport": "hockey",
    "sub": null,
    "competitie": "Hockey Pro League",
-   "titel": "kijk live mee naar Nederland - België (v)",
+   "titel": "kijk live mee naar Nederland - België (0-0)",
    "start": "2026-12-19T14:25+01:00",
    "eind": null,
    "tijd_volgt": false,
@@ -128,27 +87,6 @@
    ]
   },
   {
-   "id": "654ffddc57",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Nordic Combined World Cup",
-   "titel": "Ramsau : 10km Gundersen Mannen",
-   "start": "2026-12-19T14:41+01:00",
-   "eind": "2026-12-19T15:11+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "1c4bd22145",
    "sport": "voetbal",
    "sub": null,
@@ -170,12 +108,12 @@
    ]
   },
   {
-   "id": "22d8eee761",
+   "id": "99413d8fb0",
    "sport": "wielrennen",
    "sub": null,
-   "competitie": "Wereldbeker Antwerpen, met Van der Poel (m)",
+   "competitie": "Kijk naar de wereldbeker veldrijden, met Van der Poel en Van Aert na één jaar weer in actie",
    "titel": "",
-   "start": "2026-12-19T15:10+01:00",
+   "start": "2026-12-19T14:55+01:00",
    "eind": null,
    "tijd_volgt": false,
    "zenders": [
@@ -2904,6 +2842,1454 @@
    "bronnen": [
     "ziggogo"
    ]
+  },
+  {
+   "id": "7e97d0aad3",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Florida Panthers - Tampa Bay Lightning",
+   "start": "2026-12-27T00:00+01:00",
+   "eind": "2026-12-27T02:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "500ac7da2d",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Cactus Bowl: UCF - Minnesota",
+   "start": "2026-12-27T01:30+01:00",
+   "eind": "2026-12-27T05:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "e7a68bd52c",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "Schaatsen OK NK Allround & Sprint",
+   "titel": "",
+   "start": "2026-12-27T11:00+01:00",
+   "eind": "2026-12-27T18:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "NPO 1",
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "nos"
+   ]
+  },
+  {
+   "id": "e5cb309126",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-27T13:30+01:00",
+   "eind": "2026-12-27T17:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "66e9e1dd15",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "UCI Cyclo-cross World Cup",
+   "titel": "Namen: Mannen",
+   "start": "2026-12-27T13:30+01:00",
+   "eind": "2026-12-27T16:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "60f15745a3",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Namen (v)",
+   "titel": "",
+   "start": "2026-12-27T13:40+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "448832492f",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Namen (m)",
+   "titel": "",
+   "start": "2026-12-27T15:10+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "52eca181da",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "AFC Champions League Elite Soccer",
+   "titel": "Al-Nassr - Al-Wasl FC",
+   "start": "2026-12-27T16:50+01:00",
+   "eind": "2026-12-27T19:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "529ef3e16f",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "TGL Golf",
+   "titel": "Boston Common Golf - Motor City Golf Club",
+   "start": "2026-12-27T19:00+01:00",
+   "eind": "2026-12-27T21:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 6"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f0bff7c06a",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-27T20:00+01:00",
+   "eind": "2026-12-28T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "bad9c1edb3",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "TGL Golf",
+   "titel": "Jupiter Links GC - Los Angeles Golf Club",
+   "start": "2026-12-27T21:00+01:00",
+   "eind": "2026-12-27T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 6"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "aaa5c5b3e2",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Chicago Blackhawks - Philadelphia Flyers",
+   "start": "2026-12-27T21:00+01:00",
+   "eind": "2026-12-27T23:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "6e91c95d84",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Columbus Blue Jackets - Edmonton Oilers",
+   "start": "2026-12-28T00:00+01:00",
+   "eind": "2026-12-28T02:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "3349255dad",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Dallas Cowboys - Jacksonville Jaguars",
+   "start": "2026-12-28T02:20+01:00",
+   "eind": "2026-12-28T05:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "0bde6f1940",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Skiing",
+   "titel": "Gosau: Reuzenslalom: Run 1 Vrouwen",
+   "start": "2026-12-28T09:45+01:00",
+   "eind": "2026-12-28T11:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "60777cb360",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "Speed Skating",
+   "titel": "OK NK Allround & Sprint",
+   "start": "2026-12-28T10:20+01:00",
+   "eind": "2026-12-28T18:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "NPO 1",
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "nos"
+   ]
+  },
+  {
+   "id": "7646583dba",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Bormio: Afdaling: Mannen",
+   "start": "2026-12-28T11:15+01:00",
+   "eind": "2026-12-28T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "c0bfe9d506",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Skiing",
+   "titel": "Gosau: Reuzenslalom: Run 2 Vrouwen",
+   "start": "2026-12-28T13:00+01:00",
+   "eind": "2026-12-28T14:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "0ea02a0d0c",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Vrouwen",
+   "start": "2026-12-28T13:25+01:00",
+   "eind": "2026-12-28T14:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "8e798fc7f3",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-28T13:30+01:00",
+   "eind": "2026-12-28T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "aa7f13a96d",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Vrouwen",
+   "start": "2026-12-28T15:00+01:00",
+   "eind": "2026-12-28T16:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "dd565d4b56",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Mannen",
+   "start": "2026-12-28T17:30+01:00",
+   "eind": "2026-12-28T18:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "4942fee89f",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-28T20:00+01:00",
+   "eind": "2026-12-29T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "b3b37fda33",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Military Bowl: Virginia Tech - Army",
+   "start": "2026-12-28T20:00+01:00",
+   "eind": "2026-12-28T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "6d7c81ef35",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Minnesota Wild - Vegas Golden Knights",
+   "start": "2026-12-28T20:00+01:00",
+   "eind": "2026-12-28T22:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "469356292c",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Primeira Liga",
+   "titel": "FC Porto - CD Nacional Funchal",
+   "start": "2026-12-28T21:40+01:00",
+   "eind": "2026-12-28T23:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "193b6dac13",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Detroit Lions - New York Giants",
+   "start": "2026-12-29T02:15+01:00",
+   "eind": "2026-12-29T05:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "bd1610be76",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NBA",
+   "titel": "Denver Nuggets - Minnesota Timberwolves",
+   "start": "2026-12-29T04:30+01:00",
+   "eind": "2026-12-29T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "d56c67ef70",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Skiing",
+   "titel": "Gosau: Slalom: Run 1 Vrouwen",
+   "start": "2026-12-29T09:45+01:00",
+   "eind": "2026-12-29T11:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "bbc1579a49",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Bormio: Super-G: Mannen",
+   "start": "2026-12-29T11:15+01:00",
+   "eind": "2026-12-29T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "b17a07994f",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Skiing",
+   "titel": "Gosau: Slalom: Run 2 Vrouwen",
+   "start": "2026-12-29T12:45+01:00",
+   "eind": "2026-12-29T14:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "fdc3f4ffeb",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-29T13:30+01:00",
+   "eind": "2026-12-29T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "3a2b462840",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "UCI Cyclo-cross World Cup",
+   "titel": "Besançon: Vrouwen",
+   "start": "2026-12-29T13:30+01:00",
+   "eind": "2026-12-29T14:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "b5995cf883",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Besançon (v)",
+   "titel": "",
+   "start": "2026-12-29T13:40+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "01b71b1970",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "UCI Cyclo-cross World Cup",
+   "titel": "Besançon: Mannen",
+   "start": "2026-12-29T15:00+01:00",
+   "eind": "2026-12-29T16:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "88cbf0a546",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Besançon (m)",
+   "titel": "",
+   "start": "2026-12-29T15:10+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "a028e653ed",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Oberstdorf: HS137: Vierschansentoernooi: Mannen",
+   "start": "2026-12-29T16:30+01:00",
+   "eind": "2026-12-29T18:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "0042171fe9",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "EFL Championship",
+   "titel": "Wrexham AFC - Blackburn Rovers",
+   "start": "2026-12-29T18:55+01:00",
+   "eind": "2026-12-29T21:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "31249a9586",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-29T20:00+01:00",
+   "eind": "2026-12-30T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "9006c1454f",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Birmingham Bowl: South Carolina - East Carolina",
+   "start": "2026-12-29T20:00+01:00",
+   "eind": "2026-12-29T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f8bc53ec17",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "EFL Championship",
+   "titel": "Southampton - West Ham United",
+   "start": "2026-12-29T21:10+01:00",
+   "eind": "2026-12-30T00:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "c26b3381c0",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Primeira Liga",
+   "titel": "Benfica - Sporting CP",
+   "start": "2026-12-29T21:40+01:00",
+   "eind": "2026-12-29T23:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "c400926b8b",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Pop-Tarts Bowl: Clemson - Oklahoma State",
+   "start": "2026-12-29T23:30+01:00",
+   "eind": "2026-12-30T03:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "6f8f5ed286",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Valero Alamo Bowl: Oregon - Houston",
+   "start": "2026-12-30T03:00+01:00",
+   "eind": "2026-12-30T06:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "1d5bf2eb37",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NBA",
+   "titel": "Los Angeles Lakers - Houston Rockets",
+   "start": "2026-12-30T04:30+01:00",
+   "eind": "2026-12-30T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "46a1961d2e",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-30T13:30+01:00",
+   "eind": "2026-12-30T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "2b53fa0b5f",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Gator Bowl: Auburn - Louisville",
+   "start": "2026-12-30T17:30+01:00",
+   "eind": "2026-12-30T21:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f74245afe0",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2026-12-30T20:00+01:00",
+   "eind": "2026-12-31T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "2ac01e977d",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Music City Bowl: Kentucky - Penn State",
+   "start": "2026-12-30T21:00+01:00",
+   "eind": "2026-12-31T00:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "394e20f496",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "New York Islanders - Washington Capitals",
+   "start": "2026-12-30T22:00+01:00",
+   "eind": "2026-12-31T00:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "969a5ed0a5",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "College Basketball",
+   "titel": "Georgia Tech - Duke",
+   "start": "2026-12-31T01:30+01:00",
+   "eind": "2026-12-31T03:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "8cc343902b",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "CFP Quarterfinal at the VRBO Fiesta Bowl",
+   "titel": "Utah - TBA",
+   "start": "2026-12-31T01:30+01:00",
+   "eind": "2026-12-31T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "4aa83d6190",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NBA",
+   "titel": "Phoenix Suns - Philadelphia 76ers",
+   "start": "2026-12-31T03:00+01:00",
+   "eind": "2026-12-31T05:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "a9ecf92f52",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "College Basketball",
+   "titel": "Memphis - East Carolina",
+   "start": "2026-12-31T03:30+01:00",
+   "eind": "2026-12-31T05:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "243ee93a1e",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen: Kwalificatie",
+   "start": "2026-12-31T12:10+01:00",
+   "eind": "2026-12-31T13:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "82120add1e",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen",
+   "start": "2026-12-31T13:45+01:00",
+   "eind": "2026-12-31T15:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "71e2729829",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Garmisch-Partenkirchen: HS142: Mannen: Kwalificatie",
+   "start": "2026-12-31T16:15+01:00",
+   "eind": "2026-12-31T17:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "2adb9c0dc7",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "ReliaQuest Bowl: Nebraska - Florida",
+   "start": "2026-12-31T18:00+01:00",
+   "eind": "2026-12-31T21:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "ba27aeb33a",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Las Vegas Bowl: Ole Miss - USC",
+   "start": "2026-12-31T21:45+01:00",
+   "eind": "2027-01-01T01:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "6b18857e6f",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Texas Bowl: Missouri - Baylor",
+   "start": "2027-01-01T01:30+01:00",
+   "eind": "2027-01-01T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "1761f5191c",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Cincinnati Bengals - Baltimore Ravens",
+   "start": "2027-01-01T02:15+01:00",
+   "eind": "2027-01-01T05:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "2b4002654a",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Les Rousses: Mannen en Vrouwen Sprint Kwalificaties",
+   "start": "2027-01-01T11:40+01:00",
+   "eind": "2027-01-01T12:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "ec06fcd507",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "EFL Championship",
+   "titel": "Millwall - Wolverhampton Wanderers",
+   "start": "2027-01-01T13:25+01:00",
+   "eind": "2027-01-01T15:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f571ebdae6",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "Dag 18: Kwartfinales",
+   "start": "2027-01-01T13:30+01:00",
+   "eind": "2027-01-01T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f157333d06",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Les Rousses: Mannen en Vrouwen Sprint Kwalificaties",
+   "start": "2027-01-01T14:05+01:00",
+   "eind": "2027-01-01T16:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "468b15f8dc",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "EFL Championship",
+   "titel": "Wrexham AFC - Bolton Wanderers",
+   "start": "2027-01-01T15:55+01:00",
+   "eind": "2027-01-01T18:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "7dc0d28a96",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Garmisch-Partenkirchen: HS142 Mannen",
+   "start": "2027-01-01T16:15+01:00",
+   "eind": "2027-01-01T18:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "a17dfa59cd",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+   "titel": "Notre Dame - TBA",
+   "start": "2027-01-01T18:00+01:00",
+   "eind": "2027-01-01T22:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "1ee7a2408f",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "EFL Championship",
+   "titel": "Burnley - Sheffield United",
+   "start": "2027-01-01T18:25+01:00",
+   "eind": "2027-01-01T20:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "52fa7420e2",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "34",
+   "start": "2027-01-01T20:00+01:00",
+   "eind": "2027-01-02T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "68e5055f5d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Leeds United - Everton",
+   "start": "2027-01-01T20:55+01:00",
+   "eind": "2027-01-01T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "ac737c97e9",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+   "titel": "Georgia - TBA",
+   "start": "2027-01-01T22:00+01:00",
+   "eind": "2027-01-02T02:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   }
  ],
  "toernooien": [
@@ -2928,7 +4314,7 @@
    "sub": null,
    "naam": "2027 PDC World Darts Championship",
    "start": "2026-12-19",
-   "eind": "2026-12-23",
+   "eind": "2027-01-01",
    "plaats": "",
    "zenders": [
     "Viaplay TV+",
@@ -2944,12 +4330,22 @@
     "951032afc7",
     "144bc52405",
     "96ef93b82c",
-    "4fb8bbd394"
+    "4fb8bbd394",
+    "e5cb309126",
+    "f0bff7c06a",
+    "8e798fc7f3",
+    "4942fee89f",
+    "fdc3f4ffeb",
+    "31249a9586",
+    "46a1961d2e",
+    "f74245afe0",
+    "f571ebdae6",
+    "52fa7420e2"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "vechtsport-enfusion-2026-12-19",
@@ -2982,7 +4378,6 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "654ffddc57",
     "e314b92903"
    ],
    "bron": "gids",
@@ -2996,7 +4391,7 @@
    "sub": null,
    "naam": "FIS Ski Jumping",
    "start": "2026-12-19",
-   "eind": "2026-12-20",
+   "eind": "2027-01-01",
    "plaats": "",
    "zenders": [
     "Eurosport 2",
@@ -3005,12 +4400,20 @@
    "uitzendingen": [
     "762746b037",
     "674d6a52aa",
-    "6d477955a2"
+    "6d477955a2",
+    "0ea02a0d0c",
+    "aa7f13a96d",
+    "dd565d4b56",
+    "a028e653ed",
+    "243ee93a1e",
+    "82120add1e",
+    "71e2729829",
+    "7dc0d28a96"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "wintersport-fis-snowboard-world-cup-2026-12-19",
@@ -3018,7 +4421,7 @@
    "sub": null,
    "naam": "FIS Snowboard World Cup",
    "start": "2026-12-19",
-   "eind": "2026-12-20",
+   "eind": "2026-12-19",
    "plaats": "",
    "zenders": [
     "Eurosport 2",
@@ -3026,8 +4429,7 @@
    ],
    "uitzendingen": [
     "c05fd9c618",
-    "f84713a972",
-    "d48d8c4088"
+    "f84713a972"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3046,11 +4448,30 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "b9830e0a35",
+    "d293b2a700",
     "ec3b1665a8",
     "a01d7d03fa",
     "98ed7b6533",
     "8b432cf2d2"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wielrennen-kijk-naar-de-wereldbeker-veldrijden-met-van-der-poel-en-van-aert-na-n-jaar-weer-in-actie-2026-12-19",
+   "sport": "wielrennen",
+   "sub": null,
+   "naam": "Kijk naar de wereldbeker veldrijden, met Van der Poel en Van Aert na één jaar weer in actie",
+   "start": "2026-12-19",
+   "eind": "2026-12-19",
+   "plaats": "",
+   "zenders": [
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "99413d8fb0"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3063,13 +4484,13 @@
    "sub": null,
    "naam": "Live: College Football",
    "start": "2026-12-19",
-   "eind": "2026-12-26",
+   "eind": "2027-01-01",
    "plaats": "",
    "zenders": [
     "ESPN 4",
-    "ESPN",
     "ESPN 3",
-    "ESPN 2"
+    "ESPN 2",
+    "ESPN"
    ],
    "uitzendingen": [
     "41ab424d4c",
@@ -3087,6 +4508,27 @@
     "ecb21bdc64",
     "72d29d92f2",
     "eef947a7ae",
+    "500ac7da2d",
+    "b3b37fda33",
+    "9006c1454f",
+    "c400926b8b",
+    "6f8f5ed286",
+    "2b53fa0b5f",
+    "2ac01e977d",
+    "2adb9c0dc7",
+    "ba27aeb33a",
+    "6b18857e6f",
+    "540f1c27b0",
+    "09a346d762",
+    "da96a7f226",
+    "ca6f76d2c8",
+    "6d8ec26dfe",
+    "8a05347cf6",
+    "8eaa7fe782",
+    "9c7f9cde41",
+    "3349255dad",
+    "193b6dac13",
+    "1761f5191c",
     "45dda618d2",
     "c9364cbd26",
     "6db8fe8682",
@@ -3095,39 +4537,24 @@
     "5251d37a20",
     "3bdfa7e1e3",
     "77bafe6892",
+    "bd1610be76",
+    "1d5bf2eb37",
+    "4aa83d6190",
     "ace846627c",
     "307bdd7443",
     "a77b782f69",
+    "7e97d0aad3",
+    "aaa5c5b3e2",
+    "6e91c95d84",
+    "6d7c81ef35",
+    "394e20f496",
     "ec19dd58da",
-    "84434a9e70"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
-   "id": "overig-nfl-2026-12-19",
-   "sport": "overig",
-   "sub": null,
-   "naam": "NFL",
-   "start": "2026-12-19",
-   "eind": "2026-12-26",
-   "plaats": "",
-   "zenders": [
-    "ESPN 3",
-    "ESPN 2",
-    "ESPN"
-   ],
-   "uitzendingen": [
-    "540f1c27b0",
-    "09a346d762",
-    "da96a7f226",
-    "ca6f76d2c8",
-    "6d8ec26dfe",
-    "8a05347cf6",
-    "8eaa7fe782",
-    "9c7f9cde41"
+    "84434a9e70",
+    "969a5ed0a5",
+    "a9ecf92f52",
+    "8cc343902b",
+    "a17dfa59cd",
+    "ac737c97e9"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3140,7 +4567,7 @@
    "sub": null,
    "naam": "UCI Cyclo-cross World Cup",
    "start": "2026-12-19",
-   "eind": "2026-12-26",
+   "eind": "2026-12-29",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -3153,17 +4580,22 @@
     "9c85d63812",
     "c354f5fb55",
     "cf6991e536",
+    "66e9e1dd15",
+    "3a2b462840",
+    "01b71b1970",
     "5ef53eba8c",
     "51777aa702",
-    "26ff899517",
-    "22d8eee761",
+    "60f15745a3",
+    "448832492f",
+    "b5995cf883",
+    "88cbf0a546",
     "eba0836f60",
     "bf936f65ee"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "handbal-2026-ehf-european-women-s-handball-championship-2026-12-20",
@@ -3212,7 +4644,7 @@
    "sub": null,
    "naam": "FIS Alpine Ski World Cup",
    "start": "2026-12-20",
-   "eind": "2026-12-23",
+   "eind": "2026-12-29",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -3227,9 +4659,16 @@
     "8d67d6c4e3",
     "ca1f51902e",
     "0d92e662fa",
+    "7646583dba",
+    "bbc1579a49",
+    "0bde6f1940",
+    "c0bfe9d506",
+    "d56c67ef70",
+    "b17a07994f",
     "2a05ef5a76",
     "345145e4c6",
-    "e2950a168e"
+    "e2950a168e",
+    "d48d8c4088"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3277,6 +4716,69 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "schaatsen-schaatsen-ok-nk-allround-sprint-2026-12-27",
+   "sport": "schaatsen",
+   "sub": null,
+   "naam": "Schaatsen OK NK Allround & Sprint",
+   "start": "2026-12-27",
+   "eind": "2026-12-28",
+   "plaats": "",
+   "zenders": [
+    "NPO 1",
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "e7a68bd52c",
+    "60777cb360"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "golf-tgl-golf-2026-12-27",
+   "sport": "golf",
+   "sub": null,
+   "naam": "TGL Golf",
+   "start": "2026-12-27",
+   "eind": "2026-12-27",
+   "plaats": "",
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 6"
+   ],
+   "uitzendingen": [
+    "529ef3e16f",
+    "bad9c1edb3"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-cross-country-skiing-world-cup-2027-01-01",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Cross-Country Skiing World Cup",
+   "start": "2027-01-01",
+   "eind": "2027-01-01",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "2b4002654a",
+    "f157333d06"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "tennis-united-cup-2027-01-01",
