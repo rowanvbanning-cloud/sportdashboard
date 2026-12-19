@@ -1,9 +1,9 @@
 {
- "run": "2026-12-19T08:51+01:00",
+ "run": "2026-12-19T15:06+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 4392
+   "items": 4394
   },
   "tvgids": {
    "ok": true,
@@ -23,15 +23,15 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 1
+   "items": 3
   },
   "uefa": {
    "ok": true,
    "items": 0
   },
   "wta": {
-   "ok": false,
-   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+   "ok": true,
+   "items": 34
   },
   "umb": {
    "ok": true,
@@ -47,9 +47,9 @@
   }
  },
  "meldingen": [],
- "uitzendingen": 31,
- "onzeker": 1,
- "conflicten": 0,
- "toernooien": 18,
+ "uitzendingen": 30,
+ "onzeker": 2,
+ "conflicten": 1,
+ "toernooien": 52,
  "ongeldig": []
 }
