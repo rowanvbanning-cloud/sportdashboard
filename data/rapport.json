@@ -1,5 +1,5 @@
 {
- "run": "2026-12-19T19:43+01:00",
+ "run": "2026-12-19T22:59+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
@@ -47,9 +47,9 @@
   }
  },
  "meldingen": [],
- "uitzendingen": 191,
- "onzeker": 5,
- "conflicten": 1,
- "toernooien": 63,
+ "uitzendingen": 180,
+ "onzeker": 4,
+ "conflicten": 2,
+ "toernooien": 62,
  "ongeldig": []
 }

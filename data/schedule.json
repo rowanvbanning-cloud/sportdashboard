@@ -1,137 +1,8 @@
 {
- "bijgewerkt": "2026-12-19T19:43+01:00",
+ "bijgewerkt": "2026-12-19T22:59+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "c12d330754",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "AC Milan - Como",
-   "start": "2026-12-19T17:55+01:00",
-   "eind": "2026-12-19T20:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "41ab424d4c",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "CFP First Round: Tennessee - Iowa",
-   "start": "2026-12-19T18:00+01:00",
-   "eind": "2026-12-19T21:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "f8bf75e0e4",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Liverpool - Tottenham Hotspur",
-   "start": "2026-12-19T18:00+01:00",
-   "eind": "2026-12-19T20:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "c128eb0617",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "CA Osasuna - Villarreal CF",
-   "start": "2026-12-19T18:25+01:00",
-   "eind": "2026-12-19T20:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2",
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ],
-   "vanaf": {
-    "Ziggo Sport": "20:05"
-   }
-  },
-  {
-   "id": "38024e4888",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Eredivisie Soccer",
-   "titel": "Fortuna Sittard - Sparta Rotterdam",
-   "start": "2026-12-19T18:45+01:00",
-   "eind": "2026-12-19T20:40+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "ace846627c",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "NHL",
-   "titel": "Florida Panthers - Calgary Flames",
-   "start": "2026-12-19T19:00+01:00",
-   "eind": "2026-12-19T21:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 3"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
   {
    "id": "e08ee95200",
    "sport": "vechtsport",
@@ -146,67 +17,6 @@
    ],
    "soort": "live",
    "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "84434a9e70",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Keuken Kampioen Divisie",
-   "titel": "Almere City FC - Vitesse",
-   "start": "2026-12-19T19:50+01:00",
-   "eind": "2026-12-19T22:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
-   "id": "b95f0d1f6b",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Dutch Eerste Divisie Soccer",
-   "titel": "Almere City - Vitesse",
-   "start": "2026-12-19T19:50+01:00",
-   "eind": "2026-12-19T22:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "f84713a972",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Snowboard World Cup",
-   "titel": "Copper Mountain: Halfpipe",
-   "start": "2026-12-19T19:50+01:00",
-   "eind": "2026-12-19T22:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
@@ -243,27 +53,6 @@
    ]
   },
   {
-   "id": "a955dbc744",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "AS Roma - Juventus",
-   "start": "2026-12-19T20:40+01:00",
-   "eind": "2026-12-19T22:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "b6f3ef98a4",
    "sport": "voetbal",
    "sub": null,
@@ -274,27 +63,6 @@
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "098148c96d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Eredivisie Soccer",
-   "titel": "FC Utrecht - sc Heerenveen",
-   "start": "2026-12-19T21:00+01:00",
-   "eind": "2026-12-19T22:55+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
    ],
    "soort": "live",
    "gratis": false,
@@ -4052,25 +3820,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-fis-snowboard-world-cup-2026-12-19",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Snowboard World Cup",
-   "start": "2026-12-19",
-   "eind": "2026-12-19",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "f84713a972"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "overig-live-college-football-2026-12-19",
    "sport": "overig",
    "sub": null,
@@ -4085,7 +3834,6 @@
     "ESPN"
    ],
    "uitzendingen": [
-    "41ab424d4c",
     "6daa8da6b8",
     "07fba6242e",
     "bda30a4232",
@@ -4132,7 +3880,6 @@
     "bd1610be76",
     "1d5bf2eb37",
     "4aa83d6190",
-    "ace846627c",
     "307bdd7443",
     "a77b782f69",
     "7e97d0aad3",
@@ -4142,7 +3889,6 @@
     "394e20f496",
     "969a5ed0a5",
     "a9ecf92f52",
-    "84434a9e70",
     "8cc343902b",
     "a17dfa59cd",
     "ac737c97e9"
