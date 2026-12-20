@@ -1,113 +1,8 @@
 {
- "bijgewerkt": "2026-12-20T07:04+01:00",
+ "bijgewerkt": "2026-12-20T12:57+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "fbd250dac8",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Sankt Moritz: Reuzenslalom: Run 1: Vrouwen",
-   "start": "2026-12-20T09:15+01:00",
-   "eind": "2026-12-20T10:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "ff956acc61",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIL World Cup Luge",
-   "titel": "Yanqing: Mannen: Individueel: Run 2",
-   "start": "2026-12-20T09:35+01:00",
-   "eind": "2026-12-20T10:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "9bc47196b3",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Alta Badia: Reuzenslalom: Run 1: Mannen",
-   "start": "2026-12-20T10:30+01:00",
-   "eind": "2026-12-20T12:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "b401938daf",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIL World Cup Luge",
-   "titel": "Yanqing: Mixed: Dubbels",
-   "start": "2026-12-20T11:05+01:00",
-   "eind": "2026-12-20T11:40+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "503359a132",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIL World Cup Luge",
-   "titel": "Yanqing: Mixed: Individueel",
-   "start": "2026-12-20T11:50+01:00",
-   "eind": "2026-12-20T12:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "02dcfbebfe",
    "sport": "voetbal",
@@ -221,6 +116,26 @@
    ]
   },
   {
+   "id": "ddb5ce6af4",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Koksijde (v)",
+   "titel": "",
+   "start": "2026-12-20T13:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
    "id": "a00af6572b",
    "sport": "wielrennen",
    "sub": null,
@@ -239,26 +154,6 @@
    "bronnen": [
     "ziggogo",
     "tvgids"
-   ]
-  },
-  {
-   "id": "eba0836f60",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Koksijde (v)",
-   "titel": "",
-   "start": "2026-12-20T13:40+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
    ]
   },
   {
@@ -409,11 +304,11 @@
    ]
   },
   {
-   "id": "5eb214bfdb",
+   "id": "f551683a0d",
    "sport": "handbal",
    "sub": null,
    "competitie": "2026 EHF European Women's Handball Championship",
-   "titel": "Troostfinale: Norway - Hungary",
+   "titel": "Troostfinale: Noorwegen - Hongarije",
    "start": "2026-12-20T15:10+01:00",
    "eind": "2026-12-20T17:00+01:00",
    "tijd_volgt": false,
@@ -555,11 +450,11 @@
    ]
   },
   {
-   "id": "cf5b9b6aa4",
+   "id": "5348116ab6",
    "sport": "handbal",
    "sub": null,
    "competitie": "2026 EHF European Women's Handball Championship",
-   "titel": "Finale: France - Germany",
+   "titel": "Finale: Frankrijk - Duitsland",
    "start": "2026-12-20T17:45+01:00",
    "eind": "2026-12-20T19:35+01:00",
    "tijd_volgt": false,
@@ -4240,8 +4135,8 @@
     "Ziggo Sport 4"
    ],
    "uitzendingen": [
-    "5eb214bfdb",
-    "cf5b9b6aa4"
+    "f551683a0d",
+    "5348116ab6"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4287,27 +4182,6 @@
    "eind_onbekend": true
   },
   {
-   "id": "wintersport-fil-world-cup-luge-2026-12-20",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIL World Cup Luge",
-   "start": "2026-12-20",
-   "eind": "2026-12-20",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "ff956acc61",
-    "b401938daf",
-    "503359a132"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "wintersport-fis-alpine-ski-world-cup-2026-12-20",
    "sport": "wintersport",
    "sub": null,
@@ -4320,8 +4194,6 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "fbd250dac8",
-    "9bc47196b3",
     "d9e1d3e6b2",
     "699e9b92f2",
     "ff47e1e916",
@@ -4512,7 +4384,7 @@
     "51777aa702",
     "b5995cf883",
     "88cbf0a546",
-    "eba0836f60",
+    "ddb5ce6af4",
     "bf936f65ee"
    ],
    "bron": "gids",
