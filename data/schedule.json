@@ -1,217 +1,8 @@
 {
- "bijgewerkt": "2026-12-20T18:09+01:00",
+ "bijgewerkt": "2026-12-20T21:41+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "c3814d2fe5",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "Celta de Vigo - Atlético Madrid",
-   "start": "2026-12-20T16:10+01:00",
-   "eind": "2026-12-20T18:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "53c40551e2",
-   "sport": "voetbal",
-   "sub": "belangrijk",
-   "competitie": "Eredivisie Soccer",
-   "titel": "Go Ahead Eagles - Ajax",
-   "start": "2026-12-20T16:45+01:00",
-   "eind": "2026-12-20T18:40+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "46c433e236",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Arsenal - Manchester United",
-   "start": "2026-12-20T17:25+01:00",
-   "eind": "2026-12-20T20:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "828bf01f6a",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Bundesliga",
-   "titel": "FC Union Berlin - TSG Hoffenheim",
-   "start": "2026-12-20T17:25+01:00",
-   "eind": "2026-12-20T19:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "5348116ab6",
-   "sport": "handbal",
-   "sub": null,
-   "competitie": "2026 EHF European Women's Handball Championship",
-   "titel": "Finale: Frankrijk - Duitsland",
-   "start": "2026-12-20T17:45+01:00",
-   "eind": "2026-12-20T19:35+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "08c824203a",
-   "sport": "hockey",
-   "sub": null,
-   "competitie": "Kijk live mee naar de Hockey Pro League",
-   "titel": "Nederland - Spanje (v)",
-   "start": "2026-12-20T17:55+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "c886151544",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "Genoa - Udinese",
-   "start": "2026-12-20T17:55+01:00",
-   "eind": "2026-12-20T20:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "a8ad0115ac",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "Deportivo Alavés - Elche",
-   "start": "2026-12-20T18:25+01:00",
-   "eind": "2026-12-20T20:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "d0d1351a20",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Engelberg: HS140: Mannen",
-   "start": "2026-12-20T18:36+01:00",
-   "eind": "2026-12-20T19:36+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "tvgids.nl: 18:00",
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "27147e4c8b",
-   "sport": "golf",
-   "sub": null,
-   "competitie": "WTGL Golf",
-   "titel": "Halve Finale 1: New York Golf Club - Atlanta Drive GC",
-   "start": "2026-12-20T19:00+01:00",
-   "eind": "2026-12-20T21:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 6"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "09a346d762",
    "sport": "overig",
@@ -230,27 +21,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo"
-   ]
-  },
-  {
-   "id": "042bb5d85d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Bundesliga",
-   "titel": "FC Schalke 04 - Borussia Mönchengladbach",
-   "start": "2026-12-20T19:25+01:00",
-   "eind": "2026-12-20T21:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -296,6 +66,26 @@
    ]
   },
   {
+   "id": "c3c7e85e88",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Kijk live mee naar de Hockey Pro League",
+   "titel": "Spanje - Nederland (m) 2-4",
+   "start": "2026-12-20T20:25+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
    "id": "ef155bd94a",
    "sport": "darts",
    "sub": null,
@@ -325,26 +115,6 @@
     "Beau Greaves – Gabriel Clemens",
     "Luke Littler – Adam Sevada",
     "Jermaine Wattimena – Ricky Evans"
-   ]
-  },
-  {
-   "id": "a01d7d03fa",
-   "sport": "hockey",
-   "sub": null,
-   "competitie": "Hockey Pro League",
-   "titel": "Nederland - Spanje (m)",
-   "start": "2026-12-20T20:30+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
    ]
   },
   {
@@ -3765,25 +3535,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "handbal-2026-ehf-european-women-s-handball-championship-2026-12-20",
-   "sport": "handbal",
-   "sub": null,
-   "naam": "2026 EHF European Women's Handball Championship",
-   "start": "2026-12-20",
-   "eind": "2026-12-20",
-   "plaats": "",
-   "zenders": [
-    "Ziggo Sport 4"
-   ],
-   "uitzendingen": [
-    "5348116ab6"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "darts-2027-pdc-world-darts-championship-2026-12-20",
    "sport": "darts",
    "sub": null,
@@ -3861,52 +3612,18 @@
    "eind_onbekend": true
   },
   {
-   "id": "wintersport-fis-ski-jumping-2026-12-20",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Ski Jumping",
-   "start": "2026-12-20",
-   "eind": "2027-01-02",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "d0d1351a20",
-    "0ea02a0d0c",
-    "aa7f13a96d",
-    "dd565d4b56",
-    "a028e653ed",
-    "243ee93a1e",
-    "82120add1e",
-    "71e2729829",
-    "7dc0d28a96",
-    "eb5597492f",
-    "cf9701662c",
-    "9911a3f25f"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
-   "id": "hockey-hockey-pro-league-2026-12-20",
+   "id": "hockey-kijk-live-mee-naar-de-hockey-pro-league-2026-12-20",
    "sport": "hockey",
    "sub": null,
-   "naam": "Hockey Pro League",
+   "naam": "Kijk live mee naar de Hockey Pro League",
    "start": "2026-12-20",
-   "eind": "2026-12-22",
+   "eind": "2026-12-20",
    "plaats": "",
    "zenders": [
     "NOS Live"
    ],
    "uitzendingen": [
-    "a01d7d03fa",
-    "98ed7b6533",
-    "8b432cf2d2",
-    "08c824203a"
+    "c3c7e85e88"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3994,29 +3711,6 @@
    "eind_onbekend": true
   },
   {
-   "id": "golf-wtgl-golf-2026-12-20",
-   "sport": "golf",
-   "sub": null,
-   "naam": "WTGL Golf",
-   "start": "2026-12-20",
-   "eind": "2026-12-24",
-   "plaats": "",
-   "zenders": [
-    "Ziggo Sport 6"
-   ],
-   "uitzendingen": [
-    "27147e4c8b",
-    "470f6e6c6b",
-    "8bab2f181e",
-    "7fa04bc58d",
-    "8ac79f0953"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "tennis-atp-tennis-hoogtepunten-2026-12-21",
    "sport": "tennis",
    "sub": "atp",
@@ -4029,6 +3723,48 @@
    ],
    "uitzendingen": [
     "e8bb5d98b5"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "hockey-hockey-pro-league-2026-12-22",
+   "sport": "hockey",
+   "sub": null,
+   "naam": "Hockey Pro League",
+   "start": "2026-12-22",
+   "eind": "2026-12-22",
+   "plaats": "",
+   "zenders": [
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "98ed7b6533",
+    "8b432cf2d2"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "golf-wtgl-golf-2026-12-22",
+   "sport": "golf",
+   "sub": null,
+   "naam": "WTGL Golf",
+   "start": "2026-12-22",
+   "eind": "2026-12-24",
+   "plaats": "",
+   "zenders": [
+    "Ziggo Sport 6"
+   ],
+   "uitzendingen": [
+    "470f6e6c6b",
+    "8bab2f181e",
+    "7fa04bc58d",
+    "8ac79f0953"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4109,6 +3845,36 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-ski-jumping-2026-12-28",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Ski Jumping",
+   "start": "2026-12-28",
+   "eind": "2027-01-02",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 2",
+    "Eurosport 1"
+   ],
+   "uitzendingen": [
+    "0ea02a0d0c",
+    "aa7f13a96d",
+    "dd565d4b56",
+    "a028e653ed",
+    "243ee93a1e",
+    "82120add1e",
+    "71e2729829",
+    "7dc0d28a96",
+    "eb5597492f",
+    "cf9701662c",
+    "9911a3f25f"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "tennis-united-cup-2027-01-01",
