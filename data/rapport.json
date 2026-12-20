@@ -1,9 +1,9 @@
 {
- "run": "2026-12-20T12:57+01:00",
+ "run": "2026-12-20T18:09+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 9324
+   "items": 9328
   },
   "tvgids": {
    "ok": true,
@@ -47,9 +47,9 @@
   }
  },
  "meldingen": [],
- "uitzendingen": 198,
- "onzeker": 5,
- "conflicten": 1,
+ "uitzendingen": 181,
+ "onzeker": 6,
+ "conflicten": 3,
  "toernooien": 61,
  "ongeldig": []
 }

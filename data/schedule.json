@@ -1,349 +1,8 @@
 {
- "bijgewerkt": "2026-12-20T12:57+01:00",
+ "bijgewerkt": "2026-12-20T18:09+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "02dcfbebfe",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Eredivisie Soccer",
-   "titel": "N.E.C. - ADO Den Haag",
-   "start": "2026-12-20T12:15+01:00",
-   "eind": "2026-12-20T14:10+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "d9e1d3e6b2",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Sankt Moritz: Reuzenslalom: Run 2: Vrouwen",
-   "start": "2026-12-20T12:15+01:00",
-   "eind": "2026-12-20T13:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "d856126861",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "Fiorentina - Bologna",
-   "start": "2026-12-20T12:25+01:00",
-   "eind": "2026-12-20T14:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "699e9b92f2",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Alta Badia: Reuzenslalom: Run 2: Mannen",
-   "start": "2026-12-20T13:15+01:00",
-   "eind": "2026-12-20T14:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "623bf175dc",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 10: Tweede Ronde",
-   "start": "2026-12-20T13:30+01:00",
-   "eind": "2026-12-20T17:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "Cor Dekker – Ian White",
-    "Andrew Gilding – Haruki Muramatsu",
-    "Jack Drayton – Jeffrey de Graaf",
-    "Joe Cullen – Scott Williams"
-   ]
-  },
-  {
-   "id": "ddb5ce6af4",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Koksijde (v)",
-   "titel": "",
-   "start": "2026-12-20T13:30+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "a00af6572b",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "UCI Cyclo-cross World Cup",
-   "titel": "Koksijde: Vrouwen",
-   "start": "2026-12-20T13:30+01:00",
-   "eind": "2026-12-20T14:50+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "0fa3e175ec",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "Rayo Vallecano - Málaga",
-   "start": "2026-12-20T13:55+01:00",
-   "eind": "2026-12-20T16:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "fa83db9647",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Eredivisie Soccer",
-   "titel": "Feyenoord - FC Twente",
-   "start": "2026-12-20T14:30+01:00",
-   "eind": "2026-12-20T16:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "d814441c8f",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Eredivisie Soccer",
-   "titel": "SC Cambuur - FC Groningen",
-   "start": "2026-12-20T14:30+01:00",
-   "eind": "2026-12-20T16:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 3"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "674d6a52aa",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Engelberg: HS140: Vrouwen",
-   "start": "2026-12-20T14:30+01:00",
-   "eind": "2026-12-20T15:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "08a120ed07",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton & Hove Albion - Ipswich Town",
-   "start": "2026-12-20T14:55+01:00",
-   "eind": "2026-12-20T17:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "eed7e17860",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "Torino - Cagliari",
-   "start": "2026-12-20T14:55+01:00",
-   "eind": "2026-12-20T17:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "9c85d63812",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "UCI Cyclo-cross World Cup",
-   "titel": "Koksijde: Mannen",
-   "start": "2026-12-20T15:00+01:00",
-   "eind": "2026-12-20T16:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "f551683a0d",
-   "sport": "handbal",
-   "sub": null,
-   "competitie": "2026 EHF European Women's Handball Championship",
-   "titel": "Troostfinale: Noorwegen - Hongarije",
-   "start": "2026-12-20T15:10+01:00",
-   "eind": "2026-12-20T17:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "bf936f65ee",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Koksijde, met Van der Poel (m)",
-   "titel": "",
-   "start": "2026-12-20T15:10+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
   {
    "id": "c3814d2fe5",
    "sport": "voetbal",
@@ -376,27 +35,6 @@
    "tijd_volgt": false,
    "zenders": [
     "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "6d477955a2",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Engelberg: HS140: Mannen",
-   "start": "2026-12-20T17:00+01:00",
-   "eind": "2026-12-20T18:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
    ],
    "soort": "live",
    "gratis": false,
@@ -471,6 +109,26 @@
    ]
   },
   {
+   "id": "08c824203a",
+   "sport": "hockey",
+   "sub": null,
+   "competitie": "Kijk live mee naar de Hockey Pro League",
+   "titel": "Nederland - Spanje (v)",
+   "start": "2026-12-20T17:55+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
    "id": "c886151544",
    "sport": "voetbal",
    "sub": null,
@@ -492,26 +150,6 @@
    ]
   },
   {
-   "id": "ec3b1665a8",
-   "sport": "hockey",
-   "sub": null,
-   "competitie": "Hockey Pro League",
-   "titel": "Nederland - Spanje (v)",
-   "start": "2026-12-20T18:00+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
    "id": "a8ad0115ac",
    "sport": "voetbal",
    "sub": null,
@@ -527,6 +165,27 @@
    "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "d0d1351a20",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Engelberg: HS140: Mannen",
+   "start": "2026-12-20T18:36+01:00",
+   "eind": "2026-12-20T19:36+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "tvgids.nl: 18:00",
    "bronnen": [
     "ziggogo",
     "tvgids"
@@ -3647,14 +3306,16 @@
    "eind": "2027-01-02T15:50+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "NPO 3"
+    "NPO 3",
+    "NOS Live"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "nos"
    ]
   },
   {
@@ -3695,26 +3356,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo"
-   ]
-  },
-  {
-   "id": "e6a2bf0bab",
-   "sport": "shorttrack",
-   "sub": null,
-   "competitie": "Odido NK shorttrack",
-   "titel": "",
-   "start": "2027-01-02T14:00+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
    ]
   },
   {
@@ -4135,7 +3776,6 @@
     "Ziggo Sport 4"
    ],
    "uitzendingen": [
-    "f551683a0d",
     "5348116ab6"
    ],
    "bron": "gids",
@@ -4156,7 +3796,6 @@
     "Viaplay TV"
    ],
    "uitzendingen": [
-    "623bf175dc",
     "ef155bd94a",
     "c84674a3c8",
     "9e8db0f246",
@@ -4194,8 +3833,6 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "d9e1d3e6b2",
-    "699e9b92f2",
     "ff47e1e916",
     "8d67d6c4e3",
     "ca1f51902e",
@@ -4232,12 +3869,11 @@
    "eind": "2027-01-02",
    "plaats": "",
    "zenders": [
-    "Eurosport 2",
-    "Eurosport 1"
+    "Eurosport 1",
+    "Eurosport 2"
    ],
    "uitzendingen": [
-    "674d6a52aa",
-    "6d477955a2",
+    "d0d1351a20",
     "0ea02a0d0c",
     "aa7f13a96d",
     "dd565d4b56",
@@ -4267,10 +3903,10 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "ec3b1665a8",
     "a01d7d03fa",
     "98ed7b6533",
-    "8b432cf2d2"
+    "8b432cf2d2",
+    "08c824203a"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4358,41 +3994,6 @@
    "eind_onbekend": true
   },
   {
-   "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-20",
-   "sport": "wielrennen",
-   "sub": null,
-   "naam": "UCI Cyclo-cross World Cup",
-   "start": "2026-12-20",
-   "eind": "2026-12-29",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "a00af6572b",
-    "9c85d63812",
-    "c354f5fb55",
-    "cf6991e536",
-    "66e9e1dd15",
-    "3a2b462840",
-    "01b71b1970",
-    "60f15745a3",
-    "ab8234f87b",
-    "448832492f",
-    "5ef53eba8c",
-    "51777aa702",
-    "b5995cf883",
-    "88cbf0a546",
-    "ddb5ce6af4",
-    "bf936f65ee"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "golf-wtgl-golf-2026-12-20",
    "sport": "golf",
    "sub": null,
@@ -4428,6 +4029,37 @@
    ],
    "uitzendingen": [
     "e8bb5d98b5"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-26",
+   "sport": "wielrennen",
+   "sub": null,
+   "naam": "UCI Cyclo-cross World Cup",
+   "start": "2026-12-26",
+   "eind": "2026-12-29",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "c354f5fb55",
+    "cf6991e536",
+    "66e9e1dd15",
+    "3a2b462840",
+    "01b71b1970",
+    "60f15745a3",
+    "ab8234f87b",
+    "448832492f",
+    "5ef53eba8c",
+    "51777aa702",
+    "b5995cf883",
+    "88cbf0a546"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4506,8 +4138,7 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "be9350dffd",
-    "e6a2bf0bab"
+    "be9350dffd"
    ],
    "bron": "gids",
    "niveau": null,
