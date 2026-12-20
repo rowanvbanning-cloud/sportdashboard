@@ -1,99 +1,10 @@
 {
- "bijgewerkt": "2026-12-19T22:59+01:00",
+ "bijgewerkt": "2026-12-20T01:43+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [],
+ "bronnen_uitgevallen": [
+  "wta"
+ ],
  "uitzendingen": [
-  {
-   "id": "e08ee95200",
-   "sport": "vechtsport",
-   "sub": null,
-   "competitie": "Enfusion",
-   "titel": "Enfusion #166",
-   "start": "2026-12-19T19:00+01:00",
-   "eind": "2026-12-20T00:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "de5b81b7f9",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 9: Eerste Ronde",
-   "start": "2026-12-19T20:30+01:00",
-   "eind": "2026-12-20T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "Mike De Decker – Nitin Kumar",
-    "Ricardo Pietreczko – Daniel Klose",
-    "Nathan Aspinall – Jimmy van Schie",
-    "Luke Woodhouse – Ben Robb"
-   ]
-  },
-  {
-   "id": "b6f3ef98a4",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "FC Barcelona - Real Sociedad",
-   "start": "2026-12-19T20:55+01:00",
-   "eind": "2026-12-19T23:10+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "6daa8da6b8",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "CFP First Round: Texas - Boise State",
-   "start": "2026-12-19T21:30+01:00",
-   "eind": "2026-12-20T00:58+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "540f1c27b0",
    "sport": "overig",
@@ -2358,15 +2269,16 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
   {
-   "id": "e5cb309126",
+   "id": "f74e35acea",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 14: Derde Ronde",
    "start": "2026-12-27T13:30+01:00",
    "eind": "2026-12-27T17:25+01:00",
    "tijd_volgt": false,
@@ -2378,7 +2290,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2398,7 +2311,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2419,6 +2333,26 @@
    "afwijking": null,
    "bronnen": [
     "nos"
+   ]
+  },
+  {
+   "id": "ab8234f87b",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Namen (m)",
+   "titel": "Mannen",
+   "start": "2026-12-27T15:00+01:00",
+   "eind": "2026-12-27T16:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -2458,7 +2392,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2479,15 +2414,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
-   "id": "f0bff7c06a",
+   "id": "e36da11f03",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 14: Derde Ronde",
    "start": "2026-12-27T20:00+01:00",
    "eind": "2026-12-28T00:00+01:00",
    "tijd_volgt": false,
@@ -2499,7 +2435,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2520,7 +2457,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2540,7 +2478,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2560,7 +2499,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3744,88 +3684,585 @@
    "bronnen": [
     "ziggogo"
    ]
+  },
+  {
+   "id": "3f12c48d37",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "CFP Quarterfinal at the Rose Bowl",
+   "titel": "Wake Forest - TBA",
+   "start": "2027-01-02T02:00+01:00",
+   "eind": "2027-01-02T05:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "7c08f620fc",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Skiing",
+   "titel": "Kranjska Gora: Reuzenslalom: Run 1 Mannen",
+   "start": "2027-01-02T09:45+01:00",
+   "eind": "2027-01-02T11:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "a842158a72",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Les Rousses: Vrouwen 20km Massastart Klassiek",
+   "start": "2027-01-02T10:15+01:00",
+   "eind": "2027-01-02T11:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "cba724648e",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Pokljuka: Sprint: Mannen",
+   "start": "2027-01-02T11:15+01:00",
+   "eind": "2027-01-02T12:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "01a30b8e75",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Cagliari - Genoa",
+   "start": "2027-01-02T12:25+01:00",
+   "eind": "2027-01-02T14:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "be9350dffd",
+   "sport": "shorttrack",
+   "sub": null,
+   "competitie": "NOS Sport",
+   "titel": "NK Shorttrack",
+   "start": "2027-01-02T12:30+01:00",
+   "eind": "2027-01-02T15:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "NPO 3"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "0110c9238b",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Skiing",
+   "titel": "Kranjska Gora: Reuzenslalom: Run 2 Mannen",
+   "start": "2027-01-02T12:45+01:00",
+   "eind": "2027-01-02T14:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "6d101696b7",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Rayo Vallecano - Atlético Madrid",
+   "start": "2027-01-02T13:55+01:00",
+   "eind": "2027-01-02T16:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "e6a2bf0bab",
+   "sport": "shorttrack",
+   "sub": null,
+   "competitie": "Odido NK shorttrack",
+   "titel": "",
+   "start": "2027-01-02T14:00+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "20d3b8e221",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Pokljuka: Sprint: Vrouwen",
+   "start": "2027-01-02T14:00+01:00",
+   "eind": "2027-01-02T15:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f4e2b7336c",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Fiorentina - Lazio",
+   "start": "2027-01-02T14:55+01:00",
+   "eind": "2027-01-02T17:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2",
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ],
+   "vanaf": {
+    "Ziggo Sport": "16:00"
+   }
+  },
+  {
+   "id": "eb5597492f",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Innsbruck: HS128: Vrouwen",
+   "start": "2027-01-02T15:25+01:00",
+   "eind": "2027-01-02T17:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "fdfa461eef",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "Speed Skating",
+   "titel": "NK Marathonschaatsen",
+   "start": "2027-01-02T15:50+01:00",
+   "eind": "2027-01-02T18:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "NPO 3"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "1dd77c661b",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Brentford - Crystal Palace",
+   "start": "2027-01-02T15:55+01:00",
+   "eind": "2027-01-02T18:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "9f4a821e2c",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Liverpool - Coventry City",
+   "start": "2027-01-02T15:55+01:00",
+   "eind": "2027-01-02T18:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "74efe5128c",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Levante UD - Valencia CF",
+   "start": "2027-01-02T16:10+01:00",
+   "eind": "2027-01-02T18:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "cf9701662c",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Innsbruck: HS128 Mannen: Kwalificatie",
+   "start": "2027-01-02T16:15+01:00",
+   "eind": "2027-01-02T17:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "9911a3f25f",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Innsbruck: HS128 Mannen: Kwalificatie",
+   "start": "2027-01-02T17:30+01:00",
+   "eind": "2027-01-02T18:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "47f3087372",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "Citrus Bowl: Wisconsin - Oklahoma",
+   "start": "2027-01-02T18:00+01:00",
+   "eind": "2027-01-02T21:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "b9bbe89b25",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "AS Roma - Frosinone",
+   "start": "2027-01-02T18:00+01:00",
+   "eind": "2027-01-02T19:59+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "2f9dfc2811",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Bournemouth - Aston Villa",
+   "start": "2027-01-02T18:25+01:00",
+   "eind": "2027-01-02T20:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "bb354f1845",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Real Sociedad - CA Osasuna",
+   "start": "2027-01-02T18:25+01:00",
+   "eind": "2027-01-02T20:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2",
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ],
+   "vanaf": {
+    "Ziggo Sport": "19:59"
+   }
+  },
+  {
+   "id": "54e0c5b54c",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Florida Panthers - Montreal Canadiens",
+   "start": "2027-01-02T19:00+01:00",
+   "eind": "2027-01-02T21:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "77a298243a",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "35",
+   "start": "2027-01-02T20:30+01:00",
+   "eind": "2027-01-03T00:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "255deb0eb3",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Monza - AC Milan",
+   "start": "2027-01-02T20:40+01:00",
+   "eind": "2027-01-02T22:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "745d9c4a44",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "AS Monaco - OGC Nice",
+   "start": "2027-01-02T20:55+01:00",
+   "eind": "2027-01-03T00:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "9bd1e36f8d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Espanyol - FC Barcelona",
+   "start": "2027-01-02T21:00+01:00",
+   "eind": "2027-01-02T23:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "ef86b7d323",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Live: College Football",
+   "titel": "First Responder Bowl: Louisiana Tech - Memphis",
+   "start": "2027-01-02T21:30+01:00",
+   "eind": "2027-01-03T01:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   }
  ],
  "toernooien": [
-  {
-   "id": "tennis-open-bls-de-limoges-2026-12-14",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Open BLS de Limoges",
-   "start": "2026-12-14",
-   "eind": "2026-12-20",
-   "plaats": "Limoges, FRA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-19",
-   "sport": "darts",
-   "sub": null,
-   "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-19",
-   "eind": "2027-01-01",
-   "plaats": "",
-   "zenders": [
-    "Viaplay TV+",
-    "Viaplay TV"
-   ],
-   "uitzendingen": [
-    "de5b81b7f9",
-    "623bf175dc",
-    "ef155bd94a",
-    "c84674a3c8",
-    "9e8db0f246",
-    "951032afc7",
-    "144bc52405",
-    "96ef93b82c",
-    "4fb8bbd394",
-    "e5cb309126",
-    "f0bff7c06a",
-    "8e798fc7f3",
-    "4942fee89f",
-    "fdc3f4ffeb",
-    "31249a9586",
-    "46a1961d2e",
-    "f74245afe0",
-    "f571ebdae6",
-    "52fa7420e2"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
-   "id": "vechtsport-enfusion-2026-12-19",
-   "sport": "vechtsport",
-   "sub": null,
-   "naam": "Enfusion",
-   "start": "2026-12-19",
-   "eind": "2026-12-19",
-   "plaats": "",
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "uitzendingen": [
-    "e08ee95200"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
   {
    "id": "overig-live-college-football-2026-12-19",
    "sport": "overig",
    "sub": null,
    "naam": "Live: College Football",
    "start": "2026-12-19",
-   "eind": "2027-01-01",
+   "eind": "2027-01-02",
    "plaats": "",
    "zenders": [
     "ESPN 4",
@@ -3834,7 +4271,6 @@
     "ESPN"
    ],
    "uitzendingen": [
-    "6daa8da6b8",
     "07fba6242e",
     "bda30a4232",
     "a7c8135b5e",
@@ -3858,6 +4294,8 @@
     "2adb9c0dc7",
     "ba27aeb33a",
     "6b18857e6f",
+    "47f3087372",
+    "ef86b7d323",
     "540f1c27b0",
     "09a346d762",
     "da96a7f226",
@@ -3887,11 +4325,13 @@
     "6e91c95d84",
     "6d7c81ef35",
     "394e20f496",
+    "54e0c5b54c",
     "969a5ed0a5",
     "a9ecf92f52",
     "8cc343902b",
     "a17dfa59cd",
-    "ac737c97e9"
+    "ac737c97e9",
+    "3f12c48d37"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3915,8 +4355,46 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
+  },
+  {
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-20",
+   "sport": "darts",
+   "sub": null,
+   "naam": "2027 PDC World Darts Championship",
+   "start": "2026-12-20",
+   "eind": "2027-01-02",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV+",
+    "Viaplay TV"
+   ],
+   "uitzendingen": [
+    "623bf175dc",
+    "ef155bd94a",
+    "c84674a3c8",
+    "9e8db0f246",
+    "951032afc7",
+    "144bc52405",
+    "96ef93b82c",
+    "4fb8bbd394",
+    "f74e35acea",
+    "e36da11f03",
+    "8e798fc7f3",
+    "4942fee89f",
+    "fdc3f4ffeb",
+    "31249a9586",
+    "46a1961d2e",
+    "f74245afe0",
+    "f571ebdae6",
+    "52fa7420e2",
+    "77a298243a"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": true
   },
   {
    "id": "wintersport-fil-world-cup-luge-2026-12-20",
@@ -3936,7 +4414,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -3945,7 +4423,7 @@
    "sub": null,
    "naam": "FIS Alpine Ski World Cup",
    "start": "2026-12-20",
-   "eind": "2026-12-29",
+   "eind": "2027-01-02",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -3966,15 +4444,22 @@
     "c0bfe9d506",
     "d56c67ef70",
     "b17a07994f",
+    "7c08f620fc",
+    "0110c9238b",
     "2a05ef5a76",
     "345145e4c6",
     "e2950a168e",
+    "2b4002654a",
+    "f157333d06",
+    "a842158a72",
+    "cba724648e",
+    "20d3b8e221",
     "d48d8c4088"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
+   "lopend": true,
+   "eind_onbekend": true
   },
   {
    "id": "wintersport-fis-ski-jumping-2026-12-20",
@@ -3982,7 +4467,7 @@
    "sub": null,
    "naam": "FIS Ski Jumping",
    "start": "2026-12-20",
-   "eind": "2027-01-01",
+   "eind": "2027-01-02",
    "plaats": "",
    "zenders": [
     "Eurosport 2",
@@ -3998,11 +4483,14 @@
     "243ee93a1e",
     "82120add1e",
     "71e2729829",
-    "7dc0d28a96"
+    "7dc0d28a96",
+    "eb5597492f",
+    "cf9701662c",
+    "9911a3f25f"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": true
   },
   {
@@ -4024,7 +4512,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -4047,10 +4535,11 @@
     "66e9e1dd15",
     "3a2b462840",
     "01b71b1970",
+    "60f15745a3",
+    "ab8234f87b",
+    "448832492f",
     "5ef53eba8c",
     "51777aa702",
-    "60f15745a3",
-    "448832492f",
     "b5995cf883",
     "88cbf0a546",
     "eba0836f60",
@@ -4058,7 +4547,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -4081,7 +4570,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -4104,25 +4593,27 @@
    "eind_onbekend": false
   },
   {
-   "id": "schaatsen-schaatsen-ok-nk-allround-sprint-2026-12-27",
+   "id": "schaatsen-speed-skating-2026-12-27",
    "sport": "schaatsen",
    "sub": null,
-   "naam": "Schaatsen OK NK Allround & Sprint",
+   "naam": "Speed Skating",
    "start": "2026-12-27",
-   "eind": "2026-12-28",
+   "eind": "2027-01-02",
    "plaats": "",
    "zenders": [
     "NPO 1",
-    "NOS Live"
+    "NOS Live",
+    "NPO 3"
    ],
    "uitzendingen": [
-    "e7a68bd52c",
-    "60777cb360"
+    "60777cb360",
+    "fdfa461eef",
+    "e7a68bd52c"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "golf-tgl-golf-2026-12-27",
@@ -4146,85 +4637,25 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-fis-cross-country-skiing-world-cup-2027-01-01",
-   "sport": "wintersport",
+   "id": "shorttrack-nos-sport-2027-01-02",
+   "sport": "shorttrack",
    "sub": null,
-   "naam": "FIS Cross-Country Skiing World Cup",
-   "start": "2027-01-01",
-   "eind": "2027-01-01",
+   "naam": "NOS Sport",
+   "start": "2027-01-02",
+   "eind": "2027-01-02",
    "plaats": "",
    "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
+    "NPO 3",
+    "NOS Live"
    ],
    "uitzendingen": [
-    "2b4002654a",
-    "f157333d06"
+    "be9350dffd",
+    "e6a2bf0bab"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
    "eind_onbekend": true
-  },
-  {
-   "id": "tennis-united-cup-2027-01-01",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "United Cup",
-   "start": "2027-01-01",
-   "eind": "2027-01-10",
-   "plaats": "Australia, AUS",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-brisbane-international-presented-by-anz-2027-01-03",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Brisbane International presented by ANZ",
-   "start": "2027-01-03",
-   "eind": "2027-01-10",
-   "plaats": "Brisbane, AUS",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-asb-classic-2027-01-04",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "ASB Classic",
-   "start": "2027-01-04",
-   "eind": "2027-01-10",
-   "plaats": "Auckland, NZL",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-workday-canberra-international-2027-01-04",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Workday Canberra International",
-   "start": "2027-01-04",
-   "eind": "2027-01-09",
-   "plaats": "Canberra, AUS",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
   },
   {
    "id": "biljart-chinese-taipei-open-2027-01-06",
@@ -4257,36 +4688,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-adelaide-international-2027-01-11",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Adelaide International",
-   "start": "2027-01-11",
-   "eind": "2027-01-16",
-   "plaats": "Adelaide, AUS",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-hobart-international-2027-01-11",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Hobart International",
-   "start": "2027-01-11",
-   "eind": "2027-01-16",
-   "plaats": "Hobart, AUS",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "biljart-world-pool-masters-2027-01-12",
    "sport": "biljart",
    "sub": "pool",
@@ -4302,21 +4703,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-australian-open-2027-01-17",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Australian Open",
-   "start": "2027-01-17",
-   "eind": "2027-01-31",
-   "plaats": "Melbourne, AUS",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "Grand Slam",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "biljart-world-grand-prix-2027-01-18",
    "sport": "biljart",
    "sub": "pool",
@@ -4328,186 +4714,6 @@
    "uitzendingen": [],
    "bron": "wnt",
    "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-philippine-women-s-open-2027-01-25",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Philippine Women's Open",
-   "start": "2027-01-25",
-   "eind": "2027-01-30",
-   "plaats": "Manila, PHI",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-mubadala-abu-dhabi-open-presented-by-abu-dhabi-sports-council-2027-01-31",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Mubadala Abu Dhabi Open presented by Abu Dhabi Sports Council",
-   "start": "2027-01-31",
-   "eind": "2027-02-06",
-   "plaats": "Abu Dhabi, UAE",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-ostrava-open-2027-01-31",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Ostrava Open",
-   "start": "2027-01-31",
-   "eind": "2027-02-06",
-   "plaats": "Ostrava, CZE",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-transylvania-open-powered-by-kaufland-2027-01-31",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Transylvania Open powered by Kaufland",
-   "start": "2027-01-31",
-   "eind": "2027-02-06",
-   "plaats": "Cluj-Napoca, ROU",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-l-t-maha-open-2027-02-01",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "L&T Maha Open",
-   "start": "2027-02-01",
-   "eind": "2027-02-07",
-   "plaats": "Pune, IND",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-perth-tennis-international-1-2027-02-01",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Perth Tennis International #1",
-   "start": "2027-02-01",
-   "eind": "2027-02-07",
-   "plaats": "",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-qatar-doha-bank-open-2027-2027-02-07",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Qatar Doha Bank Open 2027",
-   "start": "2027-02-07",
-   "eind": "2027-02-13",
-   "plaats": "Doha, Qatar",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 1000",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-oeiras-1-jamor-indoor-2027-02-08",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Oeiras 1 Jamor Indoor",
-   "start": "2027-02-08",
-   "eind": "2027-02-14",
-   "plaats": "Oeiras, POR",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-perth-tennis-international-2-2027-02-08",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Perth Tennis International #2",
-   "start": "2027-02-08",
-   "eind": "2027-02-14",
-   "plaats": "Perth, AUS",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-thailand-open-hua-hin-tha-2027-02-08",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Thailand Open, Hua Hin, THA",
-   "start": "2027-02-08",
-   "eind": "2027-02-14",
-   "plaats": "",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-dubai-duty-free-tennis-championships-2027-02-14",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Dubai Duty Free Tennis Championships",
-   "start": "2027-02-14",
-   "eind": "2027-02-20",
-   "plaats": "Dubai, UAE",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 1000",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-oeiras-2-jamor-indoor-2027-02-15",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Oeiras 2 Jamor Indoor",
-   "start": "2027-02-15",
-   "eind": "2027-02-21",
-   "plaats": "Oeiras, POR",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
    "lopend": false,
    "eind_onbekend": false
   },
@@ -4542,111 +4748,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-atx-open-2027-02-22",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "ATX Open",
-   "start": "2027-02-22",
-   "eind": "2027-02-28",
-   "plaats": "Austin, TX, USA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-m-rida-open-2027-02-22",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "MÉRIDA OPEN",
-   "start": "2027-02-22",
-   "eind": "2027-02-28",
-   "plaats": "Mérida, MEX",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-open-arena-les-sables-d-olonne-2027-02-22",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Open Arena Les Sables d'Olonne",
-   "start": "2027-02-22",
-   "eind": "2027-02-27",
-   "plaats": "Les Sables d'Olonne, FRA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-megasaray-hotels-open-2027-02-23",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Megasaray Hotels Open",
-   "start": "2027-02-23",
-   "eind": "2027-02-28",
-   "plaats": "Antalya, TUR",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-megasaray-hotels-open-2027-03-02",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Megasaray Hotels Open",
-   "start": "2027-03-02",
-   "eind": "2027-03-07",
-   "plaats": "Antalya, TUR",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-bnp-paribas-open-2027-03-03",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "BNP Paribas Open",
-   "start": "2027-03-03",
-   "eind": "2027-03-14",
-   "plaats": "Indian Wells, CA, USA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 1000",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-austin-125-2027-03-08",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Austin 125",
-   "start": "2027-03-08",
-   "eind": "2027-03-13",
-   "plaats": "Austin, TX, USA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "biljart-2027-roobet-european-open-pool-championship-2027-03-09",
    "sport": "biljart",
    "sub": "pool",
@@ -4677,21 +4778,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-miami-open-presented-by-ita-2027-03-16",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Miami Open presented by Itaú",
-   "start": "2027-03-16",
-   "eind": "2027-03-28",
-   "plaats": "Miami, FL, USA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 1000",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "f1-saudi-arabian-grand-prix-2027-03-19",
    "sport": "f1",
    "sub": null,
@@ -4703,51 +4789,6 @@
    "uitzendingen": [],
    "bron": "f1",
    "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-dubrovnik-open-2027-03-22",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Dubrovnik Open",
-   "start": "2027-03-22",
-   "eind": "2027-03-28",
-   "plaats": "Dubrovnik, CRO",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 125",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-copa-colsanitas-colsubsidio-2027-03-29",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Copa Colsanitas Colsubsidio",
-   "start": "2027-03-29",
-   "eind": "2027-04-04",
-   "plaats": "Bogota, COL",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-credit-one-charleston-open-2027-03-29",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Credit One Charleston Open",
-   "start": "2027-03-29",
-   "eind": "2027-04-04",
-   "plaats": "Charleston, SC, USA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
    "lopend": false,
    "eind_onbekend": false
   },
@@ -4797,21 +4838,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-upper-austria-ladies-linz-2027-04-06",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Upper Austria Ladies Linz",
-   "start": "2027-04-06",
-   "eind": "2027-04-11",
-   "plaats": "Linz, AUT",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "f1-japanese-grand-prix-2027-04-09",
    "sport": "f1",
    "sub": null,
@@ -4827,36 +4853,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "tennis-open-capfinances-rouen-m-tropole-2027-04-12",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Open Capfinances Rouen Métropole",
-   "start": "2027-04-12",
-   "eind": "2027-04-18",
-   "plaats": "Rouen, FRA",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-porsche-tennis-grand-prix-2027-04-12",
-   "sport": "tennis",
-   "sub": "wta",
-   "naam": "Porsche Tennis Grand Prix",
-   "start": "2027-04-12",
-   "eind": "2027-04-18",
-   "plaats": "Stuttgart, GER",
-   "zenders": [],
-   "uitzendingen": [],
-   "bron": "wta",
-   "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "f1-chinese-grand-prix-2027-04-16",
    "sport": "f1",
    "sub": null,
@@ -4867,6 +4863,21 @@
    "zenders": [],
    "uitzendingen": [],
    "bron": "f1",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "biljart-2027-world-cup-of-pool-2027-04-19",
+   "sport": "biljart",
+   "sub": "pool",
+   "naam": "2027 World Cup of Pool",
+   "start": "2027-04-19",
+   "eind": "2027-04-24",
+   "plaats": "Caribe Royale Resort, Orlando, Florida",
+   "zenders": [],
+   "uitzendingen": [],
+   "bron": "wnt",
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
