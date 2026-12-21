@@ -118,6 +118,7 @@ function rij(u, nu, metDag = false, inGroep = "") {
     <div class="wat">
       <div class="titel">${esc(boven)}${gevolgd(u) ? '<span class="ster" aria-label="gevolgd">★</span>' : ""}</div>
       ${inGroep && (!onder || onder === inGroep) && !label ? "" : `<div class="onder"><i class="stip" style="--kleur:var(--${u.sport})"></i><span>${esc(onder && onder !== inGroep ? onder : sportNaam(u.sport))}${label}</span></div>`}
+      ${u.partijen?.length ? `<div class="partijen-kort">${esc(u.partijen.slice(0, 2).join(" · "))}${u.partijen.length > 2 ? ` +${u.partijen.length - 2}` : ""}</div>` : u.sport === "darts" && u.soort === "live" ? '<div class="partijen-kort leeg">partijen nog niet bekend</div>' : ""}
       ${u.status === "onzeker" ? '<div class="onzeker">⚠️ onzeker</div>' : ""}
     </div>
     <div class="waar">${z}${meer}${u.gratis ? '<span class="gratis">gratis</span>' : ""}</div>
@@ -279,6 +280,7 @@ function detail(u) {
     <div class="regel"><span>${esc(hoofd(fLang.format(begin(u))))}</span><span>${tijd}</span></div>
     ${u.soort === "live" && bezig(u, nu) ? `<div class="regel"><span><span class="live-stip"></span>Nu live</span><span>nog ${duur(eind(u) - nu)}</span></div>` : ""}
     <h3>Waar te zien</h3>${zRegels}
+    ${!u.partijen?.length && u.sport === "darts" ? '<p class="uitleg">De partijen zet Viaplay online zodra het speelschema bekend is, meestal twee tot drie dagen vooruit.</p>' : ""}
     ${u.partijen?.length ? `<h3>Partijen, in deze volgorde</h3><ol class="partijen">${u.partijen.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>` : ""}
     <p class="uitleg">${status}</p>
     <div class="knoppen">

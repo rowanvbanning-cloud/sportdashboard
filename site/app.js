@@ -92,7 +92,8 @@ function lopend(nu) {
 // ---- rijen --------------------------------------------------------------
 // Darts: Viaplay noemt per sessie de partijen in speelvolgorde, zonder tijd per partij.
 function partijen(u) {
-  if (!u.partijen?.length) return "";
+  // Viaplay zet de partijen pas online als de loting en het speelschema bekend zijn (meestal twee à drie dagen vooruit)
+  if (!u.partijen?.length) return u.sport === "darts" && u.soort === "live" ? '<div class="partijen-uitleg">Partijen nog niet bekend.</div>' : "";
   return `<ol class="partijen">${u.partijen.map((p) => `<li>${esc(p)}</li>`).join("")}</ol>
     <div class="partijen-uitleg">In deze volgorde, vanaf ${fTijd.format(new Date(u.start))}.</div>`;
 }

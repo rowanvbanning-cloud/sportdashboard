@@ -112,3 +112,18 @@ class Samenvoegen(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NummerTitel(unittest.TestCase):
+    """21-12: na de 8 dagen van tvgids.nl gaf Ziggo GO alleen "34" als titel; dat wordt leeg, de competitie blijft."""
+    def test_nummer_zonder_tvgids_wordt_leeg(self):
+        import datetime as dt
+        from zoneinfo import ZoneInfo
+        from verwerk import samenvoeg
+        t = dt.datetime(2027, 1, 1, 19, 0, tzinfo=dt.timezone.utc)
+        k = {"bron": "ziggogo", "zender": "Viaplay TV+", "start": t, "eind": t + dt.timedelta(hours=4), "titel": "2027 PDC World Darts Championship",
+             "sub": "34", "live": True, "eerste": True, "herhaling": False, "sport": "darts", "sub_sport": None, "soort": "live",
+             "competitie": "2027 PDC World Darts Championship", "weergave": "34", "teams": []}
+        uitz, _ = samenvoeg.samenvoegen([k], ZoneInfo("Europe/Amsterdam"))
+        self.assertEqual(uitz[0]["titel"], "")
+        self.assertEqual(uitz[0]["competitie"], "2027 PDC World Darts Championship")

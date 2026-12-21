@@ -91,6 +91,8 @@ def samenvoegen(kandidaten, tz, npo_zenders=("NPO 1", "NPO 2", "NPO 3")):
                 u["afwijking"] = f"tvgids.nl: {t['start'].astimezone(tz):%H:%M}"
                 u["bronnen"].append("tvgids")
                 conflicten += 1
+        if ZWAK.match(u["titel"] or ""):
+            u["titel"] = ""   # alleen een nummer ("34") en geen ronde uit tvgids.nl (die kijkt 8 dagen vooruit): weglaten
         uitz.append(u)
 
     for t in tvg:
