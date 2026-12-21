@@ -1,9 +1,9 @@
 {
- "run": "2026-12-21T01:20+01:00",
+ "run": "2026-12-21T07:09+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 9190
+   "items": 9180
   },
   "tvgids": {
    "ok": true,
@@ -49,7 +49,7 @@
  "meldingen": [
   "viaplay: 0 sessies terwijl de gids darts toont (geblokkeerd of opmaak veranderd?)"
  ],
- "uitzendingen": 184,
+ "uitzendingen": 181,
  "onzeker": 5,
  "conflicten": 1,
  "toernooien": 62,
