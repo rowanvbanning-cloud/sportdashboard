@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T18:52+01:00",
+ "run": "2026-12-21T19:51+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
@@ -30,8 +30,8 @@
    "items": 0
   },
   "wta": {
-   "ok": true,
-   "items": 34
+   "ok": false,
+   "fout": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "umb": {
    "ok": true,
@@ -47,9 +47,9 @@
   }
  },
  "meldingen": [],
- "uitzendingen": 178,
+ "uitzendingen": 177,
  "onzeker": 2,
  "conflicten": 1,
- "toernooien": 61,
+ "toernooien": 28,
  "ongeldig": []
 }
