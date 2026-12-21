@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T07:09+01:00",
+ "bijgewerkt": "2026-12-21T14:02+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
@@ -22,7 +22,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "William O'Connor – Ritchie Edhouse",
+    "Krzysztof Ratajski – Christian Perez",
+    "Adam Gawlas – Charlie Manby",
+    "Rob Cross – Ricardo Pietreczko"
    ]
   },
   {
@@ -128,11 +135,18 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
    ],
    "vanaf": {
     "Viaplay TV+": "23:00"
-   }
+   },
+   "partijen": [
+    "Martin Schindler – Karel Sedlacek",
+    "Joe Hunt – Archie Self",
+    "Luke Humphries – Bradley Brooks",
+    "Nathan Aspinall – Callan Rydz"
+   ]
   },
   {
    "id": "307bdd7443",
@@ -365,15 +379,22 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Daryl Gurney – Mensur Suljovic",
+    "Niels Zonneveld – Paolo Nebrida",
+    "Danny Noppert – Justin Hood",
+    "Stephen Bunting – Lukas Wenig"
    ]
   },
   {
-   "id": "2a05ef5a76",
+   "id": "24ccffc79a",
    "sport": "wintersport",
    "sub": null,
-   "competitie": "Alpineskiën",
-   "titel": "Wereldbeker Courchevel (v) · Slalom Run 2",
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Courchevel: Slalom: Run 1: Vrouwen",
    "start": "2026-12-22T17:30+01:00",
    "eind": "2026-12-22T19:15+01:00",
    "tijd_volgt": false,
@@ -382,9 +403,10 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "tvgids"
    ]
   },
@@ -428,15 +450,22 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Dirk van Duijvenbode – Raymond van Barneveld",
+    "Gary Anderson – Michael Smith",
+    "Gian van Veen – Henry Coates",
+    "Ross Smith – Rob Owen"
    ]
   },
   {
-   "id": "345145e4c6",
+   "id": "f31dc11b85",
    "sport": "wintersport",
    "sub": null,
-   "competitie": "Alpineskiën",
-   "titel": "Wereldbeker Courchevel (v) · Slalom Run 2",
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Courchevel: Slalom: Run 2: Vrouwen",
    "start": "2026-12-22T20:30+01:00",
    "eind": "2026-12-22T22:00+01:00",
    "tijd_volgt": false,
@@ -445,9 +474,10 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "tvgids"
    ]
   },
@@ -490,26 +520,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "e2950a168e",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "Alpineskiën",
-   "titel": "Wereldbeker Courchevel (v) · Slalom Run 2",
-   "start": "2026-12-23T00:00+01:00",
-   "eind": "2026-12-23T01:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
     "tvgids"
    ]
   },
@@ -616,7 +626,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Niko Springer – Ryuta Arihara",
+    "Ryan Joyce – Nitin Kumar",
+    "Raymond Smith – Alan Soutar",
+    "Luke Woodhouse – Man Lok Leung"
    ]
   },
   {
@@ -659,7 +676,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Wessel Nijman – Max Hopp",
+    "Ryan Searle – Cam Crabtree",
+    "Michael van Gerwen – Keane Barry",
+    "Damon Heta – Dave Chisnall"
    ]
   },
   {
@@ -3810,6 +3834,8 @@
    "uitzendingen": [
     "ff47e1e916",
     "8d67d6c4e3",
+    "24ccffc79a",
+    "f31dc11b85",
     "ca1f51902e",
     "0d92e662fa",
     "7646583dba",
@@ -3820,9 +3846,6 @@
     "b17a07994f",
     "7c08f620fc",
     "0110c9238b",
-    "2a05ef5a76",
-    "345145e4c6",
-    "e2950a168e",
     "2b4002654a",
     "f157333d06",
     "a842158a72",
