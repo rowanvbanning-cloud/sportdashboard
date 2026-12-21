@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T19:51+01:00",
+ "run": "2026-12-21T20:48+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5042
+   "items": 4543
   },
   "nos": {
    "ok": true,
@@ -30,8 +30,8 @@
    "items": 0
   },
   "wta": {
-   "ok": false,
-   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+   "ok": true,
+   "items": 34
   },
   "umb": {
    "ok": true,
@@ -46,10 +46,16 @@
    "items": 24
   }
  },
- "meldingen": [],
- "uitzendingen": 177,
- "onzeker": 2,
+ "meldingen": [
+  "tvgids: https://www.tvgids.nl/gids/viaplaytvplus-eurosport1-eurosport2: URLError: <urlopen error timed out>",
+  "tvgids: https://www.tvgids.nl/gids/22-12-2026/npo1-npo2-npo3: URLError: <urlopen error timed out>",
+  "tvgids: https://www.tvgids.nl/gids/27-12-2026/ziggosport6-espn-espn2: URLError: <urlopen error timed out>",
+  "tvgids: https://www.tvgids.nl/gids/27-12-2026/espn3-espn4-viaplaytv: URLError: <urlopen error timed out>",
+  "tvgids: https://www.tvgids.nl/gids/27-12-2026/viaplaytvplus-eurosport1-eurosport2: URLError: <urlopen error timed out>"
+ ],
+ "uitzendingen": 175,
+ "onzeker": 1,
  "conflicten": 1,
- "toernooien": 28,
+ "toernooien": 61,
  "ongeldig": []
 }
