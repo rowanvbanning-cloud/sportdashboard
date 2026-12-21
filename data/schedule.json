@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T14:02+01:00",
+ "bijgewerkt": "2026-12-21T14:06+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
@@ -2728,11 +2728,11 @@
    ]
   },
   {
-   "id": "52fa7420e2",
+   "id": "397184585a",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "34",
+   "titel": "",
    "start": "2027-01-01T20:00+01:00",
    "eind": "2027-01-02T00:00+01:00",
    "tijd_volgt": false,
@@ -3239,11 +3239,11 @@
    ]
   },
   {
-   "id": "77a298243a",
+   "id": "6d14abac3b",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "35",
+   "titel": "",
    "start": "2027-01-02T20:30+01:00",
    "eind": "2027-01-03T00:30+01:00",
    "tijd_volgt": false,
@@ -3792,8 +3792,8 @@
     "46a1961d2e",
     "f74245afe0",
     "f571ebdae6",
-    "52fa7420e2",
-    "77a298243a"
+    "397184585a",
+    "6d14abac3b"
    ],
    "bron": "gids",
    "niveau": null,
