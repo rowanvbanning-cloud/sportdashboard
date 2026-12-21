@@ -1,58 +1,8 @@
 {
- "bijgewerkt": "2026-12-21T16:56+01:00",
+ "bijgewerkt": "2026-12-21T17:54+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "c84674a3c8",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 11: Tweede Ronde",
-   "start": "2026-12-21T13:30+01:00",
-   "eind": "2026-12-21T17:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "William O'Connor – Ritchie Edhouse",
-    "Krzysztof Ratajski – Christian Perez",
-    "Adam Gawlas – Charlie Manby",
-    "Rob Cross – Ricardo Pietreczko"
-   ]
-  },
-  {
-   "id": "e8bb5d98b5",
-   "sport": "tennis",
-   "sub": "atp",
-   "competitie": "ATP Tennis Hoogtepunten",
-   "titel": "Jaaroverzicht 2026",
-   "start": "2026-12-21T16:00+01:00",
-   "eind": "2026-12-21T17:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 4"
-   ],
-   "soort": "samenvatting",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "bda30a4232",
    "sport": "overig",
@@ -3777,7 +3727,6 @@
     "Viaplay TV+"
    ],
    "uitzendingen": [
-    "c84674a3c8",
     "9e8db0f246",
     "951032afc7",
     "144bc52405",
@@ -3794,25 +3743,6 @@
     "f571ebdae6",
     "397184585a",
     "6d14abac3b"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "tennis-atp-tennis-hoogtepunten-2026-12-21",
-   "sport": "tennis",
-   "sub": "atp",
-   "naam": "ATP Tennis Hoogtepunten",
-   "start": "2026-12-21",
-   "eind": "2026-12-21",
-   "plaats": "",
-   "zenders": [
-    "Ziggo Sport 4"
-   ],
-   "uitzendingen": [
-    "e8bb5d98b5"
    ],
    "bron": "gids",
    "niveau": null,
