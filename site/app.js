@@ -136,13 +136,13 @@ function vandaag(nu) {
   html += straks.length ? rijen(straks, nu) : `<p class="leeg">${nuLive.length ? "Verder niets meer vandaag." : "Vandaag niets voor deze sporten."}</p>`;
   html += `<h2 class="dag">Morgen <span class="aantal">· ${esc(fDag.format(dagenVanaf(nu, 2)[1]))}</span></h2>`;
   html += morgen.length ? rijen(morgen, nu) : '<p class="leeg">Morgen niets voor deze sporten.</p>';
-  html += '<button type="button" class="verder" data-tab="week">Hele week bekijken</button>';
+  html += '<button type="button" class="verder" data-tab="week">Komende 14 dagen bekijken</button>';
   return html;
 }
 
 function week(nu) {
   const lijst = lopend(nu);
-  return dagenVanaf(nu, 7).map((dag, i) => {
+  return dagenVanaf(nu, 14).map((dag, i) => {   // 14 dagen vooruit (Rowan 21-12); Ziggo GO levert dat
     const s = dagSleutel(dag);
     const items = lijst.filter((u) => dagSleutel(new Date(u.start)) === s).sort(opStart);
     const naam = i === 0 ? `Vandaag · ${fDag.format(dag)}` : i === 1 ? `Morgen · ${fDag.format(dag)}` : fDag.format(dag);
@@ -209,7 +209,7 @@ function tekenInstellingen() {
     </section>
     <section>
       <h3>Gegevens</h3>
-      <p class="uitleg">${b ? `Bijgewerkt ${esc(fDagLang.format(b))} om ${esc(fTijd.format(b))}. ` : ""}Ongeveer elk uur komt er nieuwe data; de app haalt die zelf op.</p>
+      <p class="uitleg">${b ? `Bijgewerkt ${esc(fDagLang.format(b))} om ${esc(fTijd.format(b))}. ` : ""}Elk uur komt er nieuwe data, 14 dagen vooruit; de app haalt die zelf op.</p>
     </section>`;
 }
 

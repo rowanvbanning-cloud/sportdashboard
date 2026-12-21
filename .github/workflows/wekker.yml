@@ -1,0 +1,38 @@
+# De wekker (21-12-2026). GitHub laat geplande runs bij drukte vallen of start ze uren te laat
+# (sinds 11-12 zo'n vier van de twaalf per dag; GitHub Docs: "The schedule event can be delayed
+# during periods of high loads"). Een workflow_dispatch maakt wél altijd een run, ook met de
+# GITHUB_TOKEN ("workflow_dispatch and repository_dispatch events always create workflow runs").
+# Deze job start elk uur Bijwerken en start zichzelf na vijf keer opnieuw. De schedule hieronder
+# is alleen de reservestart als de keten ooit breekt; concurrency houdt het bij één keten.
+name: Wekker
+on:
+  workflow_dispatch:
+  push:                      # direct starten als de wekker zelf verandert
+    branches: [main]
+    paths: [".github/workflows/wekker.yml"]
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  actions: write
+
+concurrency:
+  group: wekker
+  cancel-in-progress: false
+
+jobs:
+  wekker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Elk uur bijwerken, vijf keer
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run bijwerken.yml --repo "$GITHUB_REPOSITORY" --ref main || echo "starten mislukt, volgende keer opnieuw"
+            sleep 3480
+          done
+      - name: Zichzelf opnieuw starten
+        if: always()
+        run: gh workflow run wekker.yml --repo "$GITHUB_REPOSITORY" --ref main
