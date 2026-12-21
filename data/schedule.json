@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T22:44+01:00",
+ "bijgewerkt": "2026-12-21T23:43+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
@@ -36,27 +36,6 @@
    ]
   },
   {
-   "id": "307bdd7443",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "NHL",
-   "titel": "Toronto Maple Leafs - Washington Capitals",
-   "start": "2026-12-21T20:00+01:00",
-   "eind": "2026-12-21T22:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "a7c8135b5e",
    "sport": "overig",
    "sub": null,
@@ -67,52 +46,6 @@
    "tijd_volgt": false,
    "zenders": [
     "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "a9d5b1dc82",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "Athletic Bilbao - Real Betis",
-   "start": "2026-12-21T20:55+01:00",
-   "eind": "2026-12-21T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 3",
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ],
-   "vanaf": {
-    "Ziggo Sport": "22:00"
-   }
-  },
-  {
-   "id": "c9012ccc17",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Chelsea - Aston Villa",
-   "start": "2026-12-21T20:55+01:00",
-   "eind": "2026-12-21T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": false,
@@ -3715,14 +3648,6 @@
     "bd1610be76",
     "1d5bf2eb37",
     "4aa83d6190",
-    "307bdd7443",
-    "a77b782f69",
-    "7e97d0aad3",
-    "aaa5c5b3e2",
-    "6e91c95d84",
-    "6d7c81ef35",
-    "394e20f496",
-    "54e0c5b54c",
     "6d8ec26dfe",
     "8a05347cf6",
     "8eaa7fe782",
@@ -3730,6 +3655,13 @@
     "3349255dad",
     "193b6dac13",
     "1761f5191c",
+    "a77b782f69",
+    "7e97d0aad3",
+    "aaa5c5b3e2",
+    "6e91c95d84",
+    "6d7c81ef35",
+    "394e20f496",
+    "54e0c5b54c",
     "969a5ed0a5",
     "a9ecf92f52",
     "bbaf0a87d9",
