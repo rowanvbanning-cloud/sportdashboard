@@ -1,29 +1,8 @@
 {
- "bijgewerkt": "2026-12-21T20:48+01:00",
+ "bijgewerkt": "2026-12-21T21:46+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "067c80e1a2",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Primeira Liga",
-   "titel": "Rio Ave - Benfica",
-   "start": "2026-12-21T19:40+01:00",
-   "eind": "2026-12-21T21:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "9e8db0f246",
    "sport": "darts",
@@ -115,7 +94,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -160,7 +140,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1268,11 +1249,11 @@
    ]
   },
   {
-   "id": "e5cb309126",
+   "id": "f74e35acea",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 14: Derde Ronde",
    "start": "2026-12-27T13:30+01:00",
    "eind": "2026-12-27T17:25+01:00",
    "tijd_volgt": false,
@@ -1284,7 +1265,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1304,7 +1286,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1325,6 +1308,26 @@
    "afwijking": null,
    "bronnen": [
     "nos"
+   ]
+  },
+  {
+   "id": "ab8234f87b",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "Wereldbeker Namen (m)",
+   "titel": "Mannen",
+   "start": "2026-12-27T15:00+01:00",
+   "eind": "2026-12-27T16:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -1364,7 +1367,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1449,7 +1453,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3664,7 +3669,7 @@
     "144bc52405",
     "96ef93b82c",
     "4fb8bbd394",
-    "e5cb309126",
+    "f74e35acea",
     "e36da11f03",
     "c094225be7",
     "ce20106172",
@@ -3856,10 +3861,11 @@
     "66e9e1dd15",
     "3a2b462840",
     "01b71b1970",
+    "60f15745a3",
+    "ab8234f87b",
+    "448832492f",
     "5ef53eba8c",
     "51777aa702",
-    "60f15745a3",
-    "448832492f",
     "b5995cf883",
     "88cbf0a546"
    ],
