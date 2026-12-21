@@ -1,82 +1,8 @@
 {
- "bijgewerkt": "2026-12-21T23:43+01:00",
+ "bijgewerkt": "2026-12-22T00:41+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
-  {
-   "id": "9e8db0f246",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 11: Tweede Ronde",
-   "start": "2026-12-21T20:00+01:00",
-   "eind": "2026-12-22T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "vanaf": {
-    "Viaplay TV+": "23:00"
-   },
-   "partijen": [
-    "Martin Schindler – Karel Sedlacek",
-    "Joe Hunt – Archie Self",
-    "Luke Humphries – Bradley Brooks",
-    "Nathan Aspinall – Callan Rydz"
-   ]
-  },
-  {
-   "id": "a7c8135b5e",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Potato Bowl: Texas State - Western Michigan",
-   "start": "2026-12-21T20:30+01:00",
-   "eind": "2026-12-22T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "3e869cd8e0",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Primeira Liga",
-   "titel": "FC Famalicão - FC Porto",
-   "start": "2026-12-21T21:40+01:00",
-   "eind": "2026-12-21T23:55+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 5"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "470f6e6c6b",
    "sport": "golf",
@@ -1723,7 +1649,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1743,7 +1670,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1763,15 +1691,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
-   "id": "fdc3f4ffeb",
+   "id": "36d261d929",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 16: Derde Ronde",
    "start": "2026-12-29T13:30+01:00",
    "eind": "2026-12-29T17:30+01:00",
    "tijd_volgt": false,
@@ -1783,7 +1712,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1803,7 +1733,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1843,7 +1774,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1883,7 +1815,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1903,15 +1836,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
-   "id": "31249a9586",
+   "id": "71579bf754",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 16: Derde & Vierde Ronde",
    "start": "2026-12-29T20:00+01:00",
    "eind": "2026-12-30T00:00+01:00",
    "tijd_volgt": false,
@@ -1923,7 +1857,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1943,7 +1878,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1963,7 +1899,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1983,7 +1920,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2003,7 +1941,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2023,7 +1962,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2043,7 +1983,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3560,15 +3501,156 @@
    "bronnen": [
     "ziggogo"
    ]
+  },
+  {
+   "id": "75597cbad2",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-04T02:00+01:00",
+   "eind": "2027-01-04T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "8a6d46d38c",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "San Francisco 49ers - Philadelphia Eagles",
+   "start": "2027-01-04T02:20+01:00",
+   "eind": "2027-01-04T05:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "06e9a1027f",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Bank of Hong Kong Tennis Open",
+   "titel": "Dag 1, Mannen",
+   "start": "2027-01-04T06:30+01:00",
+   "eind": "2027-01-05T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "af97d43f31",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-04T09:30+01:00",
+   "eind": "2027-01-04T09:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "754e3138b6",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Turkish Super Cup Soccer",
+   "titel": "Halve Finale: Galatasaray - Konyaspor",
+   "start": "2027-01-04T18:26+01:00",
+   "eind": "2027-01-04T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "0da8ef28ca",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Real Betis - Deportivo Alavés",
+   "start": "2027-01-04T20:55+01:00",
+   "eind": "2027-01-04T23:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "e152af4d0b",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Super Bowl Live",
+   "titel": "",
+   "start": "2027-01-04T21:00+01:00",
+   "eind": "2027-01-04T22:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   }
  ],
  "toernooien": [
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-21",
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-22",
    "sport": "darts",
    "sub": null,
    "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-21",
+   "start": "2026-12-22",
    "eind": "2027-01-02",
    "plaats": "",
    "zenders": [
@@ -3576,7 +3658,6 @@
     "Viaplay TV+"
    ],
    "uitzendingen": [
-    "9e8db0f246",
     "951032afc7",
     "144bc52405",
     "96ef93b82c",
@@ -3585,8 +3666,8 @@
     "e36da11f03",
     "c094225be7",
     "ce20106172",
-    "fdc3f4ffeb",
-    "31249a9586",
+    "36d261d929",
+    "71579bf754",
     "46a1961d2e",
     "f74245afe0",
     "f571ebdae6",
@@ -3599,12 +3680,68 @@
    "eind_onbekend": false
   },
   {
-   "id": "overig-live-college-football-2026-12-21",
+   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-22",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Alpine Ski World Cup",
+   "start": "2026-12-22",
+   "eind": "2027-01-02",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "24ccffc79a",
+    "f31dc11b85",
+    "ca1f51902e",
+    "0d92e662fa",
+    "7646583dba",
+    "bbc1579a49",
+    "0bde6f1940",
+    "c0bfe9d506",
+    "d56c67ef70",
+    "b17a07994f",
+    "7c08f620fc",
+    "0110c9238b",
+    "2b4002654a",
+    "f157333d06",
+    "a842158a72",
+    "cba724648e",
+    "20d3b8e221"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "hockey-hockey-pro-league-2026-12-22",
+   "sport": "hockey",
+   "sub": null,
+   "naam": "Hockey Pro League",
+   "start": "2026-12-22",
+   "eind": "2026-12-22",
+   "plaats": "",
+   "zenders": [
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "98ed7b6533",
+    "8b432cf2d2"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "overig-live-college-football-2026-12-22",
    "sport": "overig",
    "sub": null,
    "naam": "Live: College Football",
-   "start": "2026-12-21",
-   "eind": "2027-01-03",
+   "start": "2026-12-22",
+   "eind": "2027-01-04",
    "plaats": "",
    "zenders": [
     "ESPN 4",
@@ -3613,7 +3750,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "a7c8135b5e",
     "f30cd86eb9",
     "26dc890a7a",
     "e3857be113",
@@ -3655,6 +3791,7 @@
     "3349255dad",
     "193b6dac13",
     "1761f5191c",
+    "8a6d46d38c",
     "a77b782f69",
     "7e97d0aad3",
     "aaa5c5b3e2",
@@ -3668,68 +3805,13 @@
     "06d02937ff",
     "786e21f62e",
     "316b91ebae",
-    "acfdfe5db4"
+    "acfdfe5db4",
+    "e152af4d0b"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
    "eind_onbekend": true
-  },
-  {
-   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-22",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Alpine Ski World Cup",
-   "start": "2026-12-22",
-   "eind": "2027-01-02",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "24ccffc79a",
-    "f31dc11b85",
-    "ca1f51902e",
-    "0d92e662fa",
-    "7646583dba",
-    "bbc1579a49",
-    "0bde6f1940",
-    "c0bfe9d506",
-    "d56c67ef70",
-    "b17a07994f",
-    "7c08f620fc",
-    "0110c9238b",
-    "2b4002654a",
-    "f157333d06",
-    "a842158a72",
-    "cba724648e",
-    "20d3b8e221"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "hockey-hockey-pro-league-2026-12-22",
-   "sport": "hockey",
-   "sub": null,
-   "naam": "Hockey Pro League",
-   "start": "2026-12-22",
-   "eind": "2026-12-22",
-   "plaats": "",
-   "zenders": [
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "98ed7b6533",
-    "8b432cf2d2"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
   },
   {
    "id": "golf-wtgl-golf-2026-12-22",
@@ -3750,7 +3832,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -3827,7 +3909,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "wintersport-fis-ski-jumping-2026-12-28",
@@ -3893,7 +3975,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "tennis-brisbane-international-presented-by-anz-2027-01-03",
@@ -3904,10 +3986,13 @@
    "eind": "2027-01-10",
    "plaats": "Brisbane, AUS",
    "zenders": [
-    "Ziggo Sport 4"
+    "Ziggo Sport 4",
+    "Ziggo Sport 3"
    ],
    "uitzendingen": [
-    "b6cf8d9456"
+    "b6cf8d9456",
+    "75597cbad2",
+    "af97d43f31"
    ],
    "bron": "wta",
    "niveau": "WTA 500",
@@ -3932,7 +4017,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "wielrennen-wereldbeker-zonhoven-2027-01-03",
@@ -3948,6 +4033,25 @@
    "uitzendingen": [
     "6bb12b734c",
     "dbaf0b9815"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "tennis-2027-bank-of-hong-kong-tennis-open-2027-01-04",
+   "sport": "tennis",
+   "sub": null,
+   "naam": "2027 Bank of Hong Kong Tennis Open",
+   "start": "2027-01-04",
+   "eind": "2027-01-04",
+   "plaats": "",
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "uitzendingen": [
+    "06e9a1027f"
    ],
    "bron": "gids",
    "niveau": null,
