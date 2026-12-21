@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T17:54+01:00",
+ "bijgewerkt": "2026-12-21T18:52+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "uitzendingen": [
@@ -432,12 +432,12 @@
    ]
   },
   {
-   "id": "125d10c273",
+   "id": "868dbf339c",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Italian Super Cup Soccer",
    "titel": "Internazionale - Lazio",
-   "start": "2026-12-22T21:00+01:00",
+   "start": "2026-12-22T20:50+01:00",
    "eind": "2026-12-22T23:00+01:00",
    "tijd_volgt": false,
    "zenders": [
