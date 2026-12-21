@@ -1,13 +1,13 @@
 {
- "run": "2026-12-20T21:41+01:00",
+ "run": "2026-12-21T01:20+01:00",
  "bronnen": {
   "ziggogo": {
    "ok": true,
-   "items": 9328
+   "items": 9190
   },
   "tvgids": {
    "ok": true,
-   "items": 5037
+   "items": 5033
   },
   "nos": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 2
+   "items": 0
   },
   "uefa": {
    "ok": true,
@@ -46,10 +46,12 @@
    "items": 24
   }
  },
- "meldingen": [],
- "uitzendingen": 170,
+ "meldingen": [
+  "viaplay: 0 sessies terwijl de gids darts toont (geblokkeerd of opmaak veranderd?)"
+ ],
+ "uitzendingen": 184,
  "onzeker": 5,
- "conflicten": 3,
- "toernooien": 61,
+ "conflicten": 1,
+ "toernooien": 62,
  "ongeldig": []
 }
