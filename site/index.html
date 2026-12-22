@@ -3,43 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Sport">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
-<title>Sport op tv</title>
+<meta name="theme-color" content="#fbfbf8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icoon-180.png">
+<link rel="icon" href="icoon-192.png">
+<title>Sport</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="kop">
   <div class="kop-regel">
-    <h1 id="datum">Sport op tv</h1>
-    <span id="klok" class="klok"></span>
+    <h1 id="titel">Vandaag</h1>
+    <button id="zoek-knop" class="ikoon-knop" type="button" aria-label="Zoeken">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    </button>
     <button id="instellingen-knop" class="ikoon-knop" type="button" aria-label="Instellingen">
-      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.4 7.4 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.4 7.4 0 0 0-1.7 1l-2.4-1-2 3.4 2 1.6a7.6 7.6 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.4 7.4 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7.4 7.4 0 0 0 1.7-1l2.4 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
     </button>
   </div>
+  <div id="zoekbalk" class="zoekbalk" hidden>
+    <input id="zoekveld" type="search" placeholder="Team, speler of competitie" autocomplete="off" enterkeyhint="search">
+    <button id="zoek-sluit" class="tekst-knop" type="button">Klaar</button>
+  </div>
+  <p id="stand" class="stand"></p>
   <div id="melding" class="melding" hidden></div>
-  <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="vandaag">Vandaag</button>
-    <button role="tab" data-tab="week">14 dagen</button>
-    <button role="tab" data-tab="toernooien">Toernooien</button>
-  </nav>
-  <div class="filters-rand"><div id="filters" class="filters" role="group" aria-label="Sporten"></div></div>
+  <nav id="dagen" class="dagen" aria-label="Dag"></nav>
+  <div id="filters" class="filters" role="group" aria-label="Sporten"></div>
 </header>
+
 <main id="inhoud" aria-live="polite"></main>
 
-<dialog id="instellingen" class="paneel">
-  <form method="dialog">
-    <div class="paneel-kop">
-      <h2>Instellingen</h2>
-      <button class="tekst-knop" value="sluit">Klaar</button>
-    </div>
-    <div id="instellingen-inhoud"></div>
-  </form>
+<nav class="tabbalk" aria-label="Schermen">
+  <button type="button" data-tab="gids">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="12" rx="2"/><path d="M9 20h6"/></svg>
+    <span>Gids</span>
+  </button>
+  <button type="button" data-tab="mijn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg>
+    <span>Mijn</span>
+  </button>
+  <button type="button" data-tab="toernooien">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+    <span>Toernooien</span>
+  </button>
+</nav>
+
+<dialog id="vel" class="vel" aria-labelledby="vel-titel">
+  <div class="vel-greep" aria-hidden="true"></div>
+  <div id="vel-inhoud"></div>
 </dialog>
 <script src="app.js"></script>
 </body>

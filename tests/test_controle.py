@@ -162,6 +162,16 @@ class Bewaren(unittest.TestCase):
         u = self.bewaar([self.item()], [oud], {"viaplay": None})
         self.assertEqual((len(u), u[0]["partijen"]), (1, ["A – B"]))
 
+    def test_tegelijk_op_viaplay_blijft_apart(self):
+        a = self.item(sport="voetbal", titel="Fulham - Brighton", zenders=["Viaplay"], bronnen=["viaplay"])
+        b = {**a, "titel": "Ipswich - Brentford"}
+        self.assertEqual(len(self.bewaar([], [a, b], {"viaplay": None})), 2)
+
+    def test_oude_stand_gaat_voor_op_alleen_tvgids(self):
+        herhaling = self.item(titel="Inter - Lazio", start="2026-12-22T22:30+01:00", bronnen=["tvgids"], status="onzeker")
+        u = self.bewaar([herhaling], [self.item()], {"ziggogo": None})
+        self.assertEqual([i["titel"] for i in u], ["Dag 12"])
+
     def test_dagen_uit_foutregels(self):
         d = bewaar.dagen_uit(["https://x/segments/20261224060000: URLError", "https://tvgids.nl/gids/25-12-2026/npo1: x",
                               "https://content.viaplay.com/pcdash-nl/sport?date=2026-12-26: x",
