@@ -1,45 +1,25 @@
 {
- "bijgewerkt": "2026-12-22T13:15+01:00",
+ "bijgewerkt": "2026-12-22T14:14+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-22T13:15+01:00",
-  "wta": "2026-12-22T13:15+01:00",
-  "tvgids": "2026-12-22T13:15+01:00",
-  "nos": "2026-12-22T13:15+01:00",
-  "uefa": "2026-12-22T13:15+01:00",
-  "nhl": "2026-12-22T13:15+01:00",
-  "eredivisie": "2026-12-22T13:15+01:00",
-  "umb": "2026-12-22T13:15+01:00",
-  "f1": "2026-12-22T13:15+01:00",
-  "padel-kalender": "2026-12-22T13:15+01:00",
-  "wnt": "2026-12-22T13:15+01:00",
-  "viaplay": "2026-12-22T13:15+01:00",
-  "ziggosport": "2026-12-22T13:15+01:00",
-  "ziggogo": "2026-12-22T13:15+01:00",
-  "padel-schema": "2026-12-22T13:15+01:00"
+  "premierleague": "2026-12-22T14:14+01:00",
+  "wta": "2026-12-22T14:14+01:00",
+  "tvgids": "2026-12-22T14:14+01:00",
+  "nos": "2026-12-22T14:14+01:00",
+  "uefa": "2026-12-22T14:14+01:00",
+  "nhl": "2026-12-22T14:14+01:00",
+  "eredivisie": "2026-12-22T14:14+01:00",
+  "umb": "2026-12-22T14:14+01:00",
+  "f1": "2026-12-22T14:14+01:00",
+  "padel-kalender": "2026-12-22T14:14+01:00",
+  "wnt": "2026-12-22T14:14+01:00",
+  "viaplay": "2026-12-22T14:14+01:00",
+  "ziggosport": "2026-12-22T14:14+01:00",
+  "ziggogo": "2026-12-22T14:14+01:00",
+  "padel-schema": "2026-12-22T14:14+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "b827376377",
-   "sport": "hockey",
-   "sub": null,
-   "competitie": "Hockey Pro League",
-   "titel": "Nederland en Duitsland beslissen duel via shoot-outs, kijk live mee",
-   "start": "2026-12-22T11:25+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
   {
    "id": "951032afc7",
    "sport": "darts",
@@ -70,13 +50,13 @@
    ]
   },
   {
-   "id": "24ccffc79a",
+   "id": "a3780988a8",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Alpine Ski World Cup",
    "titel": "Courchevel: Slalom: Run 1: Vrouwen",
-   "start": "2026-12-22T17:30+01:00",
-   "eind": "2026-12-22T19:15+01:00",
+   "start": "2026-12-22T17:29+01:00",
+   "eind": "2026-12-22T19:14+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -161,13 +141,13 @@
    ]
   },
   {
-   "id": "f31dc11b85",
+   "id": "c8a70b69da",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Alpine Ski World Cup",
    "titel": "Courchevel: Slalom: Run 2: Vrouwen",
-   "start": "2026-12-22T20:30+01:00",
-   "eind": "2026-12-22T22:00+01:00",
+   "start": "2026-12-22T20:29+01:00",
+   "eind": "2026-12-22T21:59+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -269,11 +249,11 @@
    ]
   },
   {
-   "id": "d4b217c81f",
+   "id": "e911fc0441",
    "sport": "golf",
    "sub": null,
    "competitie": "WTGL Golf",
-   "titel": "Finale, Game 1: New York Golf Club - Motor City Golf Club",
+   "titel": "Finale, Game 1: Motor City Golf Club - New York Golf Club",
    "start": "2026-12-23T02:00+01:00",
    "eind": "2026-12-23T04:05+01:00",
    "tijd_volgt": false,
@@ -4304,8 +4284,8 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "24ccffc79a",
-    "f31dc11b85",
+    "a3780988a8",
+    "c8a70b69da",
     "ca1f51902e",
     "0d92e662fa",
     "7646583dba",
@@ -4321,25 +4301,6 @@
     "baa48fc779",
     "cba724648e",
     "20d3b8e221"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "hockey-hockey-pro-league-2026-12-22",
-   "sport": "hockey",
-   "sub": null,
-   "naam": "Hockey Pro League",
-   "start": "2026-12-22",
-   "eind": "2026-12-22",
-   "plaats": "",
-   "zenders": [
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "b827376377"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4474,7 +4435,7 @@
     "Ziggo Sport 6"
    ],
    "uitzendingen": [
-    "d4b217c81f",
+    "e911fc0441",
     "f91af20b92",
     "ea3f5f9efa"
    ],
