@@ -1,72 +1,25 @@
 {
- "bijgewerkt": "2026-12-22T19:04+01:00",
+ "bijgewerkt": "2026-12-22T20:02+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-22T19:04+01:00",
-  "wta": "2026-12-22T19:04+01:00",
-  "tvgids": "2026-12-22T19:04+01:00",
-  "nos": "2026-12-22T19:04+01:00",
-  "uefa": "2026-12-22T19:04+01:00",
-  "nhl": "2026-12-22T19:04+01:00",
-  "eredivisie": "2026-12-22T19:04+01:00",
-  "umb": "2026-12-22T19:04+01:00",
-  "f1": "2026-12-22T19:04+01:00",
-  "padel-kalender": "2026-12-22T19:04+01:00",
-  "wnt": "2026-12-22T19:04+01:00",
-  "viaplay": "2026-12-22T19:04+01:00",
-  "ziggosport": "2026-12-22T19:04+01:00",
-  "ziggogo": "2026-12-22T19:04+01:00",
-  "padel-schema": "2026-12-22T19:04+01:00"
+  "premierleague": "2026-12-22T20:02+01:00",
+  "wta": "2026-12-22T20:02+01:00",
+  "tvgids": "2026-12-22T20:02+01:00",
+  "nos": "2026-12-22T20:02+01:00",
+  "uefa": "2026-12-22T20:02+01:00",
+  "nhl": "2026-12-22T20:02+01:00",
+  "eredivisie": "2026-12-22T20:02+01:00",
+  "umb": "2026-12-22T20:02+01:00",
+  "f1": "2026-12-22T20:02+01:00",
+  "padel-kalender": "2026-12-22T20:02+01:00",
+  "wnt": "2026-12-22T20:02+01:00",
+  "viaplay": "2026-12-22T20:02+01:00",
+  "ziggosport": "2026-12-22T20:02+01:00",
+  "ziggogo": "2026-12-22T20:02+01:00",
+  "padel-schema": "2026-12-22T20:02+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "703060f148",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-22T13:25+01:00",
-   "eind": "2026-12-22T19:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Daryl Gurney – Mensur Suljovic",
-    "Niels Zonneveld – Paolo Nebrida",
-    "Danny Noppert – Justin Hood",
-    "Stephen Bunting – Lukas Wenig"
-   ]
-  },
-  {
-   "id": "a3780988a8",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Courchevel: Slalom: Run 1: Vrouwen",
-   "start": "2026-12-22T17:29+01:00",
-   "eind": "2026-12-22T19:14+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "07e6ca6fed",
    "sport": "football",
@@ -4223,8 +4176,7 @@
    "plaats": "",
    "zenders": [
     "Viaplay TV",
-    "Viaplay TV+",
-    "Viaplay"
+    "Viaplay TV+"
    ],
    "uitzendingen": [
     "144bc52405",
@@ -4241,8 +4193,7 @@
     "f571ebdae6",
     "397184585a",
     "6d14abac3b",
-    "f4a6046ca2",
-    "703060f148"
+    "f4a6046ca2"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4270,10 +4221,10 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-22",
+   "id": "wintersport-fis-alpine-skiing-2026-12-22",
    "sport": "wintersport",
    "sub": null,
-   "naam": "FIS Alpine Ski World Cup",
+   "naam": "FIS Alpine Skiing",
    "start": "2026-12-22",
    "eind": "2027-01-02",
    "plaats": "",
@@ -4282,18 +4233,17 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "a3780988a8",
-    "c8a70b69da",
-    "ca1f51902e",
-    "0d92e662fa",
-    "7646583dba",
-    "bbc1579a49",
     "0bde6f1940",
     "c0bfe9d506",
     "d56c67ef70",
     "b17a07994f",
     "7c08f620fc",
     "0110c9238b",
+    "c8a70b69da",
+    "ca1f51902e",
+    "0d92e662fa",
+    "7646583dba",
+    "bbc1579a49",
     "2b4002654a",
     "f157333d06",
     "baa48fc779",
