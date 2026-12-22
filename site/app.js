@@ -5,12 +5,14 @@ const TZ = "Europe/Amsterdam";
 const OPSLAG = "sportdashboard.bord.v1";
 const DAGEN = 14;
 const VERVERS = 10 * 60e3;
-const OUD = 4 * 3600e3;
+const OUD = 12 * 3600e3;   // daarna is de app niet meer up-to-date
 const fmt = (o) => new Intl.DateTimeFormat("nl-NL", { timeZone: TZ, ...o });
 const fTijd = fmt({ hour: "2-digit", minute: "2-digit" });
 const fKort = fmt({ weekday: "short", day: "numeric", month: "short" });
 const fLang = fmt({ weekday: "long", day: "numeric", month: "long" });
 const fWd = fmt({ weekday: "short" });
+const fTitel = fmt({ weekday: "long", day: "numeric", month: "short" });   // past zo op één regel naast de drie iconen
+const fWeekdag = fmt({ weekday: "long" });
 const fDagNr = fmt({ day: "numeric" });
 const fSleutel = fmt({ year: "numeric", month: "2-digit", day: "2-digit" });
 
@@ -181,11 +183,12 @@ function gids(nu) {
   const h = blok("Nu bezig", live, nu, "nu") + blok("Vannacht", eerder.filter((u) => !live.includes(u)), nu)
     + blok("Overdag", overdag, nu) + blok(vandaag ? "Vanavond" : "Avond", avond, nu)
     + blok(`Nacht van ${kort(datum[i])} op ${kort(datum[i + 1])}`, nacht, nu);
-  return (h ? `<div class="blokken">${h}</div>` : `<p class="leeg-tekst">${vandaag ? "Vandaag niets meer" : "Niets"} voor deze sporten. Tik op Alles of kies een andere dag.</p>`) + volgendeKnop(nu, dagS);
+  return (h ? `<div class="blokken">${h}</div>` : `<p class="leeg-tekst">${vandaag ? "Vandaag niets meer" : "Niets"} voor deze sporten. Tik op Alles of kies een andere dag.</p>`) + dagKnoppen(nu, dagS);
 }
-function volgendeKnop(nu, dagS) {
-  const d = dagenVanaf(nu, DAGEN).map(sleutel), i = d.indexOf(dagS);
-  return i >= 0 && i < d.length - 1 ? `<button type="button" class="verder" data-dag="${d[i + 1]}">${esc(hoofd(fLang.format(dagenVanaf(nu, DAGEN)[i + 1])))} ›</button>` : "";
+function dagKnoppen(nu, dagS) {   // onderaan: links terug, rechts verder
+  const d = dagenVanaf(nu, DAGEN), i = d.findIndex((x) => sleutel(x) === dagS);
+  const knop = (j, kant) => d[j] && i >= 0 ? `<button type="button" class="verder ${kant}" data-dag="${sleutel(d[j])}">${kant === "terug" ? "‹ " : ""}${j ? esc(hoofd(fWeekdag.format(d[j])) + " " + fDagNr.format(d[j])) : "Vandaag"}${kant === "terug" ? "" : " ›"}</button>` : "";
+  return `<nav class="bladeren" aria-label="Vorige en volgende dag">${knop(i - 1, "terug")}${knop(i + 1, "heen")}</nav>`;
 }
 
 function perDag(items, nu, leeg) {
@@ -241,22 +244,31 @@ function toernooien(nu) {
 /* ---------- kop, dagen en sporten ---------- */
 const GIDSNAAM = { ziggogo: "Ziggo GO", tvgids: "tvgids.nl", nos: "NOS", viaplay: "Viaplay", ziggosport: "ziggosport.nl", "padel-schema": "Premier Padel" };
 const moment = (d, nu) => sleutel(d) === sleutel(nu) ? fTijd.format(d) : `${fKort.format(d)} ${fTijd.format(d)}`;
-function melding(nu, b) {
-  if (!b) return "";
-  if (data.update_mislukt) return `Bijwerken lukte niet. Dit is de laatste goede stand, van ${moment(b, nu)}.`;
-  if (nu - b > OUD) return `Bijwerken loopt achter. Dit is de stand van ${moment(b, nu)}.`;
-  const uit = (data.bronnen_uitgevallen || []).filter((x) => GIDSNAAM[x]);
-  if (!uit.length) return "";
-  const sinds = data.laatst_goed?.[uit[0]];
-  return `${uit.map((x) => GIDSNAAM[x]).join(" en ")} ${uit.length > 1 ? "zijn" : "is"} niet bereikbaar. Daarvan zie je de laatste goede gegevens${sinds ? `, van ${moment(new Date(sinds), nu)}` : ""}.`;
+// Eén klein icoon naast zoeken (Rowan 22-12-2026): groen vinkje, of oranje uitroepteken na 12 uur. Tikken geeft de uitleg.
+function versheid(nu) {
+  const b = data.bijgewerkt ? new Date(data.bijgewerkt) : null;
+  const goed = (x) => data.laatst_goed?.[x] ? new Date(data.laatst_goed[x]) : null;
+  const uit = (data.bronnen_uitgevallen || []).filter((x) => GIDSNAAM[x]).map((x) => ({ naam: GIDSNAAM[x], sinds: goed(x) }));
+  const oud = (d) => !d || nu - d > OUD;
+  return { b, uit, ok: !oud(b) && !uit.some((x) => oud(x.sinds)) };
+}
+const IKOON_OK = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.3 12.3 2.6 2.6 4.8-5.3"/></svg>';
+const IKOON_OUD = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.8v5M12 16v.1"/></svg>';
+function standVel() {
+  const nu = new Date(), v = versheid(nu);
+  openVel(`<h2 id="vel-titel">${v.ok ? "Up-to-date" : "Niet up-to-date"}</h2>
+    <div class="regel"><span>Laatst goed bijgewerkt</span><span>${v.b ? moment(v.b, nu) : "onbekend"}</span></div>
+    ${v.uit.map((x) => `<div class="regel"><span>${esc(x.naam)} niet bereikbaar</span><span>${x.sinds ? `stand van ${moment(x.sinds, nu)}` : "geen gegevens"}</span></div>`).join("")}
+    ${v.uit.length ? '<p class="uitleg">Van deze bron zie je de laatste goede gegevens.</p>' : ""}
+    ${v.ok ? "" : '<p class="uitleg">Tijden en zenders kunnen intussen veranderd zijn.</p>'}`);
 }
 function tekenKop(nu) {
   const tab = st.tab, vandaagS = sleutel(nu), dagS = st.dag && st.dag >= vandaagS ? st.dag : vandaagS;
   const dagD = dagenVanaf(nu, DAGEN).find((d) => sleutel(d) === dagS) || nu;
-  $("#titel").textContent = st.zoek ? "Zoeken" : tab === "mijn" ? "Wat je volgt" : tab === "toernooien" ? "Toernooien" : hoofd(fLang.format(dagD));
-  const b = data.bijgewerkt && new Date(data.bijgewerkt), m = $("#melding"), tekst = melding(nu, b);
-  m.hidden = !tekst; m.textContent = tekst;
-  $("#stand").hidden = !!tekst || !b; if (b) $("#stand").textContent = `Bijgewerkt ${moment(b, nu)}`;
+  $("#titel").textContent = st.zoek ? "Zoeken" : tab === "mijn" ? "Wat je volgt" : tab === "toernooien" ? "Toernooien" : hoofd(fTitel.format(dagD));
+  const v = versheid(nu), k = $("#stand-knop");
+  k.hidden = false; k.classList.toggle("oud", !v.ok); k.innerHTML = v.ok ? IKOON_OK : IKOON_OUD;
+  k.setAttribute("aria-label", v.ok ? "Up-to-date" : "Niet up-to-date");
   document.querySelectorAll(".tabbalk button").forEach((x) => x.setAttribute("aria-selected", x.dataset.tab === tab && !st.zoek));
 
   const dagen = $("#dagen");
@@ -394,6 +406,7 @@ vel.addEventListener("change", (e) => {
   bewaar(); teken();
 });
 $("#instellingen-knop").addEventListener("click", instellingen);
+$("#stand-knop").addEventListener("click", standVel);
 $("#zoek-knop").addEventListener("click", () => { $("#zoekbalk").hidden = false; st.zoek = st.zoek || " "; teken(); $("#zoekveld").focus(); });
 $("#zoek-sluit").addEventListener("click", () => { $("#zoekbalk").hidden = true; $("#zoekveld").value = ""; st.zoek = ""; teken(); });
 $("#zoekveld").addEventListener("input", (e) => { st.zoek = e.target.value.trim() || " "; teken(); });

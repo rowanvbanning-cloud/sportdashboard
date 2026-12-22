@@ -19,6 +19,7 @@
 <header class="kop">
   <div class="kop-regel">
     <h1 id="titel">Vandaag</h1>
+    <button id="stand-knop" class="ikoon-knop stand" type="button" hidden></button>
     <button id="zoek-knop" class="ikoon-knop" type="button" aria-label="Zoeken">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
     </button>
@@ -30,8 +31,6 @@
     <input id="zoekveld" type="search" placeholder="Team, speler of competitie" autocomplete="off" enterkeyhint="search">
     <button id="zoek-sluit" class="tekst-knop" type="button">Klaar</button>
   </div>
-  <p id="stand" class="stand"></p>
-  <div id="melding" class="melding" hidden></div>
   <nav id="dagen" class="dagen" aria-label="Dag"></nav>
   <div id="filters" class="filters" role="group" aria-label="Sporten"></div>
 </header>

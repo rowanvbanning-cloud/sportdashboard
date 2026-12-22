@@ -2,7 +2,7 @@
 :root {
   color-scheme: light;
   --achter: #fbfbf8; --vlak: #eeefe9; --tekst: #101418; --zacht: #5b6167; --vaag: #a3a69f; --lijn: #d9dad3;
-  --actief: #101418; --actief-tekst: #fbfbf8; --rood: #c5321f; --rood-zacht: #fbe9e5; --goed: #2c6a3f; --onzeker: #8f5200;
+  --actief: #101418; --actief-tekst: #fbfbf8; --rood: #c5321f; --goed: #2c6a3f; --onzeker: #8f5200;
   --veilig-onder: env(safe-area-inset-bottom, 0px);
 }
 * { box-sizing: border-box; }
@@ -25,8 +25,9 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 }
 .kop > * { max-width: 1180px; margin-left: auto; margin-right: auto; }
 .kop-regel { display: flex; align-items: center; gap: 4px; padding: 10px 12px 4px 16px; }
-.kop h1 { flex: 1; margin: 0; font-size: clamp(20px, 6vw, 31px); font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
-.stand { margin: 0 auto; width: 100%; padding: 0 16px 6px; font-size: 13px; color: var(--goed); }
+.kop h1 { flex: 1; margin: 0; font-size: clamp(20px, 6.2vw, 31px); font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
+.ikoon-knop.stand { color: var(--goed); }
+.ikoon-knop.stand.oud { color: var(--onzeker); }
 .ikoon-knop { border: 0; background: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 10px; color: var(--tekst); }
 .ikoon-knop:active { background: var(--vlak); }
 .tekst-knop { border: 0; background: none; font-weight: 600; padding: 8px 4px; }
@@ -36,7 +37,6 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   flex: 1; border: 0; border-radius: 10px; background: var(--vlak); color: var(--tekst);
   padding: 9px 12px; font: inherit; font-size: 16px; outline: none;
 }
-.melding { margin: 4px 16px 6px; padding: 8px 12px; border-radius: 8px; background: var(--rood-zacht); font-size: 13.5px; }
 
 .dagen, .filters {
   display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
@@ -82,7 +82,9 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 16px calc(84px + var(--veil
 .kan.open { background: none; color: var(--tekst); box-shadow: inset 0 0 0 1px var(--tekst); }
 .live-stip { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--rood); margin-right: 6px; }
 
-.verder { display: block; width: 100%; margin: 18px 0 0; padding: 12px; border: 1px solid var(--lijn); border-radius: 12px; background: none; font-weight: 600; }
+.bladeren { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.verder { padding: 12px 8px; min-height: 46px; border: 1px solid var(--lijn); border-radius: 12px; background: none; font-weight: 600; }
+.verder.heen { grid-column: 2; }
 
 /* toernooien */
 .tn { width: 100%; border: 0; background: none; text-align: left; padding: 13px 0; border-bottom: 1px solid var(--lijn); display: grid; gap: 4px; }
@@ -107,6 +109,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 16px calc(84px + var(--veil
 
 /* ---- vel van onderen ---- */
 .vel {
+  outline: none;
   border: 0; padding: 0; margin: auto 0 0; width: 100%; max-width: 100%; max-height: 88vh;
   border-radius: 18px 18px 0 0; background: var(--achter); color: var(--tekst);
   padding-bottom: calc(16px + var(--veilig-onder));
