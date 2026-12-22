@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-22T16:10+01:00",
+ "bijgewerkt": "2026-12-22T17:08+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-22T16:10+01:00",
-  "wta": "2026-12-22T16:10+01:00",
-  "tvgids": "2026-12-22T16:10+01:00",
-  "nos": "2026-12-22T16:10+01:00",
-  "uefa": "2026-12-22T16:10+01:00",
-  "nhl": "2026-12-22T16:10+01:00",
-  "eredivisie": "2026-12-22T16:10+01:00",
-  "umb": "2026-12-22T16:10+01:00",
-  "f1": "2026-12-22T16:10+01:00",
-  "padel-kalender": "2026-12-22T16:10+01:00",
-  "wnt": "2026-12-22T16:10+01:00",
-  "viaplay": "2026-12-22T16:10+01:00",
-  "ziggosport": "2026-12-22T16:10+01:00",
-  "ziggogo": "2026-12-22T16:10+01:00",
-  "padel-schema": "2026-12-22T16:10+01:00"
+  "premierleague": "2026-12-22T17:08+01:00",
+  "wta": "2026-12-22T17:08+01:00",
+  "tvgids": "2026-12-22T17:08+01:00",
+  "nos": "2026-12-22T17:08+01:00",
+  "uefa": "2026-12-22T17:08+01:00",
+  "nhl": "2026-12-22T17:08+01:00",
+  "eredivisie": "2026-12-22T17:08+01:00",
+  "umb": "2026-12-22T17:08+01:00",
+  "f1": "2026-12-22T17:08+01:00",
+  "padel-kalender": "2026-12-22T17:08+01:00",
+  "wnt": "2026-12-22T17:08+01:00",
+  "viaplay": "2026-12-22T17:08+01:00",
+  "ziggosport": "2026-12-22T17:08+01:00",
+  "ziggogo": "2026-12-22T17:08+01:00",
+  "padel-schema": "2026-12-22T17:08+01:00"
  },
  "uitzendingen": [
   {
@@ -4961,6 +4961,23 @@
    "eind_onbekend": false
   },
   {
+   "id": "padel-abu-dhabi-p1-2027-02-15",
+   "sport": "padel",
+   "sub": null,
+   "naam": "Abu Dhabi P1",
+   "start": "2027-02-15",
+   "eind": "2027-02-21",
+   "plaats": "Abu Dhabi, United Arab Emirates",
+   "zenders": [
+    "YouTube (Premier Padel)"
+   ],
+   "uitzendingen": [],
+   "bron": "padel",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "tennis-oeiras-2-jamor-indoor-2027-02-15",
    "sport": "tennis",
    "sub": "wta",
@@ -5066,6 +5083,23 @@
    "eind_onbekend": false
   },
   {
+   "id": "padel-gij-n-p2-2027-03-01",
+   "sport": "padel",
+   "sub": null,
+   "naam": "Gijón P2",
+   "start": "2027-03-01",
+   "eind": "2027-03-07",
+   "plaats": "Gijón, Spain",
+   "zenders": [
+    "YouTube (Premier Padel)"
+   ],
+   "uitzendingen": [],
+   "bron": "padel",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "tennis-megasaray-hotels-open-2027-03-02",
    "sport": "tennis",
    "sub": "wta",
@@ -5141,6 +5175,23 @@
    "eind_onbekend": false
   },
   {
+   "id": "padel-canc-n-p2-2027-03-15",
+   "sport": "padel",
+   "sub": null,
+   "naam": "Cancún P2",
+   "start": "2027-03-15",
+   "eind": "2027-03-21",
+   "plaats": "Cancún, Mexico",
+   "zenders": [
+    "YouTube (Premier Padel)"
+   ],
+   "uitzendingen": [],
+   "bron": "padel",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "tennis-miami-open-presented-by-ita-2027-03-16",
    "sport": "tennis",
    "sub": "wta",
@@ -5186,6 +5237,23 @@
    "eind_onbekend": false
   },
   {
+   "id": "padel-miami-p1-2027-03-22",
+   "sport": "padel",
+   "sub": null,
+   "naam": "Miami P1",
+   "start": "2027-03-22",
+   "eind": "2027-03-28",
+   "plaats": "Miami, United States",
+   "zenders": [
+    "YouTube (Premier Padel)"
+   ],
+   "uitzendingen": [],
+   "bron": "padel",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "tennis-copa-colsanitas-colsubsidio-2027-03-29",
    "sport": "tennis",
    "sub": "wta",
@@ -5226,6 +5294,23 @@
    "zenders": [],
    "uitzendingen": [],
    "bron": "f1",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "padel-qatar-major-2027-04-05",
+   "sport": "padel",
+   "sub": null,
+   "naam": "Qatar Major",
+   "start": "2027-04-05",
+   "eind": "2027-04-10",
+   "plaats": "Doha, Qatar",
+   "zenders": [
+    "YouTube (Premier Padel)"
+   ],
+   "uitzendingen": [],
+   "bron": "padel",
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
@@ -5291,6 +5376,23 @@
    "eind_onbekend": false
   },
   {
+   "id": "padel-newgiza-p2-2027-04-12",
+   "sport": "padel",
+   "sub": null,
+   "naam": "Newgiza P2",
+   "start": "2027-04-12",
+   "eind": "2027-04-17",
+   "plaats": "Newgiza, Egypt",
+   "zenders": [
+    "YouTube (Premier Padel)"
+   ],
+   "uitzendingen": [],
+   "bron": "padel",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "tennis-open-capfinances-rouen-m-tropole-2027-04-12",
    "sport": "tennis",
    "sub": "wta",
@@ -5346,6 +5448,23 @@
    "zenders": [],
    "uitzendingen": [],
    "bron": "wnt",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "padel-brussels-p2-2027-04-19",
+   "sport": "padel",
+   "sub": null,
+   "naam": "Brussels P2",
+   "start": "2027-04-19",
+   "eind": "2027-04-25",
+   "plaats": "Brussels, Belgium",
+   "zenders": [
+    "YouTube (Premier Padel)"
+   ],
+   "uitzendingen": [],
+   "bron": "padel",
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
