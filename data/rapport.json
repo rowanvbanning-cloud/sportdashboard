@@ -1,10 +1,6 @@
 {
- "run": "2026-12-22T15:12+01:00",
+ "run": "2026-12-22T16:10+01:00",
  "bronnen": {
-  "premierleague": {
-   "ok": true,
-   "items": 60
-  },
   "nos": {
    "ok": true,
    "items": 50
@@ -13,25 +9,29 @@
    "ok": true,
    "items": 306
   },
-  "uefa": {
+  "premierleague": {
    "ok": true,
-   "items": 0
+   "items": 60
   },
   "nhl": {
    "ok": true,
    "items": 140
   },
+  "uefa": {
+   "ok": true,
+   "items": 0
+  },
   "wta": {
    "ok": true,
    "items": 34
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
   },
   "wnt": {
    "ok": true,
