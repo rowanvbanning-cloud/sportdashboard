@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-22T21:58+01:00",
+ "bijgewerkt": "2026-12-22T22:56+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-22T21:58+01:00",
-  "wta": "2026-12-22T21:58+01:00",
-  "tvgids": "2026-12-22T21:58+01:00",
-  "nos": "2026-12-22T21:58+01:00",
-  "uefa": "2026-12-22T21:58+01:00",
-  "nhl": "2026-12-22T21:58+01:00",
-  "eredivisie": "2026-12-22T21:58+01:00",
-  "umb": "2026-12-22T21:58+01:00",
-  "f1": "2026-12-22T21:58+01:00",
-  "padel-kalender": "2026-12-22T21:58+01:00",
-  "wnt": "2026-12-22T21:58+01:00",
-  "viaplay": "2026-12-22T21:58+01:00",
-  "ziggosport": "2026-12-22T21:58+01:00",
-  "ziggogo": "2026-12-22T21:58+01:00",
-  "padel-schema": "2026-12-22T21:58+01:00"
+  "premierleague": "2026-12-22T22:56+01:00",
+  "wta": "2026-12-22T22:56+01:00",
+  "tvgids": "2026-12-22T22:56+01:00",
+  "nos": "2026-12-22T22:56+01:00",
+  "uefa": "2026-12-22T22:56+01:00",
+  "nhl": "2026-12-22T22:56+01:00",
+  "eredivisie": "2026-12-22T22:56+01:00",
+  "umb": "2026-12-22T22:56+01:00",
+  "f1": "2026-12-22T22:56+01:00",
+  "padel-kalender": "2026-12-22T22:56+01:00",
+  "wnt": "2026-12-22T22:56+01:00",
+  "viaplay": "2026-12-22T22:56+01:00",
+  "ziggosport": "2026-12-22T22:56+01:00",
+  "ziggogo": "2026-12-22T22:56+01:00",
+  "padel-schema": "2026-12-22T22:56+01:00"
  },
  "uitzendingen": [
   {
@@ -39,26 +39,6 @@
    "bronnen": [
     "ziggogo",
     "tvgids"
-   ]
-  },
-  {
-   "id": "85795470c0",
-   "sport": "handbal",
-   "sub": null,
-   "competitie": "Bundesliga",
-   "titel": "Gummersbach - Füchse Berlin",
-   "start": "2026-12-22T19:55+01:00",
-   "eind": "2026-12-22T22:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
    ]
   },
   {
@@ -88,27 +68,6 @@
     "Gary Anderson – Michael Smith",
     "Gian van Veen – Henry Coates",
     "Ross Smith – Rob Owen"
-   ]
-  },
-  {
-   "id": "c8a70b69da",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Courchevel: Slalom: Run 2: Vrouwen",
-   "start": "2026-12-22T20:29+01:00",
-   "eind": "2026-12-22T21:59+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -4220,61 +4179,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "handbal-bundesliga-2026-12-22",
-   "sport": "handbal",
-   "sub": null,
-   "naam": "Bundesliga",
-   "start": "2026-12-22",
-   "eind": "2026-12-23",
-   "plaats": "",
-   "zenders": [
-    "Viaplay"
-   ],
-   "uitzendingen": [
-    "85795470c0",
-    "b828d74453"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "wintersport-fis-alpine-skiing-2026-12-22",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Alpine Skiing",
-   "start": "2026-12-22",
-   "eind": "2027-01-02",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "0bde6f1940",
-    "c0bfe9d506",
-    "d56c67ef70",
-    "b17a07994f",
-    "7c08f620fc",
-    "0110c9238b",
-    "c8a70b69da",
-    "ca1f51902e",
-    "0d92e662fa",
-    "7646583dba",
-    "bbc1579a49",
-    "2b4002654a",
-    "f157333d06",
-    "baa48fc779",
-    "cba724648e",
-    "20d3b8e221"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "football-live-college-football-2026-12-22",
    "sport": "football",
    "sub": null,
@@ -4330,6 +4234,59 @@
    "niveau": null,
    "lopend": true,
    "eind_onbekend": true
+  },
+  {
+   "id": "handbal-bundesliga-2026-12-23",
+   "sport": "handbal",
+   "sub": null,
+   "naam": "Bundesliga",
+   "start": "2026-12-23",
+   "eind": "2026-12-23",
+   "plaats": "",
+   "zenders": [
+    "Viaplay"
+   ],
+   "uitzendingen": [
+    "b828d74453"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-alpine-skiing-2026-12-23",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Alpine Skiing",
+   "start": "2026-12-23",
+   "eind": "2027-01-02",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "0bde6f1940",
+    "c0bfe9d506",
+    "d56c67ef70",
+    "b17a07994f",
+    "7c08f620fc",
+    "0110c9238b",
+    "ca1f51902e",
+    "0d92e662fa",
+    "7646583dba",
+    "bbc1579a49",
+    "2b4002654a",
+    "f157333d06",
+    "baa48fc779",
+    "cba724648e",
+    "20d3b8e221"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
   },
   {
    "id": "basketbal-nba-2026-12-23",
