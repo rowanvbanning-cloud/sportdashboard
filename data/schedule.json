@@ -1,31 +1,31 @@
 {
- "bijgewerkt": "2026-12-22T12:18+01:00",
+ "bijgewerkt": "2026-12-22T13:15+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-22T12:18+01:00",
-  "wta": "2026-12-22T12:18+01:00",
-  "tvgids": "2026-12-22T12:18+01:00",
-  "nos": "2026-12-22T12:18+01:00",
-  "uefa": "2026-12-22T12:18+01:00",
-  "nhl": "2026-12-22T12:18+01:00",
-  "eredivisie": "2026-12-22T12:18+01:00",
-  "umb": "2026-12-22T12:18+01:00",
-  "f1": "2026-12-22T12:18+01:00",
-  "padel-kalender": "2026-12-22T12:18+01:00",
-  "wnt": "2026-12-22T12:18+01:00",
-  "viaplay": "2026-12-22T12:18+01:00",
-  "ziggosport": "2026-12-22T12:18+01:00",
-  "ziggogo": "2026-12-22T12:18+01:00",
-  "padel-schema": "2026-12-22T12:18+01:00"
+  "premierleague": "2026-12-22T13:15+01:00",
+  "wta": "2026-12-22T13:15+01:00",
+  "tvgids": "2026-12-22T13:15+01:00",
+  "nos": "2026-12-22T13:15+01:00",
+  "uefa": "2026-12-22T13:15+01:00",
+  "nhl": "2026-12-22T13:15+01:00",
+  "eredivisie": "2026-12-22T13:15+01:00",
+  "umb": "2026-12-22T13:15+01:00",
+  "f1": "2026-12-22T13:15+01:00",
+  "padel-kalender": "2026-12-22T13:15+01:00",
+  "wnt": "2026-12-22T13:15+01:00",
+  "viaplay": "2026-12-22T13:15+01:00",
+  "ziggosport": "2026-12-22T13:15+01:00",
+  "ziggogo": "2026-12-22T13:15+01:00",
+  "padel-schema": "2026-12-22T13:15+01:00"
  },
  "uitzendingen": [
   {
-   "id": "da69a83ca7",
+   "id": "b827376377",
    "sport": "hockey",
    "sub": null,
    "competitie": "Hockey Pro League",
-   "titel": "kijk live mee naar Nederland - Duitsland (1-1)",
+   "titel": "Nederland en Duitsland beslissen duel via shoot-outs, kijk live mee",
    "start": "2026-12-22T11:25+01:00",
    "eind": null,
    "tijd_volgt": false,
@@ -4339,7 +4339,7 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "da69a83ca7"
+    "b827376377"
    ],
    "bron": "gids",
    "niveau": null,
