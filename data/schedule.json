@@ -1,7 +1,24 @@
 {
- "bijgewerkt": "2026-12-22T00:41+01:00",
+ "bijgewerkt": "2026-12-22T01:39+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
+ "laatst_goed": {
+  "nos": "2026-12-22T01:39+01:00",
+  "premierleague": "2026-12-22T01:39+01:00",
+  "uefa": "2026-12-22T01:39+01:00",
+  "nhl": "2026-12-22T01:39+01:00",
+  "wta": "2026-12-22T01:39+01:00",
+  "eredivisie": "2026-12-22T01:39+01:00",
+  "umb": "2026-12-22T01:39+01:00",
+  "f1": "2026-12-22T01:39+01:00",
+  "padel-kalender": "2026-12-22T01:39+01:00",
+  "wnt": "2026-12-22T01:39+01:00",
+  "viaplay": "2026-12-22T01:39+01:00",
+  "ziggosport": "2026-12-22T01:39+01:00",
+  "ziggogo": "2026-12-22T01:39+01:00",
+  "tvgids": "2026-12-22T01:39+01:00",
+  "padel-schema": "2026-12-22T01:39+01:00"
+ },
  "uitzendingen": [
   {
    "id": "470f6e6c6b",
@@ -25,8 +42,8 @@
    ]
   },
   {
-   "id": "6d8ec26dfe",
-   "sport": "overig",
+   "id": "f5bfada0cf",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "Kansas City Chiefs - New England Patriots",
@@ -136,8 +153,8 @@
    ]
   },
   {
-   "id": "f30cd86eb9",
-   "sport": "overig",
+   "id": "07e6ca6fed",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Puerto Rico Bowl: Miami (Ohio) - Delaware",
@@ -154,6 +171,26 @@
    "bronnen": [
     "ziggogo",
     "tvgids"
+   ]
+  },
+  {
+   "id": "85795470c0",
+   "sport": "handbal",
+   "sub": null,
+   "competitie": "Bundesliga",
+   "titel": "Gummersbach - Füchse Berlin",
+   "start": "2026-12-22T19:55+01:00",
+   "eind": "2026-12-22T22:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
    ]
   },
   {
@@ -224,12 +261,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
-   "id": "26dc890a7a",
-   "sport": "overig",
+   "id": "6fd4dde1c5",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Cure Bowl: Georgia Southern - Toledo",
@@ -249,8 +287,8 @@
    ]
   },
   {
-   "id": "a77b782f69",
-   "sport": "overig",
+   "id": "0764beb0be",
+   "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
    "titel": "New York Rangers - New Jersey Devils",
@@ -259,6 +297,29 @@
    "tijd_volgt": false,
    "zenders": [
     "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "nhl"
+   ],
+   "aftrap": "2026-12-23T01:00+01:00"
+  },
+  {
+   "id": "87afb3f978",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NBA",
+   "titel": "Oklahoma City Thunder - Detroit Pistons",
+   "start": "2026-12-23T02:00+01:00",
+   "eind": "2026-12-23T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
    ],
    "soort": "live",
    "gratis": false,
@@ -287,33 +348,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
-   "id": "45dda618d2",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Oklahoma City Thunder - Detroit Pistons",
-   "start": "2026-12-23T02:00+01:00",
-   "eind": "2026-12-23T04:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "e3857be113",
-   "sport": "overig",
+   "id": "9a7a9d39a6",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Independence Bowl: Washington - Arizona State",
@@ -383,6 +424,26 @@
    ]
   },
   {
+   "id": "b828d74453",
+   "sport": "handbal",
+   "sub": null,
+   "competitie": "Bundesliga",
+   "titel": "Melsungen - Rhein-Neckar Löwen",
+   "start": "2026-12-23T19:55+01:00",
+   "eind": "2026-12-23T22:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
    "id": "4fb8bbd394",
    "sport": "darts",
    "sub": null,
@@ -412,8 +473,8 @@
    ]
   },
   {
-   "id": "ce643437c8",
-   "sport": "overig",
+   "id": "edc2228a6a",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "New Orleans Bowl: Jacksonville State - Louisiana",
@@ -425,8 +486,8 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
+   "status": "onzeker",
+   "afwijking": "tvgids.nl noemt Louisville",
    "bronnen": [
     "ziggogo",
     "tvgids"
@@ -454,8 +515,8 @@
    ]
   },
   {
-   "id": "e9bd2d6d8a",
-   "sport": "overig",
+   "id": "cb8b5f14b3",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Armed Forces Bowl: Air Force - Texas-San Antonio",
@@ -475,11 +536,11 @@
    ]
   },
   {
-   "id": "7fa04bc58d",
+   "id": "b9f599eee3",
    "sport": "golf",
    "sub": null,
    "competitie": "WTGL Golf",
-   "titel": "Finale, Game 2",
+   "titel": "Finale, Game 2: New York Golf Club - n.n.b.",
    "start": "2026-12-24T01:00+01:00",
    "eind": "2026-12-24T03:00+01:00",
    "tijd_volgt": false,
@@ -492,12 +553,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
-   "id": "c9364cbd26",
-   "sport": "overig",
+   "id": "81122e57cc",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Philadelphia 76ers - Houston Rockets",
@@ -517,29 +579,8 @@
    ]
   },
   {
-   "id": "8ac79f0953",
-   "sport": "golf",
-   "sub": null,
-   "competitie": "WTGL Golf",
-   "titel": "Finale, Game 3",
-   "start": "2026-12-24T03:00+01:00",
-   "eind": "2026-12-24T05:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 6"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "a16cce6511",
-   "sport": "overig",
+   "id": "37b329c76f",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Frisco Bowl: New Mexico - Liberty",
@@ -559,8 +600,30 @@
    ]
   },
   {
-   "id": "6db8fe8682",
-   "sport": "overig",
+   "id": "699ab2ac34",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "WTGL Golf",
+   "titel": "Finale, Game 3: New York Golf Club - n.n.b.",
+   "start": "2026-12-24T03:00+01:00",
+   "eind": "2026-12-24T05:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 6"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "009724c460",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Los Angeles Lakers - Denver Nuggets",
@@ -580,8 +643,8 @@
    ]
   },
   {
-   "id": "997b1f3303",
-   "sport": "overig",
+   "id": "9acf2066c6",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "New Mexico Bowl: Wyoming - Tulane",
@@ -601,8 +664,8 @@
    ]
   },
   {
-   "id": "ecb21bdc64",
-   "sport": "overig",
+   "id": "b3825a1964",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Hawai'i Bowl: San Diego State - UNLV",
@@ -622,8 +685,8 @@
    ]
   },
   {
-   "id": "8a05347cf6",
-   "sport": "overig",
+   "id": "9b4c7276f5",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "Christmas: Philadelphia Eagles - Houston Texans",
@@ -643,8 +706,8 @@
    ]
   },
   {
-   "id": "2829233ff3",
-   "sport": "overig",
+   "id": "80b823bb81",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "NL: New York Knicks - San Antonio Spurs",
@@ -665,8 +728,8 @@
    ]
   },
   {
-   "id": "cf7df862e9",
-   "sport": "overig",
+   "id": "7d029fa889",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "NL: Boston Celtics - Miami Heat",
@@ -687,8 +750,8 @@
    ]
   },
   {
-   "id": "5251d37a20",
-   "sport": "overig",
+   "id": "e0e97718e3",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Los Angeles Lakers - Philadelphia 76ers",
@@ -708,8 +771,8 @@
    ]
   },
   {
-   "id": "3bdfa7e1e3",
-   "sport": "overig",
+   "id": "9d20ec2b63",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Minnesota Timberwolves - Oklahoma City Thunder",
@@ -729,8 +792,8 @@
    ]
   },
   {
-   "id": "8eaa7fe782",
-   "sport": "overig",
+   "id": "b3211fdf12",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "Christmas: Seattle Seahawks - Los Angeles Rams",
@@ -750,8 +813,8 @@
    ]
   },
   {
-   "id": "77bafe6892",
-   "sport": "overig",
+   "id": "cfa62dbf55",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Golden State Warriors - Denver Nuggets",
@@ -781,6 +844,7 @@
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
+    "Viaplay",
     "Viaplay TV+"
    ],
    "soort": "live",
@@ -789,8 +853,28 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
    ]
+  },
+  {
+   "id": "81d2252d28",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Aston Villa - Leeds United",
+   "start": "2026-12-26T13:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "zender nog onbekend",
+   "bronnen": [
+    "premierleague"
+   ],
+   "aftrap": "2026-12-26T13:30+01:00"
   },
   {
    "id": "c354f5fb55",
@@ -802,27 +886,7 @@
    "eind": "2026-12-26T14:50+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "5ef53eba8c",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Gavere (v)",
-   "titel": "",
-   "start": "2026-12-26T13:40+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
+    "Eurosport 1",
     "NOS Live"
    ],
    "soort": "live",
@@ -830,6 +894,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -843,27 +909,7 @@
    "eind": "2026-12-26T16:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "51777aa702",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Gavere (m)",
-   "titel": "",
-   "start": "2026-12-26T15:10+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
+    "Eurosport 1",
     "NOS Live"
    ],
    "soort": "live",
@@ -871,8 +917,74 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
+    "tvgids",
     "nos"
    ]
+  },
+  {
+   "id": "1ec27302f0",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Championship",
+   "titel": "Blackburn - Birmingham",
+   "start": "2026-12-26T15:50+01:00",
+   "eind": "2026-12-26T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "0b258e7041",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Fulham - Brighton",
+   "start": "2026-12-26T15:50+01:00",
+   "eind": "2026-12-26T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-26T16:00+01:00"
+  },
+  {
+   "id": "7263bca548",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Ipswich Town - Brentford",
+   "start": "2026-12-26T15:50+01:00",
+   "eind": "2026-12-26T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-26T16:00+01:00"
   },
   {
    "id": "1d6529b018",
@@ -884,7 +996,8 @@
    "eind": "2026-12-26T18:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
@@ -892,7 +1005,30 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-26T16:00+01:00"
+  },
+  {
+   "id": "ea52ad4eed",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "League One",
+   "titel": "Peterborough - Wycombe",
+   "start": "2026-12-26T15:55+01:00",
+   "eind": "2026-12-26T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
    ]
   },
   {
@@ -905,20 +1041,24 @@
    "eind": "2026-12-26T18:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay TV+",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "tvgids.nl: 14:55",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
+    "tvgids",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-26T16:00+01:00"
   },
   {
-   "id": "72d29d92f2",
-   "sport": "overig",
+   "id": "1bcb912211",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Pinstripe Bowl: Virginia - Northwestern",
@@ -948,6 +1088,7 @@
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
+    "Viaplay",
     "Viaplay TV+"
    ],
    "soort": "live",
@@ -956,8 +1097,11 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
+    "tvgids",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-26T18:30+01:00"
   },
   {
    "id": "3e0439cb2f",
@@ -969,7 +1113,8 @@
    "eind": "2026-12-26T23:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay TV+",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": false,
@@ -977,12 +1122,15 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
+    "tvgids",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-26T21:00+01:00"
   },
   {
-   "id": "eef947a7ae",
-   "sport": "overig",
+   "id": "28fb7954b8",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Duke's Mayo Bowl: Illinois - North Carolina",
@@ -1002,8 +1150,8 @@
    ]
   },
   {
-   "id": "9c7f9cde41",
-   "sport": "overig",
+   "id": "bd0ea7ec96",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "Indianapolis Colts - Cincinnati Bengals",
@@ -1022,8 +1170,8 @@
    ]
   },
   {
-   "id": "7e97d0aad3",
-   "sport": "overig",
+   "id": "2a28d9a03c",
+   "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
    "titel": "Florida Panthers - Tampa Bay Lightning",
@@ -1039,12 +1187,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
+    "tvgids",
+    "nhl"
+   ],
+   "aftrap": "2026-12-27T00:00+01:00"
   },
   {
-   "id": "500ac7da2d",
-   "sport": "overig",
+   "id": "d2a37e2f98",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Cactus Bowl: UCF - Minnesota",
@@ -1108,45 +1258,49 @@
    ]
   },
   {
-   "id": "66e9e1dd15",
+   "id": "2bfac23bb0",
    "sport": "wielrennen",
    "sub": null,
-   "competitie": "UCI Cyclo-cross World Cup",
-   "titel": "Namen: Mannen",
+   "competitie": "Wereldbeker Namen (v)",
+   "titel": "",
    "start": "2026-12-27T13:30+01:00",
    "eind": "2026-12-27T16:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 1"
+    "Eurosport 1",
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "onzeker",
+   "afwijking": "NOS zegt vrouwen, Eurosport 1 zegt mannen",
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "nos"
+   ]
+  },
+  {
+   "id": "2668a0a144",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Coventry City - Chelsea",
+   "start": "2026-12-27T14:50+01:00",
+   "eind": "2026-12-27T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "60f15745a3",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Namen (v)",
-   "titel": "",
-   "start": "2026-12-27T13:40+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
+    "viaplay",
+    "premierleague"
    ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
+   "aftrap": "2026-12-27T15:00+01:00"
   },
   {
    "id": "ab8234f87b",
@@ -1158,26 +1312,7 @@
    "eind": "2026-12-27T16:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
-   "id": "448832492f",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Namen (m)",
-   "titel": "",
-   "start": "2026-12-27T15:10+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
+    "Eurosport 1",
     "NOS Live"
    ],
    "soort": "live",
@@ -1185,6 +1320,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "tvgids",
     "nos"
    ]
   },
@@ -1210,6 +1346,28 @@
    ]
   },
   {
+   "id": "ec437458b7",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Manchester United - Nottingham Forest",
+   "start": "2026-12-27T17:20+01:00",
+   "eind": "2026-12-27T20:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-27T17:30+01:00"
+  },
+  {
    "id": "529ef3e16f",
    "sport": "golf",
    "sub": null,
@@ -1228,8 +1386,31 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "ziggosport"
    ]
+  },
+  {
+   "id": "f94233086c",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Crystal Palace - Arsenal",
+   "start": "2026-12-27T19:50+01:00",
+   "eind": "2026-12-27T22:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-27T20:00+01:00"
   },
   {
    "id": "e36da11f03",
@@ -1271,12 +1452,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
-   "id": "aaa5c5b3e2",
-   "sport": "overig",
+   "id": "62aaf8b6a0",
+   "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
    "titel": "Chicago Blackhawks - Philadelphia Flyers",
@@ -1292,12 +1474,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
+    "tvgids",
+    "nhl"
+   ],
+   "aftrap": "2026-12-27T21:00+01:00"
   },
   {
-   "id": "6e91c95d84",
-   "sport": "overig",
+   "id": "91e3302fc2",
+   "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
    "titel": "Columbus Blue Jackets - Edmonton Oilers",
@@ -1313,12 +1497,14 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
+    "tvgids",
+    "nhl"
+   ],
+   "aftrap": "2026-12-28T00:00+01:00"
   },
   {
-   "id": "3349255dad",
-   "sport": "overig",
+   "id": "fc3031ce68",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "Dallas Cowboys - Jacksonville Jaguars",
@@ -1528,8 +1714,8 @@
    ]
   },
   {
-   "id": "b3b37fda33",
-   "sport": "overig",
+   "id": "6b4cdced92",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Military Bowl: Virginia Tech - Army",
@@ -1549,8 +1735,8 @@
    ]
   },
   {
-   "id": "6d7c81ef35",
-   "sport": "overig",
+   "id": "eb303fbd0c",
+   "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
    "titel": "Minnesota Wild - Vegas Golden Knights",
@@ -1566,8 +1752,10 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
+    "tvgids",
+    "nhl"
+   ],
+   "aftrap": "2026-12-28T20:00+01:00"
   },
   {
    "id": "469356292c",
@@ -1587,12 +1775,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
-   "id": "193b6dac13",
-   "sport": "overig",
+   "id": "f7c454d3ac",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "Detroit Lions - New York Giants",
@@ -1612,8 +1801,8 @@
    ]
   },
   {
-   "id": "bd1610be76",
-   "sport": "overig",
+   "id": "f597ac7764",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Denver Nuggets - Minnesota Timberwolves",
@@ -1726,27 +1915,7 @@
    "eind": "2026-12-29T14:50+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "b5995cf883",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Besançon (v)",
-   "titel": "",
-   "start": "2026-12-29T13:40+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
+    "Eurosport 1",
     "NOS Live"
    ],
    "soort": "live",
@@ -1754,6 +1923,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -1767,27 +1938,7 @@
    "eind": "2026-12-29T16:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "88cbf0a546",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "Wereldbeker Besançon (m)",
-   "titel": "",
-   "start": "2026-12-29T15:10+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
+    "Eurosport 1",
     "NOS Live"
    ],
    "soort": "live",
@@ -1795,6 +1946,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -1829,7 +1982,8 @@
    "eind": "2026-12-29T21:10+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
@@ -1837,7 +1991,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
    ]
   },
   {
@@ -1862,8 +2017,8 @@
    ]
   },
   {
-   "id": "9006c1454f",
-   "sport": "overig",
+   "id": "a7066542ac",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Birmingham Bowl: South Carolina - East Carolina",
@@ -1883,6 +2038,92 @@
    ]
   },
   {
+   "id": "7e27dafa59",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Hull City - Leeds United",
+   "start": "2026-12-29T20:20+01:00",
+   "eind": "2026-12-29T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-29T20:30+01:00"
+  },
+  {
+   "id": "e0124405f1",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Tottenham Hotspur - Brighton",
+   "start": "2026-12-29T20:20+01:00",
+   "eind": "2026-12-29T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-29T20:30+01:00"
+  },
+  {
+   "id": "6c830e4e8f",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Championship",
+   "titel": "Middlesbrough - Bolton",
+   "start": "2026-12-29T20:35+01:00",
+   "eind": "2026-12-29T23:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "2324b78a45",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Everton - Manchester City",
+   "start": "2026-12-29T21:05+01:00",
+   "eind": "2026-12-29T23:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-29T21:15+01:00"
+  },
+  {
    "id": "f8bc53ec17",
    "sport": "voetbal",
    "sub": null,
@@ -1892,7 +2133,8 @@
    "eind": "2026-12-30T00:15+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
@@ -1900,7 +2142,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
    ]
   },
   {
@@ -1921,12 +2164,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
-   "id": "c400926b8b",
-   "sport": "overig",
+   "id": "bc2be114c8",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Pop-Tarts Bowl: Clemson - Oklahoma State",
@@ -1946,8 +2190,8 @@
    ]
   },
   {
-   "id": "6f8f5ed286",
-   "sport": "overig",
+   "id": "d612b30de9",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Valero Alamo Bowl: Oregon - Houston",
@@ -1967,8 +2211,8 @@
    ]
   },
   {
-   "id": "1d5bf2eb37",
-   "sport": "overig",
+   "id": "1852a10790",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Los Angeles Lakers - Houston Rockets",
@@ -2008,8 +2252,8 @@
    ]
   },
   {
-   "id": "2b53fa0b5f",
-   "sport": "overig",
+   "id": "d11bab8c95",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Gator Bowl: Auburn - Louisville",
@@ -2048,8 +2292,118 @@
    ]
   },
   {
-   "id": "2ac01e977d",
-   "sport": "overig",
+   "id": "10a1efab79",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Coventry City - Brentford",
+   "start": "2026-12-30T20:20+01:00",
+   "eind": "2026-12-30T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-30T20:30+01:00"
+  },
+  {
+   "id": "58dab4be72",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Crystal Palace - Bournemouth",
+   "start": "2026-12-30T20:20+01:00",
+   "eind": "2026-12-30T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-30T20:30+01:00"
+  },
+  {
+   "id": "29afd0bd25",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Fulham - Arsenal",
+   "start": "2026-12-30T20:20+01:00",
+   "eind": "2026-12-30T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-30T20:30+01:00"
+  },
+  {
+   "id": "bda9c03ecc",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Newcastle United - Nottingham Forest",
+   "start": "2026-12-30T20:20+01:00",
+   "eind": "2026-12-30T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-30T20:30+01:00"
+  },
+  {
+   "id": "d2080dff0c",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Aston Villa - Liverpool",
+   "start": "2026-12-30T20:25+01:00",
+   "eind": "2026-12-30T23:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-30T21:15+01:00"
+  },
+  {
+   "id": "a32c9f2885",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Music City Bowl: Kentucky - Penn State",
@@ -2068,8 +2422,30 @@
    ]
   },
   {
-   "id": "394e20f496",
-   "sport": "overig",
+   "id": "cbabf8073a",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Ipswich Town - Chelsea",
+   "start": "2026-12-30T21:05+01:00",
+   "eind": "2026-12-30T23:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2026-12-30T21:15+01:00"
+  },
+  {
+   "id": "7c739b8b7b",
+   "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
    "titel": "New York Islanders - Washington Capitals",
@@ -2084,12 +2460,14 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "nhl"
+   ],
+   "aftrap": "2026-12-30T22:00+01:00"
   },
   {
-   "id": "969a5ed0a5",
-   "sport": "overig",
+   "id": "dd0ba734d9",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "College Basketball",
    "titel": "Georgia Tech - Duke",
@@ -2108,8 +2486,8 @@
    ]
   },
   {
-   "id": "06d02937ff",
-   "sport": "overig",
+   "id": "bb7bf35b6d",
+   "sport": "football",
    "sub": null,
    "competitie": "CFP Quarterfinal at the VRBO Fiesta Bowl",
    "titel": "Utah - Miami",
@@ -2128,8 +2506,8 @@
    ]
   },
   {
-   "id": "4aa83d6190",
-   "sport": "overig",
+   "id": "3a0df3cbee",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "NBA",
    "titel": "Phoenix Suns - Philadelphia 76ers",
@@ -2148,8 +2526,8 @@
    ]
   },
   {
-   "id": "a9ecf92f52",
-   "sport": "overig",
+   "id": "9657b3f439",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "College Basketball",
    "titel": "Memphis - East Carolina",
@@ -2228,8 +2606,8 @@
    ]
   },
   {
-   "id": "2adb9c0dc7",
-   "sport": "overig",
+   "id": "e0f30a89cd",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "ReliaQuest Bowl: Nebraska - Florida",
@@ -2248,8 +2626,8 @@
    ]
   },
   {
-   "id": "ba27aeb33a",
-   "sport": "overig",
+   "id": "efaff54458",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Las Vegas Bowl: Ole Miss - USC",
@@ -2268,8 +2646,8 @@
    ]
   },
   {
-   "id": "6b18857e6f",
-   "sport": "overig",
+   "id": "251e4151ef",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Texas Bowl: Missouri - Baylor",
@@ -2288,8 +2666,8 @@
    ]
   },
   {
-   "id": "1761f5191c",
-   "sport": "overig",
+   "id": "ede4ab54b2",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "Cincinnati Bengals - Baltimore Ravens",
@@ -2337,14 +2715,16 @@
    "eind": "2027-01-01T15:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "viaplay"
    ]
   },
   {
@@ -2388,6 +2768,26 @@
    ]
   },
   {
+   "id": "4d2b6f2488",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "League Two",
+   "titel": "Accrington - Shrewsbury",
+   "start": "2027-01-01T15:55+01:00",
+   "eind": "2027-01-01T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
    "id": "468b15f8dc",
    "sport": "voetbal",
    "sub": null,
@@ -2397,14 +2797,16 @@
    "eind": "2027-01-01T18:25+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "viaplay"
    ]
   },
   {
@@ -2428,8 +2830,8 @@
    ]
   },
   {
-   "id": "786e21f62e",
-   "sport": "overig",
+   "id": "30cd3c87a0",
+   "sport": "football",
    "sub": null,
    "competitie": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
    "titel": "Notre Dame - Iowa",
@@ -2457,14 +2859,16 @@
    "eind": "2027-01-01T20:55+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "viaplay"
    ]
   },
   {
@@ -2497,19 +2901,23 @@
    "eind": "2027-01-01T23:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-01T21:00+01:00"
   },
   {
-   "id": "316b91ebae",
-   "sport": "overig",
+   "id": "8a7b183aaa",
+   "sport": "football",
    "sub": null,
    "competitie": "CFP Quarterfinal at the Chick-fil-A Peach Bowl",
    "titel": "Georgia - BYU",
@@ -2528,8 +2936,8 @@
    ]
   },
   {
-   "id": "acfdfe5db4",
-   "sport": "overig",
+   "id": "d1849cc7b4",
+   "sport": "football",
    "sub": null,
    "competitie": "CFP Quarterfinal at the Rose Bowl",
    "titel": "Wake Forest - Texas",
@@ -2624,7 +3032,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -2686,7 +3095,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -2727,7 +3137,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ],
    "vanaf": {
     "Ziggo Sport": "16:00"
@@ -2774,6 +3185,72 @@
    ]
   },
   {
+   "id": "58b4e83fb4",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Arsenal - Ipswich Town",
+   "start": "2027-01-02T15:50+01:00",
+   "eind": "2027-01-02T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-02T16:00+01:00"
+  },
+  {
+   "id": "18e278eb4e",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Nottingham Forest - Fulham",
+   "start": "2027-01-02T15:50+01:00",
+   "eind": "2027-01-02T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-02T16:00+01:00"
+  },
+  {
+   "id": "f2f928ad7d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Sunderland - Hull City",
+   "start": "2027-01-02T15:50+01:00",
+   "eind": "2027-01-02T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-02T16:00+01:00"
+  },
+  {
    "id": "1dd77c661b",
    "sport": "voetbal",
    "sub": null,
@@ -2783,15 +3260,19 @@
    "eind": "2027-01-02T18:25+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-02T16:00+01:00"
   },
   {
    "id": "9f4a821e2c",
@@ -2803,15 +3284,19 @@
    "eind": "2027-01-02T18:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay TV+",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-02T16:00+01:00"
   },
   {
    "id": "74efe5128c",
@@ -2830,7 +3315,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -2854,6 +3340,26 @@
    ]
   },
   {
+   "id": "c782e31b4a",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "Brest - Marseille",
+   "start": "2027-01-02T16:55+01:00",
+   "eind": "2027-01-02T19:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
    "id": "9911a3f25f",
    "sport": "wintersport",
    "sub": null,
@@ -2874,8 +3380,8 @@
    ]
   },
   {
-   "id": "47f3087372",
-   "sport": "overig",
+   "id": "3641ea9fbb",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Citrus Bowl: Wisconsin - Oklahoma",
@@ -2910,7 +3416,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -2924,6 +3431,7 @@
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
+    "Viaplay",
     "Viaplay TV+"
    ],
    "soort": "live",
@@ -2931,8 +3439,11 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-02T18:30+01:00"
   },
   {
    "id": "bb354f1845",
@@ -2952,15 +3463,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ],
    "vanaf": {
     "Ziggo Sport": "20:00"
    }
   },
   {
-   "id": "54e0c5b54c",
-   "sport": "overig",
+   "id": "3240801dbe",
+   "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
    "titel": "Florida Panthers - Montreal Canadiens",
@@ -2975,8 +3487,10 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "nhl"
+   ],
+   "aftrap": "2027-01-02T19:00+01:00"
   },
   {
    "id": "6d14abac3b",
@@ -3015,7 +3529,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3028,14 +3543,76 @@
    "eind": "2027-01-03T00:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "viaplay"
+   ]
+  },
+  {
+   "id": "c49630f728",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "Lorient - Auxerre",
+   "start": "2027-01-02T20:55+01:00",
+   "eind": "2027-01-02T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "7a8a60dba2",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "Toulouse - Angers",
+   "start": "2027-01-02T20:55+01:00",
+   "eind": "2027-01-02T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "16a7b59a50",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "Troyes - Rennes",
+   "start": "2027-01-02T20:55+01:00",
+   "eind": "2027-01-02T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
    ]
   },
   {
@@ -3055,12 +3632,13 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
-   "id": "ef86b7d323",
-   "sport": "overig",
+   "id": "e1cf79a370",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "First Responder Bowl: Louisiana Tech - Memphis",
@@ -3079,8 +3657,8 @@
    ]
   },
   {
-   "id": "ae31f56922",
-   "sport": "overig",
+   "id": "b99a1470a3",
+   "sport": "football",
    "sub": null,
    "competitie": "Live: College Football",
    "titel": "Liberty Bowl: LSU - Iowa State",
@@ -3099,8 +3677,8 @@
    ]
   },
   {
-   "id": "bbaf0a87d9",
-   "sport": "overig",
+   "id": "18c7aee5de",
+   "sport": "basketbal",
    "sub": null,
    "competitie": "College Basketball",
    "titel": "Iowa State - Arizona",
@@ -3135,7 +3713,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3175,7 +3754,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3236,7 +3816,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ],
    "vanaf": {
     "Ziggo Sport": "14:30"
@@ -3252,15 +3833,19 @@
    "eind": "2027-01-03T17:25+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-03T15:00+01:00"
   },
   {
    "id": "e1d7457389",
@@ -3279,7 +3864,28 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "0c16923f87",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "Le Mans - Lyon",
+   "start": "2027-01-03T14:55+01:00",
+   "eind": "2027-01-03T17:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
    ]
   },
   {
@@ -3299,7 +3905,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3339,7 +3946,48 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "1699eb54d5",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "Lille - Strasbourg",
+   "start": "2027-01-03T17:10+01:00",
+   "eind": "2027-01-03T19:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "7cbdcac9be",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Ligue 1",
+   "titel": "Paris FC - Le Havre",
+   "start": "2027-01-03T17:10+01:00",
+   "eind": "2027-01-03T19:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
    ]
   },
   {
@@ -3352,15 +4000,19 @@
    "eind": "2027-01-03T20:40+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
+    "ziggogo",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-03T17:30+01:00"
   },
   {
    "id": "d9ac79628a",
@@ -3379,7 +4031,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3399,7 +4052,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3419,7 +4073,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3459,7 +4114,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3472,14 +4128,16 @@
    "eind": "2027-01-04T00:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "viaplay"
    ]
   },
   {
@@ -3499,7 +4157,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3519,12 +4178,13 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
-   "id": "8a6d46d38c",
-   "sport": "overig",
+   "id": "9c2ed38851",
+   "sport": "football",
    "sub": null,
    "competitie": "NFL",
    "titel": "San Francisco 49ers - Philadelphia Eagles",
@@ -3559,7 +4219,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3579,7 +4240,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3599,7 +4261,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -3620,27 +4283,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "e152af4d0b",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Super Bowl Live",
-   "titel": "",
-   "start": "2027-01-04T21:00+01:00",
-   "eind": "2027-01-04T22:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   }
  ],
@@ -3673,6 +4317,26 @@
     "f571ebdae6",
     "397184585a",
     "6d14abac3b"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "handbal-bundesliga-2026-12-22",
+   "sport": "handbal",
+   "sub": null,
+   "naam": "Bundesliga",
+   "start": "2026-12-22",
+   "eind": "2026-12-23",
+   "plaats": "",
+   "zenders": [
+    "Viaplay"
+   ],
+   "uitzendingen": [
+    "85795470c0",
+    "b828d74453"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3736,8 +4400,8 @@
    "eind_onbekend": false
   },
   {
-   "id": "overig-live-college-football-2026-12-22",
-   "sport": "overig",
+   "id": "football-live-college-football-2026-12-22",
+   "sport": "football",
    "sub": null,
    "naam": "Live: College Football",
    "start": "2026-12-22",
@@ -3745,68 +4409,46 @@
    "plaats": "",
    "zenders": [
     "ESPN 4",
-    "ESPN",
     "ESPN 2",
+    "ESPN",
     "ESPN 3"
    ],
    "uitzendingen": [
-    "f30cd86eb9",
-    "26dc890a7a",
-    "e3857be113",
-    "ce643437c8",
-    "e9bd2d6d8a",
-    "a16cce6511",
-    "997b1f3303",
-    "ecb21bdc64",
-    "72d29d92f2",
-    "eef947a7ae",
-    "500ac7da2d",
-    "b3b37fda33",
-    "9006c1454f",
-    "c400926b8b",
-    "6f8f5ed286",
-    "2b53fa0b5f",
-    "2ac01e977d",
-    "2adb9c0dc7",
-    "ba27aeb33a",
-    "6b18857e6f",
-    "47f3087372",
-    "ef86b7d323",
-    "ae31f56922",
-    "45dda618d2",
-    "c9364cbd26",
-    "6db8fe8682",
-    "2829233ff3",
-    "cf7df862e9",
-    "5251d37a20",
-    "3bdfa7e1e3",
-    "77bafe6892",
-    "bd1610be76",
-    "1d5bf2eb37",
-    "4aa83d6190",
-    "6d8ec26dfe",
-    "8a05347cf6",
-    "8eaa7fe782",
-    "9c7f9cde41",
-    "3349255dad",
-    "193b6dac13",
-    "1761f5191c",
-    "8a6d46d38c",
-    "a77b782f69",
-    "7e97d0aad3",
-    "aaa5c5b3e2",
-    "6e91c95d84",
-    "6d7c81ef35",
-    "394e20f496",
-    "54e0c5b54c",
-    "969a5ed0a5",
-    "a9ecf92f52",
-    "bbaf0a87d9",
-    "06d02937ff",
-    "786e21f62e",
-    "316b91ebae",
-    "acfdfe5db4",
-    "e152af4d0b"
+    "07e6ca6fed",
+    "6fd4dde1c5",
+    "9a7a9d39a6",
+    "edc2228a6a",
+    "cb8b5f14b3",
+    "37b329c76f",
+    "9acf2066c6",
+    "b3825a1964",
+    "1bcb912211",
+    "28fb7954b8",
+    "d2a37e2f98",
+    "6b4cdced92",
+    "a7066542ac",
+    "bc2be114c8",
+    "d612b30de9",
+    "d11bab8c95",
+    "a32c9f2885",
+    "e0f30a89cd",
+    "efaff54458",
+    "251e4151ef",
+    "3641ea9fbb",
+    "e1cf79a370",
+    "b99a1470a3",
+    "f5bfada0cf",
+    "9b4c7276f5",
+    "b3211fdf12",
+    "bd0ea7ec96",
+    "fc3031ce68",
+    "f7c454d3ac",
+    "ede4ab54b2",
+    "9c2ed38851",
+    "bb7bf35b6d",
+    "30cd3c87a0",
+    "8a7b183aaa",
+    "d1849cc7b4"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3827,12 +4469,71 @@
    "uitzendingen": [
     "470f6e6c6b",
     "bc03ff80df",
-    "7fa04bc58d",
-    "8ac79f0953"
+    "b9f599eee3",
+    "699ab2ac34"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "basketbal-nba-2026-12-23",
+   "sport": "basketbal",
+   "sub": null,
+   "naam": "NBA",
+   "start": "2026-12-23",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "ESPN",
+    "ESPN 4",
+    "ESPN 3"
+   ],
+   "uitzendingen": [
+    "87afb3f978",
+    "81122e57cc",
+    "009724c460",
+    "80b823bb81",
+    "7d029fa889",
+    "e0e97718e3",
+    "9d20ec2b63",
+    "cfa62dbf55",
+    "f597ac7764",
+    "1852a10790",
+    "3a0df3cbee",
+    "dd0ba734d9",
+    "9657b3f439",
+    "18c7aee5de"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "ijshockey-nhl-2026-12-23",
+   "sport": "ijshockey",
+   "sub": null,
+   "naam": "NHL",
+   "start": "2026-12-23",
+   "eind": "2027-01-02",
+   "plaats": "",
+   "zenders": [
+    "ESPN 2"
+   ],
+   "uitzendingen": [
+    "0764beb0be",
+    "2a28d9a03c",
+    "62aaf8b6a0",
+    "91e3302fc2",
+    "eb303fbd0c",
+    "7c739b8b7b",
+    "3240801dbe"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
    "eind_onbekend": false
   },
   {
@@ -3850,16 +4551,8 @@
    "uitzendingen": [
     "c354f5fb55",
     "cf6991e536",
-    "66e9e1dd15",
     "3a2b462840",
-    "01b71b1970",
-    "60f15745a3",
-    "ab8234f87b",
-    "448832492f",
-    "5ef53eba8c",
-    "51777aa702",
-    "b5995cf883",
-    "88cbf0a546"
+    "01b71b1970"
    ],
    "bron": "gids",
    "niveau": null,
@@ -3905,6 +4598,27 @@
     "529ef3e16f",
     "bad9c1edb3",
     "d1593471db"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wielrennen-wereldbeker-namen-2026-12-27",
+   "sport": "wielrennen",
+   "sub": null,
+   "naam": "Wereldbeker Namen",
+   "start": "2026-12-27",
+   "eind": "2026-12-27",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "2bfac23bb0",
+    "ab8234f87b"
    ],
    "bron": "gids",
    "niveau": null,
