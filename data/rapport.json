@@ -1,45 +1,45 @@
 {
- "run": "2026-12-22T11:19+01:00",
+ "run": "2026-12-22T12:18+01:00",
  "bronnen": {
-  "eredivisie": {
+  "premierleague": {
    "ok": true,
-   "items": 306
+   "items": 60
   },
   "nos": {
    "ok": true,
    "items": 50
   },
-  "uefa": {
-   "ok": true,
-   "items": 0
-  },
   "nhl": {
    "ok": true,
    "items": 140
   },
-  "umb": {
+  "uefa": {
    "ok": true,
-   "items": 31
+   "items": 0
   },
-  "premierleague": {
-   "ok": false,
-   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+  "wta": {
+   "ok": true,
+   "items": 34
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
   },
   "f1": {
    "ok": true,
    "items": 24
   },
-  "padel-kalender": {
+  "umb": {
    "ok": true,
-   "items": 25
+   "items": 31
   },
   "wnt": {
    "ok": true,
    "items": 44
   },
-  "wta": {
-   "ok": false,
-   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+  "padel-kalender": {
+   "ok": true,
+   "items": 25
   },
   "viaplay": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5035
+   "items": 5046
   },
   "padel-schema": {
    "ok": true,
