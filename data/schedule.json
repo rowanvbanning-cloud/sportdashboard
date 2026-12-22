@@ -1,49 +1,25 @@
 {
- "bijgewerkt": "2026-12-22T03:35+01:00",
+ "bijgewerkt": "2026-12-22T04:33+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [
-  "premierleague",
-  "wta"
- ],
+ "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-22T02:37+01:00",
-  "wta": "2026-12-22T02:37+01:00",
-  "nos": "2026-12-22T03:35+01:00",
-  "uefa": "2026-12-22T03:35+01:00",
-  "nhl": "2026-12-22T03:35+01:00",
-  "eredivisie": "2026-12-22T03:35+01:00",
-  "umb": "2026-12-22T03:35+01:00",
-  "f1": "2026-12-22T03:35+01:00",
-  "padel-kalender": "2026-12-22T03:35+01:00",
-  "wnt": "2026-12-22T03:35+01:00",
-  "viaplay": "2026-12-22T03:35+01:00",
-  "ziggosport": "2026-12-22T03:35+01:00",
-  "ziggogo": "2026-12-22T03:35+01:00",
-  "tvgids": "2026-12-22T03:35+01:00",
-  "padel-schema": "2026-12-22T03:35+01:00"
+  "premierleague": "2026-12-22T04:33+01:00",
+  "wta": "2026-12-22T04:33+01:00",
+  "nos": "2026-12-22T04:33+01:00",
+  "uefa": "2026-12-22T04:33+01:00",
+  "nhl": "2026-12-22T04:33+01:00",
+  "eredivisie": "2026-12-22T04:33+01:00",
+  "umb": "2026-12-22T04:33+01:00",
+  "f1": "2026-12-22T04:33+01:00",
+  "padel-kalender": "2026-12-22T04:33+01:00",
+  "wnt": "2026-12-22T04:33+01:00",
+  "viaplay": "2026-12-22T04:33+01:00",
+  "ziggosport": "2026-12-22T04:33+01:00",
+  "ziggogo": "2026-12-22T04:33+01:00",
+  "tvgids": "2026-12-22T04:33+01:00",
+  "padel-schema": "2026-12-22T04:33+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "470f6e6c6b",
-   "sport": "golf",
-   "sub": null,
-   "competitie": "WTGL Golf",
-   "titel": "Halve Finale 2: Los Angeles Golf Club - Motor City Golf Club",
-   "start": "2026-12-22T02:00+01:00",
-   "eind": "2026-12-22T04:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 6"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "f5bfada0cf",
    "sport": "football",
@@ -334,11 +310,11 @@
    ]
   },
   {
-   "id": "bc03ff80df",
+   "id": "d4b217c81f",
    "sport": "golf",
    "sub": null,
    "competitie": "WTGL Golf",
-   "titel": "Finale, Game 1: New York Golf Club - n.n.b.",
+   "titel": "Finale, Game 1: New York Golf Club - Motor City Golf Club",
    "start": "2026-12-23T02:00+01:00",
    "eind": "2026-12-23T04:05+01:00",
    "tijd_volgt": false,
@@ -539,11 +515,11 @@
    ]
   },
   {
-   "id": "b9f599eee3",
+   "id": "f91af20b92",
    "sport": "golf",
    "sub": null,
    "competitie": "WTGL Golf",
-   "titel": "Finale, Game 2: New York Golf Club - n.n.b.",
+   "titel": "Finale, Game 2: New York Golf Club - Motor City Golf Club",
    "start": "2026-12-24T01:00+01:00",
    "eind": "2026-12-24T03:00+01:00",
    "tijd_volgt": false,
@@ -603,11 +579,11 @@
    ]
   },
   {
-   "id": "699ab2ac34",
+   "id": "ea3f5f9efa",
    "sport": "golf",
    "sub": null,
    "competitie": "WTGL Golf",
-   "titel": "Finale, Game 3: New York Golf Club - n.n.b.",
+   "titel": "Finale, Game 3: New York Golf Club - Motor City Golf Club",
    "start": "2026-12-24T03:00+01:00",
    "eind": "2026-12-24T05:05+01:00",
    "tijd_volgt": false,
@@ -877,8 +853,7 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2026-12-26T13:30+01:00",
-   "bewaard": "2026-12-22T02:37+01:00"
+   "aftrap": "2026-12-26T13:30+01:00"
   },
   {
    "id": "c354f5fb55",
@@ -963,16 +938,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
   {
-   "id": "5f82a62669",
+   "id": "7263bca548",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Ipswich - Brentford",
+   "titel": "Ipswich Town - Brentford",
    "start": "2026-12-26T15:50+01:00",
    "eind": "2026-12-26T18:30+01:00",
    "tijd_volgt": false,
@@ -984,7 +960,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -1008,7 +985,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -1052,7 +1030,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -1098,7 +1077,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T18:30+01:00"
   },
@@ -1122,7 +1102,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T21:00+01:00"
   },
@@ -1279,11 +1260,11 @@
    ]
   },
   {
-   "id": "7787ecfc1a",
+   "id": "2668a0a144",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry - Chelsea",
+   "titel": "Coventry City - Chelsea",
    "start": "2026-12-27T14:50+01:00",
    "eind": "2026-12-27T17:30+01:00",
    "tijd_volgt": false,
@@ -1295,7 +1276,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-27T15:00+01:00"
   },
@@ -1343,11 +1325,11 @@
    ]
   },
   {
-   "id": "4329b917a5",
+   "id": "ec437458b7",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Man United - Nottingham Forest",
+   "titel": "Manchester United - Nottingham Forest",
    "start": "2026-12-27T17:20+01:00",
    "eind": "2026-12-27T20:00+01:00",
    "tijd_volgt": false,
@@ -1359,9 +1341,30 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-27T17:30+01:00"
+  },
+  {
+   "id": "09824d623c",
+   "sport": "football",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Pittsburgh Steelers - Carolina Panthers",
+   "start": "2026-12-27T19:00+01:00",
+   "eind": "2026-12-27T22:21+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   },
   {
    "id": "529ef3e16f",
@@ -1403,7 +1406,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-27T20:00+01:00"
   },
@@ -1473,6 +1477,26 @@
     "nhl"
    ],
    "aftrap": "2026-12-27T21:00+01:00"
+  },
+  {
+   "id": "f148798749",
+   "sport": "football",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Kansas City Chiefs - San Francisco 49ers",
+   "start": "2026-12-27T22:21+01:00",
+   "eind": "2026-12-28T01:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   },
   {
    "id": "91e3302fc2",
@@ -2033,11 +2057,11 @@
    ]
   },
   {
-   "id": "8fcdb1f3ca",
+   "id": "7e27dafa59",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Hull - Leeds",
+   "titel": "Hull City - Leeds United",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -2049,16 +2073,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
   {
-   "id": "e2021fce10",
+   "id": "e0124405f1",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Tottenham - Brighton",
+   "titel": "Tottenham Hotspur - Brighton",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -2070,7 +2095,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
@@ -2095,11 +2121,11 @@
    ]
   },
   {
-   "id": "9be82bf4fc",
+   "id": "2324b78a45",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Everton - Man City",
+   "titel": "Everton - Manchester City",
    "start": "2026-12-29T21:05+01:00",
    "eind": "2026-12-29T23:45+01:00",
    "tijd_volgt": false,
@@ -2111,7 +2137,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-29T21:15+01:00"
   },
@@ -2122,7 +2149,7 @@
    "competitie": "EFL Championship",
    "titel": "Southampton - West Ham United",
    "start": "2026-12-29T21:10+01:00",
-   "eind": "2026-12-30T00:15+01:00",
+   "eind": "2026-12-29T23:15+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -2284,11 +2311,11 @@
    ]
   },
   {
-   "id": "2976a107f7",
+   "id": "10a1efab79",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry - Brentford",
+   "titel": "Coventry City - Brentford",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -2300,7 +2327,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2321,7 +2349,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2342,16 +2371,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
   {
-   "id": "4d7ec23307",
+   "id": "bda9c03ecc",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Newcastle - Nottingham Forest",
+   "titel": "Newcastle United - Nottingham Forest",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -2363,7 +2393,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2384,7 +2415,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -2409,11 +2441,11 @@
    ]
   },
   {
-   "id": "193d0efc95",
+   "id": "cbabf8073a",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Ipswich - Chelsea",
+   "titel": "Ipswich Town - Chelsea",
    "start": "2026-12-30T21:05+01:00",
    "eind": "2026-12-30T23:45+01:00",
    "tijd_volgt": false,
@@ -2425,7 +2457,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -2552,11 +2585,11 @@
    ]
   },
   {
-   "id": "82120add1e",
+   "id": "771dcef0d3",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
-   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen",
+   "titel": "Garmisch-Partenkirchen: HS142: Mannen: Kwalificatie",
    "start": "2026-12-31T13:45+01:00",
    "eind": "2026-12-31T15:30+01:00",
    "tijd_volgt": false,
@@ -2896,7 +2929,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-01T21:00+01:00"
   },
@@ -2961,11 +2995,11 @@
    ]
   },
   {
-   "id": "a842158a72",
+   "id": "baa48fc779",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Cross-Country Skiing World Cup",
-   "titel": "Les Rousses: Vrouwen 20km Massastart Klassiek",
+   "titel": "Les Rousses: Mannen 20km Massastart Klassiek",
    "start": "2027-01-02T10:15+01:00",
    "eind": "2027-01-02T11:25+01:00",
    "tijd_volgt": false,
@@ -3130,16 +3164,17 @@
    }
   },
   {
-   "id": "eb5597492f",
+   "id": "c8133e8131",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
-   "titel": "Innsbruck: HS128: Vrouwen",
+   "titel": "Innsbruck: HS128 Mannen: Kwalificatie",
    "start": "2027-01-02T15:25+01:00",
    "eind": "2027-01-02T17:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 2"
+    "Eurosport 2",
+    "Eurosport 1"
    ],
    "soort": "live",
    "gratis": false,
@@ -3147,7 +3182,10 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo"
-   ]
+   ],
+   "vanaf": {
+    "Eurosport 1": "16:15"
+   }
   },
   {
    "id": "fdfa461eef",
@@ -3170,11 +3208,11 @@
    ]
   },
   {
-   "id": "9934f0165d",
+   "id": "58b4e83fb4",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich",
+   "titel": "Arsenal - Ipswich Town",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -3186,7 +3224,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3207,16 +3246,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
   {
-   "id": "c1a9b2587e",
+   "id": "f2f928ad7d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull",
+   "titel": "Sunderland - Hull City",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -3228,7 +3268,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3239,7 +3280,7 @@
    "competitie": "Premier League",
    "titel": "Brentford - Crystal Palace",
    "start": "2027-01-02T15:55+01:00",
-   "eind": "2027-01-02T18:25+01:00",
+   "eind": "2027-01-02T18:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -3251,7 +3292,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3274,7 +3316,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3297,26 +3340,6 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
-   ]
-  },
-  {
-   "id": "cf9701662c",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Innsbruck: HS128 Mannen: Kwalificatie",
-   "start": "2027-01-02T16:15+01:00",
-   "eind": "2027-01-02T17:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
    ]
   },
   {
@@ -3407,7 +3430,7 @@
    "competitie": "Premier League",
    "titel": "Bournemouth - Aston Villa",
    "start": "2027-01-02T18:25+01:00",
-   "eind": "2027-01-02T20:55+01:00",
+   "eind": "2027-01-02T20:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -3420,7 +3443,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T18:30+01:00"
   },
@@ -3519,7 +3543,7 @@
    "competitie": "Ligue 1",
    "titel": "AS Monaco - OGC Nice",
    "start": "2027-01-02T20:55+01:00",
-   "eind": "2027-01-03T00:30+01:00",
+   "eind": "2027-01-02T23:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -3738,26 +3762,6 @@
    ]
   },
   {
-   "id": "d0ac9f7d18",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "PDC European Tour",
-   "titel": "",
-   "start": "2027-01-03T13:00+01:00",
-   "eind": "2027-01-03T16:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
    "id": "6bb12b734c",
    "sport": "wielrennen",
    "sub": null,
@@ -3803,25 +3807,26 @@
    }
   },
   {
-   "id": "cde649c7e0",
+   "id": "09c09fef35",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
    "titel": "Chelsea - Newcastle United",
    "start": "2027-01-03T14:55+01:00",
-   "eind": "2027-01-03T17:25+01:00",
+   "eind": "2027-01-03T17:00+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV",
+    "Viaplay TV+",
     "Viaplay"
    ],
    "soort": "live",
-   "gratis": true,
+   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T15:00+01:00"
   },
@@ -3847,22 +3852,24 @@
    ]
   },
   {
-   "id": "0c16923f87",
+   "id": "c51f21109d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Ligue 1",
-   "titel": "Le Mans - Lyon",
+   "titel": "Le Mans FC - Olympique Lyon",
    "start": "2027-01-03T14:55+01:00",
-   "eind": "2027-01-03T17:30+01:00",
+   "eind": "2027-01-03T17:10+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "Viaplay TV",
     "Viaplay"
    ],
    "soort": "live",
-   "gratis": false,
+   "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "viaplay"
    ]
   },
@@ -3929,22 +3936,24 @@
    ]
   },
   {
-   "id": "1699eb54d5",
+   "id": "2bddca14e6",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Ligue 1",
-   "titel": "Lille - Strasbourg",
+   "titel": "Lille - RC Strasbourg",
    "start": "2027-01-03T17:10+01:00",
-   "eind": "2027-01-03T19:45+01:00",
+   "eind": "2027-01-03T19:15+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "Viaplay TV",
     "Viaplay"
    ],
    "soort": "live",
-   "gratis": false,
+   "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "viaplay"
    ]
   },
@@ -3969,25 +3978,26 @@
    ]
   },
   {
-   "id": "b3de6e8a48",
+   "id": "06a194af3f",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
    "titel": "Manchester City - Tottenham Hotspur",
    "start": "2027-01-03T17:25+01:00",
-   "eind": "2027-01-03T20:40+01:00",
+   "eind": "2027-01-03T19:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV",
+    "Viaplay TV+",
     "Viaplay"
    ],
    "soort": "live",
-   "gratis": true,
+   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T17:30+01:00"
   },
@@ -4055,26 +4065,6 @@
    ]
   },
   {
-   "id": "f9102fca34",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "PDC European Tour",
-   "titel": "",
-   "start": "2027-01-03T19:30+01:00",
-   "eind": "2027-01-03T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
    "id": "90bc85cf0b",
    "sport": "voetbal",
    "sub": null,
@@ -4102,7 +4092,7 @@
    "competitie": "Ligue 1",
    "titel": "RC Lens - Paris Saint-Germain",
    "start": "2027-01-03T20:40+01:00",
-   "eind": "2027-01-04T00:30+01:00",
+   "eind": "2027-01-03T22:45+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -4115,6 +4105,26 @@
    "bronnen": [
     "ziggogo",
     "viaplay"
+   ]
+  },
+  {
+   "id": "f4a6046ca2",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "2027 PDC World Darts Championship",
+   "titel": "",
+   "start": "2027-01-03T20:45+01:00",
+   "eind": "2027-01-03T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -4180,7 +4190,7 @@
    ]
   },
   {
-   "id": "06e9a1027f",
+   "id": "8b5de6c4d0",
    "sport": "tennis",
    "sub": null,
    "competitie": "2027 Bank of Hong Kong Tennis Open",
@@ -4189,6 +4199,7 @@
    "eind": "2027-01-05T06:00+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "Ziggo Sport",
     "Ziggo Sport 4"
    ],
    "soort": "live",
@@ -4222,12 +4233,12 @@
    ]
   },
   {
-   "id": "754e3138b6",
+   "id": "d7e7feb21a",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Turkish Super Cup Soccer",
    "titel": "Halve Finale: Galatasaray - Konyaspor",
-   "start": "2027-01-04T18:26+01:00",
+   "start": "2027-01-04T18:25+01:00",
    "eind": "2027-01-04T20:30+01:00",
    "tijd_volgt": false,
    "zenders": [
@@ -4272,7 +4283,7 @@
    "sub": null,
    "naam": "2027 PDC World Darts Championship",
    "start": "2026-12-22",
-   "eind": "2027-01-02",
+   "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
     "Viaplay TV",
@@ -4293,7 +4304,8 @@
     "f74245afe0",
     "f571ebdae6",
     "397184585a",
-    "6d14abac3b"
+    "6d14abac3b",
+    "f4a6046ca2"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4347,7 +4359,7 @@
     "0110c9238b",
     "2b4002654a",
     "f157333d06",
-    "a842158a72",
+    "baa48fc779",
     "cba724648e",
     "20d3b8e221"
    ],
@@ -4418,6 +4430,8 @@
     "9b4c7276f5",
     "b3211fdf12",
     "bd0ea7ec96",
+    "09824d623c",
+    "f148798749",
     "fc3031ce68",
     "f7c454d3ac",
     "ede4ab54b2",
@@ -4431,28 +4445,6 @@
    "niveau": null,
    "lopend": true,
    "eind_onbekend": true
-  },
-  {
-   "id": "golf-wtgl-golf-2026-12-22",
-   "sport": "golf",
-   "sub": null,
-   "naam": "WTGL Golf",
-   "start": "2026-12-22",
-   "eind": "2026-12-24",
-   "plaats": "",
-   "zenders": [
-    "Ziggo Sport 6"
-   ],
-   "uitzendingen": [
-    "470f6e6c6b",
-    "bc03ff80df",
-    "b9f599eee3",
-    "699ab2ac34"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
   },
   {
    "id": "basketbal-nba-2026-12-23",
@@ -4507,6 +4499,27 @@
     "eb303fbd0c",
     "7c739b8b7b",
     "3240801dbe"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "golf-wtgl-golf-2026-12-23",
+   "sport": "golf",
+   "sub": null,
+   "naam": "WTGL Golf",
+   "start": "2026-12-23",
+   "eind": "2026-12-24",
+   "plaats": "",
+   "zenders": [
+    "Ziggo Sport 6"
+   ],
+   "uitzendingen": [
+    "d4b217c81f",
+    "f91af20b92",
+    "ea3f5f9efa"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4620,11 +4633,10 @@
     "dd565d4b56",
     "a028e653ed",
     "243ee93a1e",
-    "82120add1e",
+    "771dcef0d3",
     "71e2729829",
     "7dc0d28a96",
-    "eb5597492f",
-    "cf9701662c",
+    "c8133e8131",
     "9911a3f25f"
    ],
    "bron": "gids",
@@ -4691,26 +4703,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "darts-pdc-european-tour-2027-01-03",
-   "sport": "darts",
-   "sub": null,
-   "naam": "PDC European Tour",
-   "start": "2027-01-03",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "uitzendingen": [
-    "d0ac9f7d18",
-    "f9102fca34"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "wielrennen-wereldbeker-zonhoven-2027-01-03",
    "sport": "wielrennen",
    "sub": null,
@@ -4739,10 +4731,11 @@
    "eind": "2027-01-04",
    "plaats": "",
    "zenders": [
+    "Ziggo Sport",
     "Ziggo Sport 4"
    ],
    "uitzendingen": [
-    "06e9a1027f"
+    "8b5de6c4d0"
    ],
    "bron": "gids",
    "niveau": null,
