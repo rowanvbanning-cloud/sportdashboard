@@ -1,5 +1,5 @@
 {
-  "_uitleg": "Per sport: 'zoek' = trefwoorden (regex, hoofdletters maken niet uit) in titel of ondertitel uit de tv-gids. 'uit' = wat er nooit in mag. 'alleen_als' = minstens één hiervan moet erin staan. Volgorde telt: de eerste sport die past, wint. 'standaard' = filterchip standaard aan (Rowan, 11-12: padel, darts, voetbal en tennis). 'volgorde' = volgorde van de chips in de app. 'alleen_zenders' = alleen op deze zenders (regex). 'vangnet' = alleen als geen andere sport op de titel past (Overig, 19-12: alle live sport op de sportzenders). Voetbal: sinds 19-12 alle live wedstrijden; de oude regels hieronder markeren de belangrijke (sub 'belangrijk'). 'samenvatting': false = alleen live, geen samenvattingen (de nieuwe sporten van 19-12; bij voetbal alleen samenvattingen van belangrijke wedstrijden).",
+  "_uitleg": "Per sport: 'zoek' = trefwoorden (regex, hoofdletters maken niet uit) in titel of ondertitel uit de tv-gids. 'uit' = wat er nooit in mag. 'alleen_als' = minstens één hiervan moet erin staan. Volgorde telt: de eerste sport die past, wint. 'standaard' = filterchip standaard aan (Rowan, 11-12: padel, darts, voetbal en tennis). 'volgorde' = volgorde van de chips in de app. 'alleen_zenders' = alleen op deze zenders (regex). 'vangnet' = alleen als geen andere sport op de titel past (Overig, 19-12: alle live sport op de sportzenders). Voetbal: sinds 19-12 alle live wedstrijden; de oude regels hieronder markeren de belangrijke (sub 'belangrijk'). 'samenvatting': false = alleen live, geen samenvattingen (de nieuwe sporten van 19-12; bij voetbal alleen samenvattingen van belangrijke wedstrijden). American football, basketbal en ijshockey stonden tot 22-12 samen onder Overig.",
   "samenvatting": "hoogtepunten|highlights|samenvatting",
   "volgorde": [
     "padel",
@@ -16,6 +16,9 @@
     "handbal",
     "golf",
     "vechtsport",
+    "football",
+    "basketbal",
+    "ijshockey",
     "overig"
   ],
   "sporten": {
@@ -345,6 +348,173 @@
         "darts"
       ]
     },
+    "football": {
+      "naam": "American football",
+      "standaard": false,
+      "zoek": [
+        "\\bNFL\\b",
+        "college football",
+        "\\bCFP\\b",
+        "american football"
+      ],
+      "alleen_zenders": [
+        "^(Ziggo Sport|ESPN|Eurosport|Viaplay)"
+      ],
+      "uit": [
+        "beschouwing",
+        "matchday",
+        "eretribune",
+        "vandaag",
+        "studio",
+        "magazine",
+        "journaal",
+        "goedemorgen",
+        "dit was het weekend",
+        "\\bdoc\\b",
+        "snooker",
+        "vrouwen",
+        "women",
+        "soccer",
+        "voetbal",
+        "praat",
+        "podcast",
+        "premium",
+        "hoogtepunten",
+        "highlights",
+        "samenvatting",
+        "show\\b",
+        "gameday",
+        "countdown",
+        "^ESPN live",
+        "\\| ESPN live",
+        "afscheid",
+        "talk",
+        "redzone",
+        "first take",
+        "big day",
+        "nba today",
+        "nfl live",
+        "blitz",
+        "kickoff",
+        "rondo",
+        "super bowl live"
+      ],
+      "samenvatting": false,
+      "alleen_als": [
+        "\\s[-–]\\s",
+        "\\bvs\\.?\\s",
+        "\\bbowl\\b"
+      ]
+    },
+    "basketbal": {
+      "naam": "Basketbal",
+      "standaard": false,
+      "zoek": [
+        "\\bNBA\\b",
+        "basketbal"
+      ],
+      "alleen_zenders": [
+        "^(Ziggo Sport|ESPN|Eurosport|Viaplay)"
+      ],
+      "uit": [
+        "beschouwing",
+        "matchday",
+        "eretribune",
+        "vandaag",
+        "studio",
+        "magazine",
+        "journaal",
+        "goedemorgen",
+        "dit was het weekend",
+        "\\bdoc\\b",
+        "snooker",
+        "vrouwen",
+        "women",
+        "soccer",
+        "voetbal",
+        "praat",
+        "podcast",
+        "premium",
+        "hoogtepunten",
+        "highlights",
+        "samenvatting",
+        "show\\b",
+        "gameday",
+        "countdown",
+        "^ESPN live",
+        "\\| ESPN live",
+        "afscheid",
+        "talk",
+        "redzone",
+        "first take",
+        "big day",
+        "nba today",
+        "nfl live",
+        "blitz",
+        "kickoff",
+        "rondo"
+      ],
+      "samenvatting": false,
+      "alleen_als": [
+        "\\s[-–]\\s",
+        "\\bvs\\.?\\s"
+      ]
+    },
+    "ijshockey": {
+      "naam": "IJshockey",
+      "standaard": false,
+      "zoek": [
+        "\\bNHL\\b",
+        "ijshockey",
+        "ice hockey"
+      ],
+      "alleen_zenders": [
+        "^(Ziggo Sport|ESPN|Eurosport|Viaplay)"
+      ],
+      "uit": [
+        "beschouwing",
+        "matchday",
+        "eretribune",
+        "vandaag",
+        "studio",
+        "magazine",
+        "journaal",
+        "goedemorgen",
+        "dit was het weekend",
+        "\\bdoc\\b",
+        "snooker",
+        "vrouwen",
+        "women",
+        "soccer",
+        "voetbal",
+        "praat",
+        "podcast",
+        "premium",
+        "hoogtepunten",
+        "highlights",
+        "samenvatting",
+        "show\\b",
+        "gameday",
+        "countdown",
+        "^ESPN live",
+        "\\| ESPN live",
+        "afscheid",
+        "talk",
+        "redzone",
+        "first take",
+        "big day",
+        "nba today",
+        "nfl live",
+        "blitz",
+        "kickoff",
+        "rondo"
+      ],
+      "samenvatting": false,
+      "alleen_als": [
+        "\\s[-–]\\s",
+        "\\bvs\\.?\\s"
+      ]
+    },
     "overig": {
       "naam": "Overig",
       "standaard": false,
@@ -391,7 +561,8 @@
         "nfl live",
         "blitz",
         "kickoff",
-        "rondo"
+        "rondo",
+        "super bowl live"
       ],
       "samenvatting": false,
       "alleen_als": [

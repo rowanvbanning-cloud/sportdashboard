@@ -20,7 +20,8 @@ def fouten(item, sporten, zenders):
         f.append(f"onbekende soort {item['soort']}")
     if item["status"] not in STATUSSEN:
         f.append(f"onbekende status {item['status']}")
-    if not item["zenders"] or any(z not in zenders for z in item["zenders"]):
+    # zonder zender mag alleen als dat er eerlijk bij staat (status onzeker)
+    if (not item["zenders"] and item["status"] != "onzeker") or any(z not in zenders for z in item["zenders"]):
         f.append(f"onbekende of lege zender {item['zenders']}")
     if not item["bronnen"]:
         f.append("geen bron")

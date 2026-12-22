@@ -197,6 +197,9 @@
    "tvgids": "viaplaytvplus",
    "kanaal": 432
   },
+  "Viaplay": {
+   "dienst": "viaplay"
+  },
   "Eurosport 1": {
    "dienst": "hbo_max",
    "ziggogo": [

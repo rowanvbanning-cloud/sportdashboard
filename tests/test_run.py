@@ -56,7 +56,9 @@ class Run(unittest.TestCase):
                     mock.patch.object(run.nos, "haal", fout), mock.patch.object(run.padel, "toernooien", fout), \
                     mock.patch.object(run.uefa, "champions_league", fout), mock.patch.object(run.wta, "wta", fout), \
                     mock.patch.object(run.umb, "umb", fout), mock.patch.object(run.wnt, "wnt", fout), \
-                    mock.patch.object(run.f1, "f1", fout), mock.patch.object(run.viaplay, "darts", fout):
+                    mock.patch.object(run.f1, "f1", fout), mock.patch.object(run.viaplay, "haal", fout), \
+                    mock.patch.object(run.ziggosport, "haal", fout), \
+                    mock.patch.multiple(run.competities, premier_league=fout, nhl=fout, eredivisie=fout):
                 self.assertEqual(run.main([]), 1)
             nieuw = json.loads(schema.read_text())
             self.assertTrue(nieuw["update_mislukt"])

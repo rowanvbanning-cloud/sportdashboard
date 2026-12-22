@@ -11,6 +11,9 @@
 """
 import datetime as dt
 import re
+import unicodedata
+
+from .teams import andere_ploeg, zelfde_wedstrijd
 
 TOL = dt.timedelta(minutes=15)
 ZWAK = re.compile(r"^\s*\d*\s*$")  # Ziggo GO geeft soms een lege titel of alleen een nummer ("17")
@@ -23,7 +26,8 @@ def aaneen(items):
     (tvgids.nl knipt een lange uitzending soms op in blokken van 45 minuten)."""
     uit, gezien = [], set()
     for x in sorted(items, key=lambda i: (i["bron"], i["zender"], i["start"] or dt.datetime.min.replace(tzinfo=dt.timezone.utc))):
-        sleutel = (x["bron"], x["zender"], x["start"], x.get("datum"))
+        # de stream van Viaplay toont meer wedstrijden tegelijk, een tv-zender maar één
+        sleutel = (x["bron"], x["zender"], x["start"], x.get("datum"), x["sub"] if x["bron"] == "viaplay" else "")
         if sleutel in gezien:
             continue
         gezien.add(sleutel)
@@ -42,7 +46,8 @@ def _nieuw(k, status, bronnen):
     return {"sport": k["sport"], "sub": k["sub_sport"], "competitie": k["competitie"],
             "titel": k["weergave"], "start": k["start"], "eind": k["eind"],
             "datum": k.get("datum"), "zenders": [k["zender"]], "soort": k["soort"],
-            "status": status, "afwijking": None, "bronnen": list(bronnen), "teams": k["teams"]}
+            "status": status, "afwijking": None, "bronnen": list(bronnen), "teams": k["teams"],
+            "ploegen": k.get("ploegen") or list(k["teams"])}
 
 
 def tvgids_ronde(t):
@@ -56,6 +61,37 @@ def tvgids_ronde(t):
 def _past(a, b):
     return a["zender"] == b["zender"] and a["sport"] == b["sport"] \
         and a["start"] and b["start"] and abs(a["start"] - b["start"]) <= TOL
+
+
+def _kenmerk(*teksten):
+    """Woorden die zeggen wélk evenement het is, meestal de plaats: 'Wereldbeker Gavere (v)' -> gavere."""
+    s = unicodedata.normalize("NFKD", " ".join(teksten)).encode("ascii", "ignore").decode().lower()
+    return {w for w in re.split(r"[^a-z0-9]+", s) if len(w) >= 4} - ALGEMEEN
+
+
+ALGEMEEN = {"wereldbeker", "world", "schaatsen", "speed", "skating", "cyclo", "cross", "veldrijden",
+            "mannen", "vrouwen", "finale", "live", "sport", "sprint", "allround"}
+
+
+def _geslacht(tekst):
+    v = bool(re.search(r"\(v\)|vrouwen", tekst, re.I))
+    m = bool(re.search(r"\(m\)|\bmannen", tekst, re.I))
+    return "vrouwen" if v and not m else "mannen" if m and not v else None
+
+
+def _nos_bij(o, uitz):
+    """Dezelfde koers bij NOS en op Eurosport: zelfde sport, binnen 15 minuten, zelfde plaats."""
+    plaats = _kenmerk(o["titel"], o["sub"])
+    raak = [u for u in uitz if u["sport"] == o["sport"] and u["start"] and u["soort"] == "live"
+            and abs(u["start"] - o["start"]) <= TOL and "NOS Live" not in u["zenders"]
+            and plaats & _kenmerk(u["competitie"], u["titel"])]
+    return min(raak, key=lambda u: abs(u["start"] - o["start"]), default=None)
+
+
+def _viaplay_bij(v, uitz):
+    raak = [u for u in uitz if u["sport"] == v["sport"] and u["start"] and u["soort"] == "live"
+            and abs(u["start"] - v["start"]) <= OMTREK and zelfde_wedstrijd(u["ploegen"], v["ploegen"])]
+    return min(raak, key=lambda u: abs(u["start"] - v["start"]), default=None)
 
 
 def samenvoegen(kandidaten, tz, npo_zenders=("NPO 1", "NPO 2", "NPO 3")):
@@ -80,6 +116,10 @@ def samenvoegen(kandidaten, tz, npo_zenders=("NPO 1", "NPO 2", "NPO 3")):
             gebruikt.update(id(t) for t in gelijk)
             if ZWAK.match(u["titel"] or ""):
                 u["titel"] = next((r for r in map(tvgids_ronde, gelijk) if r), u["titel"])
+            ander = next((a for a in (andere_ploeg(z.get("ploegen") or [], t.get("ploegen") or []) for t in gelijk) if a), None)
+            if ander:  # 23-12: Ziggo GO zei Louisiana, tvgids.nl Louisville
+                u["status"], u["afwijking"] = "onzeker", f"tvgids.nl noemt {ander}"
+                conflicten += 1
         else:
             anders = [t for t in tvg if id(t) not in bij_ziggo and id(t) not in gebruikt
                       and t["zender"] == z["zender"] and t["sport"] == z["sport"]
@@ -113,8 +153,31 @@ def samenvoegen(kandidaten, tz, npo_zenders=("NPO 1", "NPO 2", "NPO 3")):
             u["zenders"].append("NOS Live")
             u["bronnen"].append("nos")
             u["status"], u["afwijking"] = "bevestigd", None
-        else:
+            continue
+        u = _nos_bij(o, uitz)
+        if not u:
             uitz.append(_nieuw(o, "bevestigd", ["nos"]))
+            continue
+        gids, nos = _geslacht(f"{u['competitie']} {u['titel']}"), _geslacht(o["titel"])
+        u["zenders"].append("NOS Live")
+        u["bronnen"].append("nos")
+        u["status"], u["afwijking"] = "bevestigd", None
+        if gids and nos and gids != nos:
+            u["competitie"], u["titel"] = o["competitie"], o["weergave"]
+            u["status"], u["afwijking"] = "onzeker", f"NOS zegt {nos}, {u['zenders'][0]} zegt {gids}"
+            conflicten += 1
+
+    for v in per_bron.get("viaplay", []):
+        if v["soort"] is None:
+            continue
+        u = _viaplay_bij(v, uitz)
+        if not u:
+            uitz.append(_nieuw(v, "bevestigd", ["viaplay"]))
+            continue
+        u["zenders"].append("Viaplay")
+        u["bronnen"].append("viaplay")
+        if u["zenders"][0].startswith("Viaplay") and abs(u["start"] - v["start"]) <= TOL:
+            u["status"], u["afwijking"] = "bevestigd", None
 
     for p in per_bron.get("padel", []):
         uitz.append(_nieuw(p, "bevestigd", ["padel"]))

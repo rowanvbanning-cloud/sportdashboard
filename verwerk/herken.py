@@ -94,6 +94,12 @@ class Herkenner:
     def sport(self, item):
         """Geeft (sport, sub) of None."""
         tekst = f"{item['titel']} | {item['sub']}"
+        if item.get("sport") in self.sporten:  # de bron noemt de sport zelf (Viaplay)
+            sleutel = item["sport"]
+            if _zoek(self.sporten[sleutel].get("uit", []), tekst):
+                return None
+            top = sleutel == "voetbal" and self.belangrijk(tekst, teams(item["sub"]), item["start"])
+            return sleutel, "belangrijk" if top else None
         geraakt = False  # een sport herkende de titel: dan nooit alsnog in het vangnet (snooker blijft eruit)
         for sleutel, s in self.sporten.items():
             if s.get("vangnet") and geraakt:
@@ -135,4 +141,4 @@ class Herkenner:
         comp, titel = splits(item)
         ploegen = teams(item["sub"] or item["titel"])
         return {**item, "sport": gevonden[0], "sub_sport": gevonden[1], "soort": soort,
-                "competitie": comp, "weergave": titel, "teams": [norm(t) for t in ploegen]}
+                "competitie": comp, "weergave": titel, "teams": [norm(t) for t in ploegen], "ploegen": ploegen}
