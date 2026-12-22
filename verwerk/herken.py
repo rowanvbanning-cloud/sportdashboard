@@ -114,7 +114,7 @@ class Herkenner:
             if "alleen_zenders" in s and not _zoek(s["alleen_zenders"], item["zender"]):
                 continue
             if sleutel == "voetbal":
-                # Sinds 19-12 alle live wedstrijden (Rowan: "er staan heel veel dingen niet in");
+                # Sinds 19-12 alle live wedstrijden;
                 # de belangrijke krijgen sub "belangrijk", zodat de app daarop kan filteren.
                 ploegen = teams(item["sub"] or item["titel"])
                 if self.belangrijk(tekst, ploegen, item["start"]):

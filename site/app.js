@@ -1,5 +1,5 @@
 "use strict";
-/* Ontwerp 1, het vertrekbord (Rowan 22-12-2026). Eén lijst op tijd: links de tijd, rechts waar je het ziet.
+/* Ontwerp 1, het vertrekbord (22-12-2026). Eén lijst op tijd: links de tijd, rechts waar je het ziet.
    Geen klok (die staat op de telefoon), één zender per regel, geen "gratis". Alle zenders staan in het detailvel. */
 const TZ = "Europe/Amsterdam";
 const OPSLAG = "sportdashboard.bord.v1";
@@ -119,7 +119,7 @@ const BRON = { ziggogo: "Ziggo GO", tvgids: "tvgids.nl", nos: "NOS", padel: "Pre
   ziggosport: "ziggosport.nl", premierleague: "de Premier League", eredivisie: "het eredivisieschema", nhl: "de NHL" };
 // Viaplay TV en TV+ zenden meestal hetzelfde uit: samen één zender, "Viaplay".
 const zenderNaam = (z) => kortZender(z).replace(/^Viaplay TV\+?$/, "Viaplay").replace("NOS Live", "NOS");
-function zenderKeus(u) {   // één zender: eerst wat Rowan kan kijken, dan wat een kanaalnummer heeft
+function zenderKeus(u) {   // één zender: eerst wat je zelf hebt, dan wat een kanaalnummer heeft
   const p = (z) => (st.diensten[zenders.zenders[z]?.dienst] === false ? 2 : 0) + (kanaal(z) ? 0 : 1);
   return [...u.zenders].sort((a, b) => p(a) - p(b))[0];
 }
@@ -244,7 +244,7 @@ function toernooien(nu) {
 /* ---------- kop, dagen en sporten ---------- */
 const GIDSNAAM = { ziggogo: "Ziggo GO", tvgids: "tvgids.nl", nos: "NOS", viaplay: "Viaplay", ziggosport: "ziggosport.nl", "padel-schema": "Premier Padel" };
 const moment = (d, nu) => sleutel(d) === sleutel(nu) ? fTijd.format(d) : `${fKort.format(d)} ${fTijd.format(d)}`;
-// Eén klein icoon naast zoeken (Rowan 22-12-2026): groen vinkje, of oranje uitroepteken na 12 uur. Tikken geeft de uitleg.
+// Eén klein icoon naast zoeken (22-12-2026): groen vinkje, of oranje uitroepteken na 12 uur. Tikken geeft de uitleg.
 function versheid(nu) {
   const b = data.bijgewerkt ? new Date(data.bijgewerkt) : null;
   const goed = (x) => data.laatst_goed?.[x] ? new Date(data.laatst_goed[x]) : null;
@@ -423,7 +423,14 @@ $("#inhoud").addEventListener("touchend", (e) => {
 });
 
 /* ---------- gegevens ---------- */
-const haal = (p) => fetch(p, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(p); return r.json(); });
+// De gegevens komen van andere sites. sport, id, soort en status belanden in de opmaak, dus daar mogen alleen letters, cijfers en
+// streepjes in; alle andere tekst gaat bij het tekenen door esc().
+const code = (t) => (t == null ? t : String(t).replace(/[^\w-]/g, ""));
+const veilig = (d) => {
+  for (const u of [...(d.uitzendingen ?? []), ...(d.toernooien ?? [])]) for (const k of ["sport", "id", "soort", "status"]) if (k in u) u[k] = code(u[k]);
+  return d;
+};
+const haal = (p) => fetch(p, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(p); return r.json(); }).then(veilig);
 let laatst = 0;
 async function ververs() {
   if (Date.now() - laatst < 60e3) return;

@@ -1,4 +1,4 @@
-/* Ontwerp 1, het vertrekbord (Rowan 22-12-2026): licht, op tijd, kleur alleen voor vandaag en live. */
+/* Ontwerp 1, het vertrekbord (22-12-2026): licht, op tijd, kleur alleen voor vandaag en live. */
 :root {
   color-scheme: light;
   --achter: #fbfbf8; --vlak: #eeefe9; --tekst: #101418; --zacht: #5b6167; --vaag: #a3a69f; --lijn: #d9dad3;

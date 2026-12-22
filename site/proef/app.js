@@ -1,7 +1,5 @@
 "use strict";
-/* Proef 19-12-2026 (Rowan: "hoe kunnen we de app mooier maken, duidelijker maken, beter maken, verder vooruit kijken, beter
-   overzicht krijgen, makkelijker dingen aanklikken"). Zelfde data als de app (../data, ../config); de verbeterpunten en de
-   bronnen erachter staan in PLAN.md, kopje "Proef 19-12". */
+/* Proef 19-12-2026: mooier, duidelijker en verder vooruit kijken. Zelfde data als de app (../data, ../config). */
 
 const TZ = "Europe/Amsterdam";
 const OPSLAG = "sportdashboard.proef.v1";
@@ -381,7 +379,14 @@ $("#inhoud").addEventListener("touchend", (e) => {
 });
 
 /* ---------- gegevens ---------- */
-const haal = (p) => fetch(p, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(p); return r.json(); });
+// De gegevens komen van andere sites. sport, id, soort en status belanden in de opmaak, dus daar mogen alleen letters, cijfers en
+// streepjes in; alle andere tekst gaat bij het tekenen door esc().
+const code = (t) => (t == null ? t : String(t).replace(/[^\w-]/g, ""));
+const veilig = (d) => {
+  for (const u of [...(d.uitzendingen ?? []), ...(d.toernooien ?? [])]) for (const k of ["sport", "id", "soort", "status"]) if (k in u) u[k] = code(u[k]);
+  return d;
+};
+const haal = (p) => fetch(p, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(p); return r.json(); }).then(veilig);
 let laatst = 0;
 async function ververs() {
   if (Date.now() - laatst < 60e3) return;
