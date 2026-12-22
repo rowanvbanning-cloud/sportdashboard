@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-22T20:02+01:00",
+ "bijgewerkt": "2026-12-22T21:00+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-22T20:02+01:00",
-  "wta": "2026-12-22T20:02+01:00",
-  "tvgids": "2026-12-22T20:02+01:00",
-  "nos": "2026-12-22T20:02+01:00",
-  "uefa": "2026-12-22T20:02+01:00",
-  "nhl": "2026-12-22T20:02+01:00",
-  "eredivisie": "2026-12-22T20:02+01:00",
-  "umb": "2026-12-22T20:02+01:00",
-  "f1": "2026-12-22T20:02+01:00",
-  "padel-kalender": "2026-12-22T20:02+01:00",
-  "wnt": "2026-12-22T20:02+01:00",
-  "viaplay": "2026-12-22T20:02+01:00",
-  "ziggosport": "2026-12-22T20:02+01:00",
-  "ziggogo": "2026-12-22T20:02+01:00",
-  "padel-schema": "2026-12-22T20:02+01:00"
+  "premierleague": "2026-12-22T21:00+01:00",
+  "wta": "2026-12-22T21:00+01:00",
+  "tvgids": "2026-12-22T21:00+01:00",
+  "nos": "2026-12-22T21:00+01:00",
+  "uefa": "2026-12-22T21:00+01:00",
+  "nhl": "2026-12-22T21:00+01:00",
+  "eredivisie": "2026-12-22T21:00+01:00",
+  "umb": "2026-12-22T21:00+01:00",
+  "f1": "2026-12-22T21:00+01:00",
+  "padel-kalender": "2026-12-22T21:00+01:00",
+  "wnt": "2026-12-22T21:00+01:00",
+  "viaplay": "2026-12-22T21:00+01:00",
+  "ziggosport": "2026-12-22T21:00+01:00",
+  "ziggogo": "2026-12-22T21:00+01:00",
+  "padel-schema": "2026-12-22T21:00+01:00"
  },
  "uitzendingen": [
   {
@@ -2308,6 +2308,25 @@
     "premierleague"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
+  },
+  {
+   "id": "0ae9500ea5",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Manchester United - Sunderland",
+   "start": "2026-12-30T20:30+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "zender nog onbekend",
+   "bronnen": [
+    "premierleague"
+   ],
+   "aftrap": "2026-12-30T20:30+01:00"
   },
   {
    "id": "a32c9f2885",
