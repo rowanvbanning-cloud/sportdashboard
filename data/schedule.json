@@ -1,51 +1,25 @@
 {
- "bijgewerkt": "2026-12-23T00:52+01:00",
+ "bijgewerkt": "2026-12-23T01:50+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-23T00:52+01:00",
-  "wta": "2026-12-23T00:52+01:00",
-  "tvgids": "2026-12-23T00:52+01:00",
-  "nos": "2026-12-23T00:52+01:00",
-  "uefa": "2026-12-23T00:52+01:00",
-  "nhl": "2026-12-23T00:52+01:00",
-  "eredivisie": "2026-12-23T00:52+01:00",
-  "umb": "2026-12-23T00:52+01:00",
-  "f1": "2026-12-23T00:52+01:00",
-  "padel-kalender": "2026-12-23T00:52+01:00",
-  "wnt": "2026-12-23T00:52+01:00",
-  "viaplay": "2026-12-23T00:52+01:00",
-  "ziggosport": "2026-12-23T00:52+01:00",
-  "ziggogo": "2026-12-23T00:52+01:00",
-  "padel-schema": "2026-12-23T00:52+01:00"
+  "premierleague": "2026-12-23T01:50+01:00",
+  "wta": "2026-12-23T01:50+01:00",
+  "tvgids": "2026-12-23T01:50+01:00",
+  "nos": "2026-12-23T01:50+01:00",
+  "uefa": "2026-12-23T01:50+01:00",
+  "nhl": "2026-12-23T01:50+01:00",
+  "eredivisie": "2026-12-23T01:50+01:00",
+  "umb": "2026-12-23T01:50+01:00",
+  "f1": "2026-12-23T01:50+01:00",
+  "padel-kalender": "2026-12-23T01:50+01:00",
+  "wnt": "2026-12-23T01:50+01:00",
+  "viaplay": "2026-12-23T01:50+01:00",
+  "ziggosport": "2026-12-23T01:50+01:00",
+  "ziggogo": "2026-12-23T01:50+01:00",
+  "padel-schema": "2026-12-23T01:50+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "1b135857f1",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-22T19:55+01:00",
-   "eind": "2026-12-23T01:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Dirk van Duijvenbode – Raymond van Barneveld",
-    "Gary Anderson – Michael Smith",
-    "Gian van Veen – Henry Coates",
-    "Ross Smith – Rob Owen"
-   ]
-  },
   {
    "id": "6fd4dde1c5",
    "sport": "football",
@@ -64,26 +38,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "0172e930c9",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "Alpineskiën",
-   "titel": "Wereldbeker Courchevel (v) · Slalom Run 2",
-   "start": "2026-12-23T00:01+01:00",
-   "eind": "2026-12-23T01:01+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
     "tvgids"
    ]
   },
@@ -512,7 +466,7 @@
    "competitie": "NBA",
    "titel": "NL: New York Knicks - San Antonio Spurs",
    "start": "2026-12-25T18:00+01:00",
-   "eind": "2026-12-25T20:32+01:00",
+   "eind": "2026-12-25T20:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN",
@@ -4363,41 +4317,6 @@
  ],
  "toernooien": [
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-22",
-   "sport": "darts",
-   "sub": null,
-   "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-22",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+",
-    "Viaplay"
-   ],
-   "uitzendingen": [
-    "96ef93b82c",
-    "4fb8bbd394",
-    "f74e35acea",
-    "e36da11f03",
-    "c094225be7",
-    "ce20106172",
-    "36d261d929",
-    "71579bf754",
-    "e086dded0b",
-    "eab9dd7ac5",
-    "f571ebdae6",
-    "397184585a",
-    "6d14abac3b",
-    "f4a6046ca2",
-    "1b135857f1"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "football-live-college-football-2026-12-22",
    "sport": "football",
    "sub": null,
@@ -4455,6 +4374,39 @@
    "eind_onbekend": true
   },
   {
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-23",
+   "sport": "darts",
+   "sub": null,
+   "naam": "2027 PDC World Darts Championship",
+   "start": "2026-12-23",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay TV+"
+   ],
+   "uitzendingen": [
+    "96ef93b82c",
+    "4fb8bbd394",
+    "f74e35acea",
+    "e36da11f03",
+    "c094225be7",
+    "ce20106172",
+    "36d261d929",
+    "71579bf754",
+    "e086dded0b",
+    "eab9dd7ac5",
+    "f571ebdae6",
+    "397184585a",
+    "6d14abac3b",
+    "f4a6046ca2"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
    "id": "handbal-bundesliga-2026-12-23",
    "sport": "handbal",
    "sub": null,
@@ -4500,8 +4452,7 @@
     "f157333d06",
     "baa48fc779",
     "cba724648e",
-    "20d3b8e221",
-    "0172e930c9"
+    "20d3b8e221"
    ],
    "bron": "gids",
    "niveau": null,
