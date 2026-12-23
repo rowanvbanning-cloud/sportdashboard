@@ -1,5 +1,5 @@
 {
- "run": "2026-12-23T22:09+01:00",
+ "run": "2026-12-23T23:07+01:00",
  "bronnen": {
   "premierleague": {
    "ok": true,
@@ -51,11 +51,11 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9251
+   "items": 9255
   },
   "tvgids": {
    "ok": true,
-   "items": 5033
+   "items": 5039
   },
   "padel-schema": {
    "ok": true,
@@ -77,9 +77,9 @@
   "alleen op ziggosport.nl: 06-01 02:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 06-01 03:00 Ziggo Sport 6 TGL Golf League: Atlanta Drive GC - The Bay Golf Club"
  ],
- "uitzendingen": 214,
+ "uitzendingen": 212,
  "onzeker": 4,
  "conflicten": 3,
- "toernooien": 70,
+ "toernooien": 69,
  "ongeldig": []
 }

@@ -1,45 +1,25 @@
 {
- "bijgewerkt": "2026-12-23T22:09+01:00",
+ "bijgewerkt": "2026-12-23T23:07+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-23T22:09+01:00",
-  "wta": "2026-12-23T22:09+01:00",
-  "tvgids": "2026-12-23T22:09+01:00",
-  "nos": "2026-12-23T22:09+01:00",
-  "uefa": "2026-12-23T22:09+01:00",
-  "nhl": "2026-12-23T22:09+01:00",
-  "eredivisie": "2026-12-23T22:09+01:00",
-  "umb": "2026-12-23T22:09+01:00",
-  "f1": "2026-12-23T22:09+01:00",
-  "padel-kalender": "2026-12-23T22:09+01:00",
-  "wnt": "2026-12-23T22:09+01:00",
-  "viaplay": "2026-12-23T22:09+01:00",
-  "ziggosport": "2026-12-23T22:09+01:00",
-  "ziggogo": "2026-12-23T22:09+01:00",
-  "padel-schema": "2026-12-23T22:09+01:00"
+  "premierleague": "2026-12-23T23:07+01:00",
+  "wta": "2026-12-23T23:07+01:00",
+  "tvgids": "2026-12-23T23:07+01:00",
+  "nos": "2026-12-23T23:07+01:00",
+  "uefa": "2026-12-23T23:07+01:00",
+  "nhl": "2026-12-23T23:07+01:00",
+  "eredivisie": "2026-12-23T23:07+01:00",
+  "umb": "2026-12-23T23:07+01:00",
+  "f1": "2026-12-23T23:07+01:00",
+  "padel-kalender": "2026-12-23T23:07+01:00",
+  "wnt": "2026-12-23T23:07+01:00",
+  "viaplay": "2026-12-23T23:07+01:00",
+  "ziggosport": "2026-12-23T23:07+01:00",
+  "ziggogo": "2026-12-23T23:07+01:00",
+  "padel-schema": "2026-12-23T23:07+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "b828d74453",
-   "sport": "handbal",
-   "sub": null,
-   "competitie": "Bundesliga",
-   "titel": "Melsungen - Rhein-Neckar Löwen",
-   "start": "2026-12-23T19:55+01:00",
-   "eind": "2026-12-23T22:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
   {
    "id": "4fb8bbd394",
    "sport": "darts",
@@ -85,27 +65,6 @@
    "gratis": false,
    "status": "onzeker",
    "afwijking": "tvgids.nl noemt Louisville",
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "0d92e662fa",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Madonna di Campiglio: Slalom: Run 2: Mannen",
-   "start": "2026-12-23T20:30+01:00",
-   "eind": "2026-12-23T22:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
    "bronnen": [
     "ziggogo",
     "tvgids"
@@ -4624,59 +4583,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "handbal-bundesliga-2026-12-23",
-   "sport": "handbal",
-   "sub": null,
-   "naam": "Bundesliga",
-   "start": "2026-12-23",
-   "eind": "2026-12-23",
-   "plaats": "",
-   "zenders": [
-    "Viaplay"
-   ],
-   "uitzendingen": [
-    "b828d74453"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-23",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Alpine Ski World Cup",
-   "start": "2026-12-23",
-   "eind": "2027-01-05",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "0d92e662fa",
-    "7646583dba",
-    "bbc1579a49",
-    "48b7e485f4",
-    "617ac6ea4c",
-    "0450478d7c",
-    "9599b44c4c",
-    "ead441a59a",
-    "ad860b5ab9",
-    "0bde6f1940",
-    "c0bfe9d506",
-    "d56c67ef70",
-    "b17a07994f",
-    "7c08f620fc",
-    "0110c9238b"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
    "id": "football-live-college-football-2026-12-23",
    "sport": "football",
    "sub": null,
@@ -4898,6 +4804,39 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-28",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Alpine Ski World Cup",
+   "start": "2026-12-28",
+   "eind": "2027-01-05",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "7646583dba",
+    "bbc1579a49",
+    "48b7e485f4",
+    "617ac6ea4c",
+    "0450478d7c",
+    "9599b44c4c",
+    "ead441a59a",
+    "ad860b5ab9",
+    "0bde6f1940",
+    "c0bfe9d506",
+    "d56c67ef70",
+    "b17a07994f",
+    "7c08f620fc",
+    "0110c9238b"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "wintersport-fis-ski-jumping-2026-12-28",
