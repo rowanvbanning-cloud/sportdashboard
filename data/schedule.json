@@ -1,45 +1,42 @@
 {
- "bijgewerkt": "2026-12-23T23:07+01:00",
+ "bijgewerkt": "2026-12-24T00:06+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-23T23:07+01:00",
-  "wta": "2026-12-23T23:07+01:00",
-  "tvgids": "2026-12-23T23:07+01:00",
-  "nos": "2026-12-23T23:07+01:00",
-  "uefa": "2026-12-23T23:07+01:00",
-  "nhl": "2026-12-23T23:07+01:00",
-  "eredivisie": "2026-12-23T23:07+01:00",
-  "umb": "2026-12-23T23:07+01:00",
-  "f1": "2026-12-23T23:07+01:00",
-  "padel-kalender": "2026-12-23T23:07+01:00",
-  "wnt": "2026-12-23T23:07+01:00",
-  "viaplay": "2026-12-23T23:07+01:00",
-  "ziggosport": "2026-12-23T23:07+01:00",
-  "ziggogo": "2026-12-23T23:07+01:00",
-  "padel-schema": "2026-12-23T23:07+01:00"
+  "premierleague": "2026-12-24T00:06+01:00",
+  "wta": "2026-12-24T00:06+01:00",
+  "tvgids": "2026-12-24T00:06+01:00",
+  "nos": "2026-12-24T00:06+01:00",
+  "uefa": "2026-12-24T00:06+01:00",
+  "nhl": "2026-12-24T00:06+01:00",
+  "eredivisie": "2026-12-24T00:06+01:00",
+  "umb": "2026-12-24T00:06+01:00",
+  "f1": "2026-12-24T00:06+01:00",
+  "padel-kalender": "2026-12-24T00:06+01:00",
+  "wnt": "2026-12-24T00:06+01:00",
+  "viaplay": "2026-12-24T00:06+01:00",
+  "ziggosport": "2026-12-24T00:06+01:00",
+  "ziggogo": "2026-12-24T00:06+01:00",
+  "padel-schema": "2026-12-24T00:06+01:00"
  },
  "uitzendingen": [
   {
-   "id": "4fb8bbd394",
+   "id": "a4b22413dc",
    "sport": "darts",
    "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 13: Tweede Ronde",
-   "start": "2026-12-23T20:00+01:00",
-   "eind": "2026-12-24T00:00+01:00",
+   "competitie": "WK darts",
+   "titel": "",
+   "start": "2026-12-23T19:55+01:00",
+   "eind": "2026-12-24T01:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
+    "Viaplay"
    ],
    "soort": "live",
-   "gratis": true,
+   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids",
     "viaplay"
    ],
    "partijen": [
@@ -47,27 +44,6 @@
     "Ryan Searle – Cam Crabtree",
     "Michael van Gerwen – Keane Barry",
     "Damon Heta – Dave Chisnall"
-   ]
-  },
-  {
-   "id": "edc2228a6a",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "New Orleans Bowl: Jacksonville State - Louisiana",
-   "start": "2026-12-23T20:00+01:00",
-   "eind": "2026-12-23T23:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "tvgids.nl noemt Louisville",
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -109,8 +85,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
-    "ziggosport"
+    "tvgids"
    ]
   },
   {
@@ -173,8 +148,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
-    "ziggosport"
+    "tvgids"
    ]
   },
   {
@@ -2186,7 +2160,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2206,7 +2181,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2226,7 +2202,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2246,7 +2223,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2266,7 +2244,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2286,7 +2265,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2306,7 +2286,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4547,41 +4528,395 @@
    "bronnen": [
     "ziggogo"
    ]
-  }
- ],
- "toernooien": [
+  },
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-23",
-   "sport": "darts",
+   "id": "00a94007fc",
+   "sport": "basketbal",
    "sub": null,
-   "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-23",
-   "eind": "2027-01-03",
-   "plaats": "",
+   "competitie": "NBA",
+   "titel": "Houston Rockets - Minnesota Timberwolves",
+   "start": "2027-01-06T02:00+01:00",
+   "eind": "2027-01-06T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "078097f2b4",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Vrouwen",
+   "start": "2027-01-06T02:00+01:00",
+   "eind": "2027-01-06T07:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "3db58a3c33",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "TGL Golf",
+   "titel": "Atlanta Drive GC - The Bay Golf Club",
+   "start": "2027-01-06T03:00+01:00",
+   "eind": "2027-01-06T05:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 6"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "b04060de9f",
+   "sport": "ijshockey",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Utah Mammoth - Ottawa Senators",
+   "start": "2027-01-06T03:00+01:00",
+   "eind": "2027-01-06T05:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "nhl"
+   ],
+   "aftrap": "2027-01-06T03:00+01:00"
+  },
+  {
+   "id": "1253862f35",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Dag 4, Mannen",
+   "start": "2027-01-06T04:00+01:00",
+   "eind": "2027-01-06T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "70d03663af",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Bank of Hong Kong Tennis Open",
+   "titel": "Dag 3, Mannen",
+   "start": "2027-01-06T06:30+01:00",
+   "eind": "2027-01-06T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "f4325665d6",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Vrouwen",
+   "start": "2027-01-06T10:00+01:00",
+   "eind": "2027-01-06T12:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "7d1e59cbb5",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Bank of Hong Kong Tennis Open",
+   "titel": "Dag 3, Mannen",
+   "start": "2027-01-06T11:00+01:00",
+   "eind": "2027-01-07T05:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "8b726f029b",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Dag 4, Mannen",
+   "start": "2027-01-06T11:00+01:00",
+   "eind": "2027-01-06T12:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "df34a67cac",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Juventus - Torino",
+   "start": "2027-01-06T12:25+01:00",
+   "eind": "2027-01-06T14:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "df868ef2bd",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Frosinone - Bologna",
+   "start": "2027-01-06T14:55+01:00",
+   "eind": "2027-01-06T17:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "284d07fa1a",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Atalanta - Como",
+   "start": "2027-01-06T17:55+01:00",
+   "eind": "2027-01-06T20:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "bbb6e0c022",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Everton - Aston Villa",
+   "start": "2027-01-06T18:20+01:00",
+   "eind": "2027-01-06T20:25+01:00",
+   "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
     "Viaplay TV+"
    ],
-   "uitzendingen": [
-    "4fb8bbd394",
-    "f74e35acea",
-    "e36da11f03",
-    "c094225be7",
-    "ce20106172",
-    "36d261d929",
-    "71579bf754",
-    "e086dded0b",
-    "eab9dd7ac5",
-    "f571ebdae6",
-    "397184585a",
-    "6d14abac3b",
-    "f4a6046ca2"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   },
+  {
+   "id": "652ee6dd1c",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Crystal Palace - Chelsea",
+   "start": "2027-01-06T20:20+01:00",
+   "eind": "2027-01-06T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-06T20:30+01:00"
+  },
+  {
+   "id": "a3314f2cd8",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Fulham - Tottenham Hotspur",
+   "start": "2027-01-06T20:20+01:00",
+   "eind": "2027-01-06T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-06T20:30+01:00"
+  },
+  {
+   "id": "1f61404dc6",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Ipswich Town - Coventry City",
+   "start": "2027-01-06T20:25+01:00",
+   "eind": "2027-01-06T22:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV",
+    "Viaplay",
+    "Viaplay TV+"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-06T20:30+01:00"
+  },
+  {
+   "id": "a780d3fa92",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Lazio - Internazionale",
+   "start": "2027-01-06T20:40+01:00",
+   "eind": "2027-01-06T22:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "faffdcc19b",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Leeds United - Manchester City",
+   "start": "2027-01-06T21:05+01:00",
+   "eind": "2027-01-06T23:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-06T21:15+01:00"
+  }
+ ],
+ "toernooien": [
   {
    "id": "football-live-college-football-2026-12-23",
    "sport": "football",
@@ -4597,7 +4932,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "edc2228a6a",
     "cb8b5f14b3",
     "37b329c76f",
     "9acf2066c6",
@@ -4635,7 +4969,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "basketbal-nba-2026-12-24",
@@ -4643,7 +4977,7 @@
    "sub": null,
    "naam": "NBA",
    "start": "2026-12-24",
-   "eind": "2027-01-03",
+   "eind": "2027-01-06",
    "plaats": "",
    "zenders": [
     "ESPN",
@@ -4661,14 +4995,15 @@
     "f597ac7764",
     "1852a10790",
     "3a0df3cbee",
+    "00a94007fc",
     "dd0ba734d9",
     "9657b3f439",
     "18c7aee5de"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
+   "lopend": true,
+   "eind_onbekend": true
   },
   {
    "id": "golf-wtgl-golf-2026-12-24",
@@ -4684,6 +5019,25 @@
    "uitzendingen": [
     "f91af20b92",
     "ea3f5f9efa"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "darts-wk-darts-2026-12-23",
+   "sport": "darts",
+   "sub": null,
+   "naam": "WK darts",
+   "start": "2026-12-23",
+   "eind": "2026-12-23",
+   "plaats": "",
+   "zenders": [
+    "Viaplay"
+   ],
+   "uitzendingen": [
+    "a4b22413dc"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4716,15 +5070,46 @@
    "eind_onbekend": false
   },
   {
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-27",
+   "sport": "darts",
+   "sub": null,
+   "naam": "2027 PDC World Darts Championship",
+   "start": "2026-12-27",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "uitzendingen": [
+    "f74e35acea",
+    "e36da11f03",
+    "c094225be7",
+    "ce20106172",
+    "36d261d929",
+    "71579bf754",
+    "e086dded0b",
+    "eab9dd7ac5",
+    "f571ebdae6",
+    "397184585a",
+    "6d14abac3b",
+    "f4a6046ca2"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "ijshockey-nhl-2026-12-27",
    "sport": "ijshockey",
    "sub": null,
    "naam": "NHL",
    "start": "2026-12-27",
-   "eind": "2027-01-02",
+   "eind": "2027-01-06",
    "plaats": "",
    "zenders": [
-    "ESPN 2"
+    "ESPN 2",
+    "ESPN 3"
    ],
    "uitzendingen": [
     "2a28d9a03c",
@@ -4732,12 +5117,13 @@
     "91e3302fc2",
     "eb303fbd0c",
     "7c739b8b7b",
-    "3240801dbe"
+    "3240801dbe",
+    "b04060de9f"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "schaatsen-speed-skating-2026-12-27",
@@ -4768,7 +5154,7 @@
    "sub": null,
    "naam": "TGL Golf",
    "start": "2026-12-27",
-   "eind": "2027-01-03",
+   "eind": "2027-01-06",
    "plaats": "",
    "zenders": [
     "Ziggo Sport",
@@ -4777,12 +5163,13 @@
    "uitzendingen": [
     "529ef3e16f",
     "bad9c1edb3",
-    "d1593471db"
+    "d1593471db",
+    "3db58a3c33"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "wielrennen-wereldbeker-namen-2026-12-27",
@@ -4836,7 +5223,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "wintersport-fis-ski-jumping-2026-12-28",
@@ -4879,7 +5266,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "tennis-united-cup-2027-01-01",
@@ -4937,7 +5324,11 @@
     "0010bb059b",
     "056b84674a",
     "bfd27f00cc",
-    "bc2bd09004"
+    "bc2bd09004",
+    "078097f2b4",
+    "1253862f35",
+    "f4325665d6",
+    "8b726f029b"
    ],
    "bron": "wta",
    "niveau": "WTA 500",
@@ -4950,7 +5341,7 @@
    "sub": null,
    "naam": "2027 Bank of Hong Kong Tennis Open",
    "start": "2027-01-04",
-   "eind": "2027-01-05",
+   "eind": "2027-01-06",
    "plaats": "",
    "zenders": [
     "Ziggo Sport",
@@ -4958,7 +5349,9 @@
    ],
    "uitzendingen": [
     "8b5de6c4d0",
-    "fc971dd13a"
+    "fc971dd13a",
+    "70d03663af",
+    "7d1e59cbb5"
    ],
    "bron": "gids",
    "niveau": null,
