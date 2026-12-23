@@ -1,5 +1,5 @@
 {
- "run": "2026-12-23T06:40+01:00",
+ "run": "2026-12-23T07:38+01:00",
  "bronnen": {
   "premierleague": {
    "ok": true,
@@ -33,13 +33,13 @@
    "ok": true,
    "items": 31
   },
-  "wnt": {
-   "ok": true,
-   "items": 44
-  },
   "padel-kalender": {
    "ok": true,
    "items": 49
+  },
+  "wnt": {
+   "ok": true,
+   "items": 44
   },
   "viaplay": {
    "ok": true,
