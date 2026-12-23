@@ -1,67 +1,28 @@
 {
- "bijgewerkt": "2026-12-23T03:46+01:00",
+ "bijgewerkt": "2026-12-23T04:45+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [],
+ "bronnen_uitgevallen": [
+  "premierleague",
+  "wta"
+ ],
  "laatst_goed": {
   "premierleague": "2026-12-23T03:46+01:00",
   "wta": "2026-12-23T03:46+01:00",
-  "tvgids": "2026-12-23T03:46+01:00",
-  "nos": "2026-12-23T03:46+01:00",
-  "uefa": "2026-12-23T03:46+01:00",
-  "nhl": "2026-12-23T03:46+01:00",
-  "eredivisie": "2026-12-23T03:46+01:00",
-  "umb": "2026-12-23T03:46+01:00",
-  "f1": "2026-12-23T03:46+01:00",
-  "padel-kalender": "2026-12-23T03:46+01:00",
-  "wnt": "2026-12-23T03:46+01:00",
-  "viaplay": "2026-12-23T03:46+01:00",
-  "ziggosport": "2026-12-23T03:46+01:00",
-  "ziggogo": "2026-12-23T03:46+01:00",
-  "padel-schema": "2026-12-23T03:46+01:00"
+  "tvgids": "2026-12-23T04:45+01:00",
+  "nos": "2026-12-23T04:45+01:00",
+  "uefa": "2026-12-23T04:45+01:00",
+  "nhl": "2026-12-23T04:45+01:00",
+  "eredivisie": "2026-12-23T04:45+01:00",
+  "umb": "2026-12-23T04:45+01:00",
+  "f1": "2026-12-23T04:45+01:00",
+  "padel-kalender": "2026-12-23T04:45+01:00",
+  "wnt": "2026-12-23T04:45+01:00",
+  "viaplay": "2026-12-23T04:45+01:00",
+  "ziggosport": "2026-12-23T04:45+01:00",
+  "ziggogo": "2026-12-23T04:45+01:00",
+  "padel-schema": "2026-12-23T04:45+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "87afb3f978",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Oklahoma City Thunder - Detroit Pistons",
-   "start": "2026-12-23T02:00+01:00",
-   "eind": "2026-12-23T04:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "e911fc0441",
-   "sport": "golf",
-   "sub": null,
-   "competitie": "WTGL Golf",
-   "titel": "Finale, Game 1: Motor City Golf Club - New York Golf Club",
-   "start": "2026-12-23T02:00+01:00",
-   "eind": "2026-12-23T04:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 6"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "9a7a9d39a6",
    "sport": "football",
@@ -584,7 +545,8 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2026-12-26T13:30+01:00"
+   "aftrap": "2026-12-26T13:30+01:00",
+   "bewaard": "2026-12-23T03:46+01:00"
   },
   {
    "id": "c354f5fb55",
@@ -669,17 +631,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
   {
-   "id": "7263bca548",
+   "id": "5f82a62669",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Ipswich Town - Brentford",
+   "titel": "Ipswich - Brentford",
    "start": "2026-12-26T15:50+01:00",
    "eind": "2026-12-26T18:30+01:00",
    "tijd_volgt": false,
@@ -691,8 +652,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -716,8 +676,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -761,8 +720,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -808,8 +766,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-26T18:30+01:00"
   },
@@ -833,8 +790,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-26T21:00+01:00"
   },
@@ -991,11 +947,11 @@
    ]
   },
   {
-   "id": "2668a0a144",
+   "id": "7787ecfc1a",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry City - Chelsea",
+   "titel": "Coventry - Chelsea",
    "start": "2026-12-27T14:50+01:00",
    "eind": "2026-12-27T17:30+01:00",
    "tijd_volgt": false,
@@ -1007,8 +963,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-27T15:00+01:00"
   },
@@ -1056,11 +1011,11 @@
    ]
   },
   {
-   "id": "ec437458b7",
+   "id": "4329b917a5",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Manchester United - Nottingham Forest",
+   "titel": "Man United - Nottingham Forest",
    "start": "2026-12-27T17:20+01:00",
    "eind": "2026-12-27T20:00+01:00",
    "tijd_volgt": false,
@@ -1072,8 +1027,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-27T17:30+01:00"
   },
@@ -1137,8 +1091,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-27T20:00+01:00"
   },
@@ -1407,7 +1360,7 @@
    "competitie": "FIS Ski Jumping",
    "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Vrouwen",
    "start": "2026-12-28T15:00+01:00",
-   "eind": "2026-12-28T16:45+01:00",
+   "eind": "2026-12-28T17:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -1788,11 +1741,11 @@
    ]
   },
   {
-   "id": "7e27dafa59",
+   "id": "8fcdb1f3ca",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Hull City - Leeds United",
+   "titel": "Hull - Leeds",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -1804,17 +1757,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
   {
-   "id": "e0124405f1",
+   "id": "e2021fce10",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Tottenham Hotspur - Brighton",
+   "titel": "Tottenham - Brighton",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -1826,8 +1778,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
@@ -1852,11 +1803,11 @@
    ]
   },
   {
-   "id": "2324b78a45",
+   "id": "9be82bf4fc",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Everton - Manchester City",
+   "titel": "Everton - Man City",
    "start": "2026-12-29T21:05+01:00",
    "eind": "2026-12-29T23:45+01:00",
    "tijd_volgt": false,
@@ -1868,8 +1819,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-29T21:15+01:00"
   },
@@ -2045,11 +1995,11 @@
    ]
   },
   {
-   "id": "10a1efab79",
+   "id": "2976a107f7",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry City - Brentford",
+   "titel": "Coventry - Brentford",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -2061,8 +2011,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2083,8 +2032,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2105,17 +2053,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
   {
-   "id": "bda9c03ecc",
+   "id": "4d7ec23307",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Newcastle United - Nottingham Forest",
+   "titel": "Newcastle - Nottingham Forest",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -2127,8 +2074,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2149,8 +2095,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -2171,7 +2116,8 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2026-12-30T20:30+01:00"
+   "aftrap": "2026-12-30T20:30+01:00",
+   "bewaard": "2026-12-23T03:46+01:00"
   },
   {
    "id": "a32c9f2885",
@@ -2195,11 +2141,11 @@
    ]
   },
   {
-   "id": "cbabf8073a",
+   "id": "193d0efc95",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Ipswich Town - Chelsea",
+   "titel": "Ipswich - Chelsea",
    "start": "2026-12-30T21:05+01:00",
    "eind": "2026-12-30T23:45+01:00",
    "tijd_volgt": false,
@@ -2211,8 +2157,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -2344,13 +2289,13 @@
    ]
   },
   {
-   "id": "771dcef0d3",
+   "id": "82120add1e",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
-   "titel": "Garmisch-Partenkirchen: HS142: Mannen: Kwalificatie",
+   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen",
    "start": "2026-12-31T13:45+01:00",
-   "eind": "2026-12-31T15:30+01:00",
+   "eind": "2026-12-31T15:45+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -2688,8 +2633,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-01T21:00+01:00"
   },
@@ -2967,11 +2911,11 @@
    ]
   },
   {
-   "id": "58b4e83fb4",
+   "id": "9934f0165d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich Town",
+   "titel": "Arsenal - Ipswich",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -2983,8 +2927,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3005,17 +2948,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
   {
-   "id": "f2f928ad7d",
+   "id": "c1a9b2587e",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull City",
+   "titel": "Sunderland - Hull",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -3027,8 +2969,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3051,8 +2992,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3075,8 +3015,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3202,8 +3141,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T18:30+01:00"
   },
@@ -3480,6 +3418,46 @@
    ]
   },
   {
+   "id": "48b7e485f4",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Kranjska Gora - Mannen Slalom - World Cup - Run 1",
+   "start": "2027-01-03T09:45+01:00",
+   "eind": "2027-01-03T11:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "53e0196261",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Pokljuka: Relay: Mannen",
+   "start": "2027-01-03T11:20+01:00",
+   "eind": "2027-01-03T12:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "62182f3570",
    "sport": "shorttrack",
    "sub": null,
@@ -3521,15 +3499,36 @@
    ]
   },
   {
-   "id": "6bb12b734c",
-   "sport": "wielrennen",
+   "id": "617ac6ea4c",
+   "sport": "wintersport",
    "sub": null,
-   "competitie": "Wereldbeker Zonhoven (v)",
-   "titel": "",
-   "start": "2027-01-03T13:40+01:00",
-   "eind": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Kranjska Gora - Mannen Slalom - Run 2",
+   "start": "2027-01-03T12:45+01:00",
+   "eind": "2027-01-03T14:00+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "969585a3da",
+   "sport": "wielrennen",
+   "sub": null,
+   "competitie": "UCI Cyclo-cross World Cup",
+   "titel": "Zonhoven : Vrouwen",
+   "start": "2027-01-03T13:30+01:00",
+   "eind": "2027-01-03T14:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1",
     "NOS Live"
    ],
    "soort": "live",
@@ -3537,6 +3536,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "nos"
    ]
   },
@@ -3566,6 +3566,26 @@
    }
   },
   {
+   "id": "9f3c81a3f6",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Pokljuka: Relay: Vrouwen",
+   "start": "2027-01-03T14:00+01:00",
+   "eind": "2027-01-03T15:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "09c09fef35",
    "sport": "voetbal",
    "sub": null,
@@ -3584,8 +3604,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-03T15:00+01:00"
   },
@@ -3654,15 +3673,16 @@
    ]
   },
   {
-   "id": "dbaf0b9815",
+   "id": "9f0c0a30f1",
    "sport": "wielrennen",
    "sub": null,
-   "competitie": "Wereldbeker Zonhoven (m)",
-   "titel": "",
-   "start": "2027-01-03T15:10+01:00",
-   "eind": null,
+   "competitie": "UCI Cyclo-cross World Cup",
+   "titel": "Zonhoven - Mannen",
+   "start": "2027-01-03T15:00+01:00",
+   "eind": "2027-01-03T16:30+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "Eurosport 1",
     "NOS Live"
    ],
    "soort": "live",
@@ -3670,7 +3690,28 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "nos"
+   ]
+  },
+  {
+   "id": "41710f466c",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Les Rousses: 15km Pursuit Freestyle: Mannen",
+   "start": "2027-01-03T15:30+01:00",
+   "eind": "2027-01-03T16:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -3692,6 +3733,26 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "a580966a5a",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Innsbruck: HS128: Mannen",
+   "start": "2027-01-03T16:30+01:00",
+   "eind": "2027-01-03T18:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -3755,8 +3816,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-03T17:30+01:00"
   },
@@ -3992,6 +4052,26 @@
    ]
   },
   {
+   "id": "0450478d7c",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Flachau: Reuzenslalom: Run 1: Vrouwen",
+   "start": "2027-01-04T17:30+01:00",
+   "eind": "2027-01-04T19:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "d7e7feb21a",
    "sport": "voetbal",
    "sub": null,
@@ -4010,6 +4090,26 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "9599b44c4c",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Flachau: Reuzenslalom: Run 2: Vrouwen",
+   "start": "2027-01-04T20:30+01:00",
+   "eind": "2027-01-04T21:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -4161,6 +4261,126 @@
    ]
   },
   {
+   "id": "6ecbc5fd13",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Bischofshofen: HS142: Vrouwen: Kwalificatie",
+   "start": "2027-01-05T12:10+01:00",
+   "eind": "2027-01-05T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "7098a1cf51",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Oberstdorf: 15km Massastart Klassiek: Mannen",
+   "start": "2027-01-05T13:00+01:00",
+   "eind": "2027-01-05T14:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "0873d0b34b",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Bischofshofen: HS142: Vrouwen",
+   "start": "2027-01-05T14:05+01:00",
+   "eind": "2027-01-05T15:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "5d27c1bbf5",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Oberstdorf: 15km Massastart Klassiek: Vrouwen",
+   "start": "2027-01-05T15:45+01:00",
+   "eind": "2027-01-05T16:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f5634af792",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Bischofshofen: HS142: Mannen: Kwalificatie",
+   "start": "2027-01-05T16:30+01:00",
+   "eind": "2027-01-05T17:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "ead441a59a",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Flachau-Vrouwen Slalom -Run 1",
+   "start": "2027-01-05T17:45+01:00",
+   "eind": "2027-01-05T19:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "d7701509e0",
    "sport": "voetbal",
    "sub": "belangrijk",
@@ -4237,15 +4457,15 @@
    "eind": "2027-01-05T22:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay TV+"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "premierleague"
+    "ziggogo"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -4268,6 +4488,26 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "ad860b5ab9",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Flachau: Slalom: Run 1: Vrouwen",
+   "start": "2027-01-05T20:45+01:00",
+   "eind": "2027-01-05T22:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -4345,38 +4585,39 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-fis-alpine-skiing-2026-12-23",
+   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-23",
    "sport": "wintersport",
    "sub": null,
-   "naam": "FIS Alpine Skiing",
+   "naam": "FIS Alpine Ski World Cup",
    "start": "2026-12-23",
-   "eind": "2027-01-02",
+   "eind": "2027-01-05",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
     "Eurosport 2"
    ],
    "uitzendingen": [
+    "ca1f51902e",
+    "0d92e662fa",
+    "7646583dba",
+    "bbc1579a49",
+    "48b7e485f4",
+    "617ac6ea4c",
+    "0450478d7c",
+    "9599b44c4c",
+    "ead441a59a",
+    "ad860b5ab9",
     "0bde6f1940",
     "c0bfe9d506",
     "d56c67ef70",
     "b17a07994f",
     "7c08f620fc",
-    "0110c9238b",
-    "ca1f51902e",
-    "0d92e662fa",
-    "7646583dba",
-    "bbc1579a49",
-    "2b4002654a",
-    "f157333d06",
-    "baa48fc779",
-    "cba724648e",
-    "20d3b8e221"
+    "0110c9238b"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "football-live-college-football-2026-12-23",
@@ -4435,11 +4676,11 @@
    "eind_onbekend": true
   },
   {
-   "id": "basketbal-nba-2026-12-23",
+   "id": "basketbal-nba-2026-12-24",
    "sport": "basketbal",
    "sub": null,
    "naam": "NBA",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
@@ -4448,7 +4689,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "87afb3f978",
     "81122e57cc",
     "009724c460",
     "80b823bb81",
@@ -4465,28 +4705,27 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": true,
+   "lopend": false,
    "eind_onbekend": false
   },
   {
-   "id": "golf-wtgl-golf-2026-12-23",
+   "id": "golf-wtgl-golf-2026-12-24",
    "sport": "golf",
    "sub": null,
    "naam": "WTGL Golf",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "eind": "2026-12-24",
    "plaats": "",
    "zenders": [
     "Ziggo Sport 6"
    ],
    "uitzendingen": [
-    "e911fc0441",
     "f91af20b92",
     "ea3f5f9efa"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": true,
+   "lopend": false,
    "eind_onbekend": false
   },
   {
@@ -4495,7 +4734,7 @@
    "sub": null,
    "naam": "UCI Cyclo-cross World Cup",
    "start": "2026-12-26",
-   "eind": "2026-12-29",
+   "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -4505,7 +4744,9 @@
     "c354f5fb55",
     "cf6991e536",
     "3a2b462840",
-    "01b71b1970"
+    "01b71b1970",
+    "969585a3da",
+    "9f0c0a30f1"
    ],
    "bron": "gids",
    "niveau": null,
@@ -4608,7 +4849,7 @@
    "sub": null,
    "naam": "FIS Ski Jumping",
    "start": "2026-12-28",
-   "eind": "2027-01-02",
+   "eind": "2027-01-05",
    "plaats": "",
    "zenders": [
     "Eurosport 2",
@@ -4620,16 +4861,30 @@
     "dd565d4b56",
     "a028e653ed",
     "243ee93a1e",
-    "771dcef0d3",
+    "82120add1e",
     "71e2729829",
     "7dc0d28a96",
     "c8133e8131",
-    "9911a3f25f"
+    "9911a3f25f",
+    "a580966a5a",
+    "6ecbc5fd13",
+    "0873d0b34b",
+    "f5634af792",
+    "2b4002654a",
+    "f157333d06",
+    "baa48fc779",
+    "41710f466c",
+    "7098a1cf51",
+    "5d27c1bbf5",
+    "cba724648e",
+    "20d3b8e221",
+    "53e0196261",
+    "9f3c81a3f6"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "tennis-united-cup-2027-01-01",
@@ -4691,26 +4946,6 @@
    ],
    "bron": "wta",
    "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "wielrennen-wereldbeker-zonhoven-2027-01-03",
-   "sport": "wielrennen",
-   "sub": null,
-   "naam": "Wereldbeker Zonhoven",
-   "start": "2027-01-03",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "6bb12b734c",
-    "dbaf0b9815"
-   ],
-   "bron": "gids",
-   "niveau": null,
    "lopend": false,
    "eind_onbekend": false
   },
