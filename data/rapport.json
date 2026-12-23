@@ -1,5 +1,5 @@
 {
- "run": "2026-12-23T05:42+01:00",
+ "run": "2026-12-23T06:40+01:00",
  "bronnen": {
   "premierleague": {
    "ok": true,
@@ -9,13 +9,13 @@
    "ok": true,
    "items": 49
   },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "nhl": {
    "ok": true,
    "items": 138
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
   },
   "uefa": {
    "ok": true,
@@ -25,13 +25,13 @@
    "ok": true,
    "items": 34
   },
-  "umb": {
-   "ok": true,
-   "items": 31
-  },
   "f1": {
    "ok": true,
    "items": 24
+  },
+  "umb": {
+   "ok": true,
+   "items": 31
   },
   "wnt": {
    "ok": true,
@@ -77,7 +77,7 @@
   "alleen op ziggosport.nl: 06-01 02:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 06-01 03:00 Ziggo Sport 6 TGL Golf League: Atlanta Drive GC - The Bay Golf Club"
  ],
- "uitzendingen": 212,
+ "uitzendingen": 211,
  "onzeker": 4,
  "conflicten": 3,
  "toernooien": 70,
