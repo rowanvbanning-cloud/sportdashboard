@@ -1,26 +1,23 @@
 {
- "bijgewerkt": "2026-12-23T04:45+01:00",
+ "bijgewerkt": "2026-12-23T05:42+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [
-  "premierleague",
-  "wta"
- ],
+ "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-23T03:46+01:00",
-  "wta": "2026-12-23T03:46+01:00",
-  "tvgids": "2026-12-23T04:45+01:00",
-  "nos": "2026-12-23T04:45+01:00",
-  "uefa": "2026-12-23T04:45+01:00",
-  "nhl": "2026-12-23T04:45+01:00",
-  "eredivisie": "2026-12-23T04:45+01:00",
-  "umb": "2026-12-23T04:45+01:00",
-  "f1": "2026-12-23T04:45+01:00",
-  "padel-kalender": "2026-12-23T04:45+01:00",
-  "wnt": "2026-12-23T04:45+01:00",
-  "viaplay": "2026-12-23T04:45+01:00",
-  "ziggosport": "2026-12-23T04:45+01:00",
-  "ziggogo": "2026-12-23T04:45+01:00",
-  "padel-schema": "2026-12-23T04:45+01:00"
+  "premierleague": "2026-12-23T05:42+01:00",
+  "wta": "2026-12-23T05:42+01:00",
+  "tvgids": "2026-12-23T05:42+01:00",
+  "nos": "2026-12-23T05:42+01:00",
+  "uefa": "2026-12-23T05:42+01:00",
+  "nhl": "2026-12-23T05:42+01:00",
+  "eredivisie": "2026-12-23T05:42+01:00",
+  "umb": "2026-12-23T05:42+01:00",
+  "f1": "2026-12-23T05:42+01:00",
+  "padel-kalender": "2026-12-23T05:42+01:00",
+  "wnt": "2026-12-23T05:42+01:00",
+  "viaplay": "2026-12-23T05:42+01:00",
+  "ziggosport": "2026-12-23T05:42+01:00",
+  "ziggogo": "2026-12-23T05:42+01:00",
+  "padel-schema": "2026-12-23T05:42+01:00"
  },
  "uitzendingen": [
   {
@@ -545,8 +542,7 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2026-12-26T13:30+01:00",
-   "bewaard": "2026-12-23T03:46+01:00"
+   "aftrap": "2026-12-26T13:30+01:00"
   },
   {
    "id": "c354f5fb55",
@@ -631,16 +627,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
   {
-   "id": "5f82a62669",
+   "id": "7263bca548",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Ipswich - Brentford",
+   "titel": "Ipswich Town - Brentford",
    "start": "2026-12-26T15:50+01:00",
    "eind": "2026-12-26T18:30+01:00",
    "tijd_volgt": false,
@@ -652,7 +649,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -676,7 +674,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -720,7 +719,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T16:00+01:00"
   },
@@ -766,7 +766,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T18:30+01:00"
   },
@@ -790,7 +791,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-26T21:00+01:00"
   },
@@ -947,11 +949,11 @@
    ]
   },
   {
-   "id": "7787ecfc1a",
+   "id": "2668a0a144",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry - Chelsea",
+   "titel": "Coventry City - Chelsea",
    "start": "2026-12-27T14:50+01:00",
    "eind": "2026-12-27T17:30+01:00",
    "tijd_volgt": false,
@@ -963,7 +965,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-27T15:00+01:00"
   },
@@ -1011,11 +1014,11 @@
    ]
   },
   {
-   "id": "4329b917a5",
+   "id": "ec437458b7",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Man United - Nottingham Forest",
+   "titel": "Manchester United - Nottingham Forest",
    "start": "2026-12-27T17:20+01:00",
    "eind": "2026-12-27T20:00+01:00",
    "tijd_volgt": false,
@@ -1027,7 +1030,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-27T17:30+01:00"
   },
@@ -1091,7 +1095,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-27T20:00+01:00"
   },
@@ -1741,11 +1746,11 @@
    ]
   },
   {
-   "id": "8fcdb1f3ca",
+   "id": "7e27dafa59",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Hull - Leeds",
+   "titel": "Hull City - Leeds United",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -1757,16 +1762,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
   {
-   "id": "e2021fce10",
+   "id": "e0124405f1",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Tottenham - Brighton",
+   "titel": "Tottenham Hotspur - Brighton",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -1778,7 +1784,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
@@ -1803,11 +1810,11 @@
    ]
   },
   {
-   "id": "9be82bf4fc",
+   "id": "2324b78a45",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Everton - Man City",
+   "titel": "Everton - Manchester City",
    "start": "2026-12-29T21:05+01:00",
    "eind": "2026-12-29T23:45+01:00",
    "tijd_volgt": false,
@@ -1819,7 +1826,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-29T21:15+01:00"
   },
@@ -1995,11 +2003,11 @@
    ]
   },
   {
-   "id": "2976a107f7",
+   "id": "10a1efab79",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry - Brentford",
+   "titel": "Coventry City - Brentford",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -2011,7 +2019,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2032,7 +2041,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2053,16 +2063,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
   {
-   "id": "4d7ec23307",
+   "id": "bda9c03ecc",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Newcastle - Nottingham Forest",
+   "titel": "Newcastle United - Nottingham Forest",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -2074,7 +2085,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -2095,7 +2107,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -2116,8 +2129,7 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2026-12-30T20:30+01:00",
-   "bewaard": "2026-12-23T03:46+01:00"
+   "aftrap": "2026-12-30T20:30+01:00"
   },
   {
    "id": "a32c9f2885",
@@ -2141,11 +2153,11 @@
    ]
   },
   {
-   "id": "193d0efc95",
+   "id": "cbabf8073a",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Ipswich - Chelsea",
+   "titel": "Ipswich Town - Chelsea",
    "start": "2026-12-30T21:05+01:00",
    "eind": "2026-12-30T23:45+01:00",
    "tijd_volgt": false,
@@ -2157,7 +2169,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -2633,7 +2646,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-01T21:00+01:00"
   },
@@ -2911,11 +2925,11 @@
    ]
   },
   {
-   "id": "9934f0165d",
+   "id": "58b4e83fb4",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich",
+   "titel": "Arsenal - Ipswich Town",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -2927,7 +2941,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -2948,16 +2963,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
   {
-   "id": "c1a9b2587e",
+   "id": "f2f928ad7d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull",
+   "titel": "Sunderland - Hull City",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -2969,7 +2985,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -2992,7 +3009,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3015,7 +3033,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -3141,7 +3160,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T18:30+01:00"
   },
@@ -3604,7 +3624,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T15:00+01:00"
   },
@@ -3816,7 +3837,8 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T17:30+01:00"
   },
@@ -4465,7 +4487,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
