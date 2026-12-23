@@ -1,48 +1,25 @@
 {
- "bijgewerkt": "2026-12-23T02:48+01:00",
+ "bijgewerkt": "2026-12-23T03:46+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-23T02:48+01:00",
-  "wta": "2026-12-23T02:48+01:00",
-  "tvgids": "2026-12-23T02:48+01:00",
-  "nos": "2026-12-23T02:48+01:00",
-  "uefa": "2026-12-23T02:48+01:00",
-  "nhl": "2026-12-23T02:48+01:00",
-  "eredivisie": "2026-12-23T02:48+01:00",
-  "umb": "2026-12-23T02:48+01:00",
-  "f1": "2026-12-23T02:48+01:00",
-  "padel-kalender": "2026-12-23T02:48+01:00",
-  "wnt": "2026-12-23T02:48+01:00",
-  "viaplay": "2026-12-23T02:48+01:00",
-  "ziggosport": "2026-12-23T02:48+01:00",
-  "ziggogo": "2026-12-23T02:48+01:00",
-  "padel-schema": "2026-12-23T02:48+01:00"
+  "premierleague": "2026-12-23T03:46+01:00",
+  "wta": "2026-12-23T03:46+01:00",
+  "tvgids": "2026-12-23T03:46+01:00",
+  "nos": "2026-12-23T03:46+01:00",
+  "uefa": "2026-12-23T03:46+01:00",
+  "nhl": "2026-12-23T03:46+01:00",
+  "eredivisie": "2026-12-23T03:46+01:00",
+  "umb": "2026-12-23T03:46+01:00",
+  "f1": "2026-12-23T03:46+01:00",
+  "padel-kalender": "2026-12-23T03:46+01:00",
+  "wnt": "2026-12-23T03:46+01:00",
+  "viaplay": "2026-12-23T03:46+01:00",
+  "ziggosport": "2026-12-23T03:46+01:00",
+  "ziggogo": "2026-12-23T03:46+01:00",
+  "padel-schema": "2026-12-23T03:46+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "0764beb0be",
-   "sport": "ijshockey",
-   "sub": null,
-   "competitie": "NHL",
-   "titel": "New York Rangers - New Jersey Devils",
-   "start": "2026-12-23T01:00+01:00",
-   "eind": "2026-12-23T03:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nhl"
-   ],
-   "aftrap": "2026-12-23T01:00+01:00"
-  },
   {
    "id": "87afb3f978",
    "sport": "basketbal",
@@ -4292,6 +4269,26 @@
     "ziggogo",
     "ziggosport"
    ]
+  },
+  {
+   "id": "938fb8d320",
+   "sport": "voetbal",
+   "sub": "belangrijk",
+   "competitie": "Men's Club Soccer Friendlies Highlights",
+   "titel": "Bayern München - Ajax",
+   "start": "2027-01-05T23:00+01:00",
+   "eind": "2027-01-05T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "samenvatting",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   }
  ],
  "toernooien": [
@@ -4472,31 +4469,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "ijshockey-nhl-2026-12-23",
-   "sport": "ijshockey",
-   "sub": null,
-   "naam": "NHL",
-   "start": "2026-12-23",
-   "eind": "2027-01-02",
-   "plaats": "",
-   "zenders": [
-    "ESPN 2"
-   ],
-   "uitzendingen": [
-    "0764beb0be",
-    "2a28d9a03c",
-    "62aaf8b6a0",
-    "91e3302fc2",
-    "eb303fbd0c",
-    "7c739b8b7b",
-    "3240801dbe"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "golf-wtgl-golf-2026-12-23",
    "sport": "golf",
    "sub": null,
@@ -4534,6 +4506,30 @@
     "cf6991e536",
     "3a2b462840",
     "01b71b1970"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "ijshockey-nhl-2026-12-27",
+   "sport": "ijshockey",
+   "sub": null,
+   "naam": "NHL",
+   "start": "2026-12-27",
+   "eind": "2027-01-02",
+   "plaats": "",
+   "zenders": [
+    "ESPN 2"
+   ],
+   "uitzendingen": [
+    "2a28d9a03c",
+    "62aaf8b6a0",
+    "91e3302fc2",
+    "eb303fbd0c",
+    "7c739b8b7b",
+    "3240801dbe"
    ],
    "bron": "gids",
    "niveau": null,
