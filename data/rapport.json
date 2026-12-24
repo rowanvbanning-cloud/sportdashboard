@@ -1,37 +1,37 @@
 {
- "run": "2026-12-24T18:29+01:00",
+ "run": "2026-12-24T19:28+01:00",
  "bronnen": {
-  "nos": {
-   "ok": true,
-   "items": 50
-  },
   "eredivisie": {
    "ok": true,
    "items": 306
+  },
+  "nos": {
+   "ok": true,
+   "items": 50
   },
   "premierleague": {
    "ok": true,
    "items": 60
   },
-  "uefa": {
-   "ok": true,
-   "items": 0
-  },
   "nhl": {
    "ok": true,
    "items": 137
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "wta": {
    "ok": true,
    "items": 34
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
   },
   "wnt": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 55
+   "items": 56
   },
   "ziggosport": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5059
+   "items": 5139
   },
   "padel-schema": {
    "ok": true,
@@ -63,7 +63,6 @@
   }
  },
  "meldingen": [
-  "tvgids: https://www.tvgids.nl/gids/31-12-2026/espn3-espn4-viaplaytv: URLError: <urlopen error timed out>",
   "alleen op ziggosport.nl: 03-01 07:00 Ziggo Sport 4 ATP 250: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
@@ -87,7 +86,7 @@
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 07-01 02:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ"
  ],
- "uitzendingen": 223,
+ "uitzendingen": 224,
  "onzeker": 5,
  "conflicten": 2,
  "toernooien": 68,
