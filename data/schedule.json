@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-24T03:58+01:00",
+ "bijgewerkt": "2026-12-24T04:56+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-24T03:58+01:00",
-  "wta": "2026-12-24T03:58+01:00",
-  "tvgids": "2026-12-24T03:58+01:00",
-  "nos": "2026-12-24T03:58+01:00",
-  "uefa": "2026-12-24T03:58+01:00",
-  "nhl": "2026-12-24T03:58+01:00",
-  "eredivisie": "2026-12-24T03:58+01:00",
-  "umb": "2026-12-24T03:58+01:00",
-  "f1": "2026-12-24T03:58+01:00",
-  "padel-kalender": "2026-12-24T03:58+01:00",
-  "wnt": "2026-12-24T03:58+01:00",
-  "viaplay": "2026-12-24T03:58+01:00",
-  "ziggosport": "2026-12-24T03:58+01:00",
-  "ziggogo": "2026-12-24T03:58+01:00",
-  "padel-schema": "2026-12-24T03:58+01:00"
+  "premierleague": "2026-12-24T04:56+01:00",
+  "wta": "2026-12-24T04:56+01:00",
+  "tvgids": "2026-12-24T04:56+01:00",
+  "nos": "2026-12-24T04:56+01:00",
+  "uefa": "2026-12-24T04:56+01:00",
+  "nhl": "2026-12-24T04:56+01:00",
+  "eredivisie": "2026-12-24T04:56+01:00",
+  "umb": "2026-12-24T04:56+01:00",
+  "f1": "2026-12-24T04:56+01:00",
+  "padel-kalender": "2026-12-24T04:56+01:00",
+  "wnt": "2026-12-24T04:56+01:00",
+  "viaplay": "2026-12-24T04:56+01:00",
+  "ziggosport": "2026-12-24T04:56+01:00",
+  "ziggogo": "2026-12-24T04:56+01:00",
+  "padel-schema": "2026-12-24T04:56+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "81122e57cc",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Philadelphia 76ers - Houston Rockets",
-   "start": "2026-12-24T01:30+01:00",
-   "eind": "2026-12-24T04:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "37b329c76f",
    "sport": "football",
@@ -945,7 +924,7 @@
    "competitie": "NHL",
    "titel": "Chicago Blackhawks - Philadelphia Flyers",
    "start": "2026-12-27T21:00+01:00",
-   "eind": "2026-12-27T23:15+01:00",
+   "eind": "2026-12-27T23:45+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN 2"
@@ -1525,7 +1504,7 @@
    "competitie": "Live: College Football",
    "titel": "Birmingham Bowl: South Carolina - East Carolina",
    "start": "2026-12-29T20:00+01:00",
-   "eind": "2026-12-29T23:00+01:00",
+   "eind": "2026-12-29T23:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN 4"
@@ -3860,7 +3839,7 @@
    "competitie": "2027 Brisbane International Tennis",
    "titel": "Dag 2, Mannen",
    "start": "2027-01-04T09:30+01:00",
-   "eind": "2027-01-04T09:40+01:00",
+   "eind": "2027-01-04T11:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 3"
@@ -4386,17 +4365,19 @@
    "competitie": "Serie A",
    "titel": "AC Milan - Fiorentina",
    "start": "2027-01-05T20:40+01:00",
-   "eind": "2027-01-05T22:45+01:00",
+   "eind": "2027-01-05T23:05+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Ziggo Sport 2"
+    "Ziggo Sport 2",
+    "Ziggo Sport 5"
    ],
    "soort": "live",
    "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -4551,7 +4532,7 @@
    "competitie": "2027 Bank of Hong Kong Tennis Open",
    "titel": "Dag 3, Mannen",
    "start": "2027-01-06T06:30+01:00",
-   "eind": "2027-01-06T07:00+01:00",
+   "eind": "2027-01-06T10:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport",
@@ -4594,7 +4575,7 @@
    "competitie": "2027 Bank of Hong Kong Tennis Open",
    "titel": "Dag 3, Mannen",
    "start": "2027-01-06T11:00+01:00",
-   "eind": "2027-01-07T05:00+01:00",
+   "eind": "2027-01-06T15:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 4"
@@ -4894,7 +4875,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "81122e57cc",
     "009724c460",
     "80b823bb81",
     "7d029fa889",
