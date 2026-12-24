@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T09:47+01:00",
+ "run": "2026-12-24T10:45+01:00",
  "bronnen": {
   "nos": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 56
+   "items": 55
   },
   "ziggosport": {
    "ok": true,
@@ -51,11 +51,11 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9188
+   "items": 9198
   },
   "tvgids": {
    "ok": true,
-   "items": 5000
+   "items": 5109
   },
   "padel-schema": {
    "ok": true,
@@ -86,7 +86,7 @@
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 07-01 02:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ"
  ],
- "uitzendingen": 222,
+ "uitzendingen": 221,
  "onzeker": 3,
  "conflicten": 2,
  "toernooien": 68,
