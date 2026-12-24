@@ -1,67 +1,25 @@
 {
- "bijgewerkt": "2026-12-24T05:54+01:00",
+ "bijgewerkt": "2026-12-24T06:53+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-24T05:54+01:00",
-  "wta": "2026-12-24T05:54+01:00",
   "tvgids": "2026-12-24T05:54+01:00",
-  "nos": "2026-12-24T05:54+01:00",
-  "uefa": "2026-12-24T05:54+01:00",
-  "nhl": "2026-12-24T05:54+01:00",
-  "eredivisie": "2026-12-24T05:54+01:00",
-  "umb": "2026-12-24T05:54+01:00",
-  "f1": "2026-12-24T05:54+01:00",
-  "padel-kalender": "2026-12-24T05:54+01:00",
-  "wnt": "2026-12-24T05:54+01:00",
-  "viaplay": "2026-12-24T05:54+01:00",
-  "ziggosport": "2026-12-24T05:54+01:00",
-  "ziggogo": "2026-12-24T05:54+01:00",
-  "padel-schema": "2026-12-24T05:54+01:00"
+  "premierleague": "2026-12-24T06:53+01:00",
+  "wta": "2026-12-24T06:53+01:00",
+  "nos": "2026-12-24T06:53+01:00",
+  "uefa": "2026-12-24T06:53+01:00",
+  "nhl": "2026-12-24T06:53+01:00",
+  "eredivisie": "2026-12-24T06:53+01:00",
+  "umb": "2026-12-24T06:53+01:00",
+  "f1": "2026-12-24T06:53+01:00",
+  "padel-kalender": "2026-12-24T06:53+01:00",
+  "wnt": "2026-12-24T06:53+01:00",
+  "viaplay": "2026-12-24T06:53+01:00",
+  "ziggosport": "2026-12-24T06:53+01:00",
+  "ziggogo": "2026-12-24T06:53+01:00",
+  "padel-schema": "2026-12-24T06:53+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "37b329c76f",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Frisco Bowl: New Mexico - Liberty",
-   "start": "2026-12-24T03:00+01:00",
-   "eind": "2026-12-24T06:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "009724c460",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Los Angeles Lakers - Denver Nuggets",
-   "start": "2026-12-24T04:00+01:00",
-   "eind": "2026-12-24T06:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "9acf2066c6",
    "sport": "football",
@@ -652,7 +610,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "nos"
    ]
   },
@@ -742,7 +699,8 @@
    "bronnen": [
     "tvgids",
     "nos"
-   ]
+   ],
+   "bewaard": "2026-12-24T05:54+01:00"
   },
   {
    "id": "52eca181da",
@@ -4824,7 +4782,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "37b329c76f",
     "9acf2066c6",
     "b3825a1964",
     "1bcb912211",
@@ -4863,11 +4820,11 @@
    "eind_onbekend": false
   },
   {
-   "id": "basketbal-nba-2026-12-24",
+   "id": "basketbal-nba-2026-12-25",
    "sport": "basketbal",
    "sub": null,
    "naam": "NBA",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "eind": "2027-01-06",
    "plaats": "",
    "zenders": [
@@ -4876,7 +4833,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "009724c460",
     "80b823bb81",
     "7d029fa889",
     "e0e97718e3",
@@ -4892,7 +4848,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": true,
+   "lopend": false,
    "eind_onbekend": true
   },
   {
