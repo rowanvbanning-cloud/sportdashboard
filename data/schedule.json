@@ -1,67 +1,25 @@
 {
- "bijgewerkt": "2026-12-24T02:02+01:00",
+ "bijgewerkt": "2026-12-24T03:00+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-24T02:02+01:00",
-  "wta": "2026-12-24T02:02+01:00",
-  "tvgids": "2026-12-24T02:02+01:00",
-  "nos": "2026-12-24T02:02+01:00",
-  "uefa": "2026-12-24T02:02+01:00",
-  "nhl": "2026-12-24T02:02+01:00",
-  "eredivisie": "2026-12-24T02:02+01:00",
-  "umb": "2026-12-24T02:02+01:00",
-  "f1": "2026-12-24T02:02+01:00",
-  "padel-kalender": "2026-12-24T02:02+01:00",
-  "wnt": "2026-12-24T02:02+01:00",
-  "viaplay": "2026-12-24T02:02+01:00",
-  "ziggosport": "2026-12-24T02:02+01:00",
-  "ziggogo": "2026-12-24T02:02+01:00",
-  "padel-schema": "2026-12-24T02:02+01:00"
+  "premierleague": "2026-12-24T03:00+01:00",
+  "wta": "2026-12-24T03:00+01:00",
+  "tvgids": "2026-12-24T03:00+01:00",
+  "nos": "2026-12-24T03:00+01:00",
+  "uefa": "2026-12-24T03:00+01:00",
+  "nhl": "2026-12-24T03:00+01:00",
+  "eredivisie": "2026-12-24T03:00+01:00",
+  "umb": "2026-12-24T03:00+01:00",
+  "f1": "2026-12-24T03:00+01:00",
+  "padel-kalender": "2026-12-24T03:00+01:00",
+  "wnt": "2026-12-24T03:00+01:00",
+  "viaplay": "2026-12-24T03:00+01:00",
+  "ziggosport": "2026-12-24T03:00+01:00",
+  "ziggogo": "2026-12-24T03:00+01:00",
+  "padel-schema": "2026-12-24T03:00+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "cb8b5f14b3",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Armed Forces Bowl: Air Force - Texas-San Antonio",
-   "start": "2026-12-23T23:30+01:00",
-   "eind": "2026-12-24T03:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "f91af20b92",
-   "sport": "golf",
-   "sub": null,
-   "competitie": "WTGL Golf",
-   "titel": "Finale, Game 2: New York Golf Club - Motor City Golf Club",
-   "start": "2026-12-24T01:00+01:00",
-   "eind": "2026-12-24T03:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 6"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "81122e57cc",
    "sport": "basketbal",
@@ -4892,11 +4850,11 @@
  ],
  "toernooien": [
   {
-   "id": "football-live-college-football-2026-12-23",
+   "id": "football-live-college-football-2026-12-24",
    "sport": "football",
    "sub": null,
    "naam": "Live: College Football",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "eind": "2027-01-05",
    "plaats": "",
    "zenders": [
@@ -4906,7 +4864,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "cb8b5f14b3",
     "37b329c76f",
     "9acf2066c6",
     "b3825a1964",
@@ -4991,7 +4948,6 @@
     "Ziggo Sport 6"
    ],
    "uitzendingen": [
-    "f91af20b92",
     "ea3f5f9efa"
    ],
    "bron": "gids",
