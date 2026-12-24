@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T22:22+01:00",
+ "run": "2026-12-24T23:20+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -9,17 +9,17 @@
    "ok": true,
    "items": 60
   },
-  "nhl": {
+  "nos": {
    "ok": true,
-   "items": 137
+   "items": 49
   },
   "uefa": {
    "ok": true,
    "items": 0
   },
-  "nos": {
+  "nhl": {
    "ok": true,
-   "items": 49
+   "items": 137
   },
   "wta": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5139
+   "items": 5145
   },
   "padel-schema": {
    "ok": true,
