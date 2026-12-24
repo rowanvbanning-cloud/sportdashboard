@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-24T14:37+01:00",
+ "bijgewerkt": "2026-12-24T15:35+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-24T13:39+01:00",
-  "premierleague": "2026-12-24T14:37+01:00",
-  "wta": "2026-12-24T14:37+01:00",
-  "nos": "2026-12-24T14:37+01:00",
-  "uefa": "2026-12-24T14:37+01:00",
-  "nhl": "2026-12-24T14:37+01:00",
-  "eredivisie": "2026-12-24T14:37+01:00",
-  "umb": "2026-12-24T14:37+01:00",
-  "f1": "2026-12-24T14:37+01:00",
-  "padel-kalender": "2026-12-24T14:37+01:00",
-  "wnt": "2026-12-24T14:37+01:00",
-  "viaplay": "2026-12-24T14:37+01:00",
-  "ziggosport": "2026-12-24T14:37+01:00",
-  "ziggogo": "2026-12-24T14:37+01:00",
-  "padel-schema": "2026-12-24T14:37+01:00"
+  "tvgids": "2026-12-24T15:35+01:00",
+  "premierleague": "2026-12-24T15:35+01:00",
+  "wta": "2026-12-24T15:35+01:00",
+  "nos": "2026-12-24T15:35+01:00",
+  "uefa": "2026-12-24T15:35+01:00",
+  "nhl": "2026-12-24T15:35+01:00",
+  "eredivisie": "2026-12-24T15:35+01:00",
+  "umb": "2026-12-24T15:35+01:00",
+  "f1": "2026-12-24T15:35+01:00",
+  "padel-kalender": "2026-12-24T15:35+01:00",
+  "wnt": "2026-12-24T15:35+01:00",
+  "viaplay": "2026-12-24T15:35+01:00",
+  "ziggosport": "2026-12-24T15:35+01:00",
+  "ziggogo": "2026-12-24T15:35+01:00",
+  "padel-schema": "2026-12-24T15:35+01:00"
  },
  "uitzendingen": [
   {
@@ -642,6 +642,26 @@
    ]
   },
   {
+   "id": "24772dba7f",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "NK allround en sprint",
+   "titel": "",
+   "start": "2026-12-27T13:30+01:00",
+   "eind": "2026-12-27T14:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "NPO 1"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "2bfac23bb0",
    "sport": "wielrennen",
    "sub": null,
@@ -662,6 +682,26 @@
     "ziggogo",
     "tvgids",
     "nos"
+   ]
+  },
+  {
+   "id": "6ed7554d5d",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "NK allround en sprint",
+   "titel": "",
+   "start": "2026-12-27T14:25+01:00",
+   "eind": "2026-12-27T17:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "NPO 1"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -706,8 +746,7 @@
    "bronnen": [
     "tvgids",
     "nos"
-   ],
-   "bewaard": "2026-12-24T13:39+01:00"
+   ]
   },
   {
    "id": "52eca181da",
@@ -4936,10 +4975,10 @@
    "eind_onbekend": true
   },
   {
-   "id": "schaatsen-speed-skating-2026-12-27",
+   "id": "schaatsen-nk-allround-en-sprint-2026-12-27",
    "sport": "schaatsen",
    "sub": null,
-   "naam": "Speed Skating",
+   "naam": "NK allround en sprint",
    "start": "2026-12-27",
    "eind": "2027-01-02",
    "plaats": "",
@@ -4949,6 +4988,8 @@
     "NPO 3"
    ],
    "uitzendingen": [
+    "24772dba7f",
+    "6ed7554d5d",
     "60777cb360",
     "fdfa461eef",
     "e7a68bd52c"
