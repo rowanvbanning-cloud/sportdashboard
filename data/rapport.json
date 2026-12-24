@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T04:56+01:00",
+ "run": "2026-12-24T05:54+01:00",
  "bronnen": {
   "nos": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 55
+   "items": 56
   },
   "ziggosport": {
    "ok": true,
@@ -89,6 +89,6 @@
  "uitzendingen": 224,
  "onzeker": 3,
  "conflicten": 2,
- "toernooien": 69,
+ "toernooien": 68,
  "ongeldig": []
 }
