@@ -1,51 +1,25 @@
 {
- "bijgewerkt": "2026-12-24T01:04+01:00",
+ "bijgewerkt": "2026-12-24T02:02+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-24T01:04+01:00",
-  "wta": "2026-12-24T01:04+01:00",
-  "tvgids": "2026-12-24T01:04+01:00",
-  "nos": "2026-12-24T01:04+01:00",
-  "uefa": "2026-12-24T01:04+01:00",
-  "nhl": "2026-12-24T01:04+01:00",
-  "eredivisie": "2026-12-24T01:04+01:00",
-  "umb": "2026-12-24T01:04+01:00",
-  "f1": "2026-12-24T01:04+01:00",
-  "padel-kalender": "2026-12-24T01:04+01:00",
-  "wnt": "2026-12-24T01:04+01:00",
-  "viaplay": "2026-12-24T01:04+01:00",
-  "ziggosport": "2026-12-24T01:04+01:00",
-  "ziggogo": "2026-12-24T01:04+01:00",
-  "padel-schema": "2026-12-24T01:04+01:00"
+  "premierleague": "2026-12-24T02:02+01:00",
+  "wta": "2026-12-24T02:02+01:00",
+  "tvgids": "2026-12-24T02:02+01:00",
+  "nos": "2026-12-24T02:02+01:00",
+  "uefa": "2026-12-24T02:02+01:00",
+  "nhl": "2026-12-24T02:02+01:00",
+  "eredivisie": "2026-12-24T02:02+01:00",
+  "umb": "2026-12-24T02:02+01:00",
+  "f1": "2026-12-24T02:02+01:00",
+  "padel-kalender": "2026-12-24T02:02+01:00",
+  "wnt": "2026-12-24T02:02+01:00",
+  "viaplay": "2026-12-24T02:02+01:00",
+  "ziggosport": "2026-12-24T02:02+01:00",
+  "ziggogo": "2026-12-24T02:02+01:00",
+  "padel-schema": "2026-12-24T02:02+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "a4b22413dc",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-23T19:55+01:00",
-   "eind": "2026-12-24T01:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Wessel Nijman – Max Hopp",
-    "Ryan Searle – Cam Crabtree",
-    "Michael van Gerwen – Keane Barry",
-    "Damon Heta – Dave Chisnall"
-   ]
-  },
   {
    "id": "cb8b5f14b3",
    "sport": "football",
@@ -328,7 +302,7 @@
    "competitie": "NFL",
    "titel": "Christmas: Seattle Seahawks - Los Angeles Rams",
    "start": "2026-12-26T02:15+01:00",
-   "eind": "2026-12-26T05:15+01:00",
+   "eind": "2026-12-26T05:16+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN 2"
@@ -5023,25 +4997,6 @@
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "darts-wk-darts-2026-12-23",
-   "sport": "darts",
-   "sub": null,
-   "naam": "WK darts",
-   "start": "2026-12-23",
-   "eind": "2026-12-23",
-   "plaats": "",
-   "zenders": [
-    "Viaplay"
-   ],
-   "uitzendingen": [
-    "a4b22413dc"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
    "eind_onbekend": false
   },
   {
