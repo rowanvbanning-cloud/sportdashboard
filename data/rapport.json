@@ -1,21 +1,21 @@
 {
- "run": "2026-12-24T19:28+01:00",
+ "run": "2026-12-24T20:26+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
-  "nos": {
-   "ok": true,
-   "items": 50
-  },
   "premierleague": {
    "ok": true,
    "items": 60
   },
+  "nos": {
+   "ok": true,
+   "items": 49
+  },
   "nhl": {
    "ok": true,
    "items": 137
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
   },
   "uefa": {
    "ok": true,
@@ -25,13 +25,13 @@
    "ok": true,
    "items": 34
   },
-  "umb": {
-   "ok": true,
-   "items": 31
-  },
   "f1": {
    "ok": true,
    "items": 24
+  },
+  "umb": {
+   "ok": true,
+   "items": 31
   },
   "wnt": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9214
+   "items": 9215
   },
   "tvgids": {
    "ok": true,
