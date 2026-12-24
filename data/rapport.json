@@ -1,5 +1,5 @@
 {
- "run": "2026-12-24T03:00+01:00",
+ "run": "2026-12-24T03:58+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 56
+   "items": 55
   },
   "ziggosport": {
    "ok": true,
@@ -86,7 +86,7 @@
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 07-01 02:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ"
  ],
- "uitzendingen": 226,
+ "uitzendingen": 225,
  "onzeker": 3,
  "conflicten": 2,
  "toernooien": 69,
