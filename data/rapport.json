@@ -1,37 +1,21 @@
 {
- "run": "2026-12-25T13:50+01:00",
+ "run": "2026-12-25T14:49+01:00",
  "bronnen": {
-  "premierleague": {
-   "ok": true,
-   "items": 60
-  },
   "nos": {
    "ok": true,
    "items": 50
-  },
-  "nhl": {
-   "ok": true,
-   "items": 142
-  },
-  "uefa": {
-   "ok": true,
-   "items": 0
   },
   "eredivisie": {
    "ok": true,
    "items": 306
   },
-  "wta": {
+  "uefa": {
    "ok": true,
-   "items": 34
+   "items": 0
   },
-  "f1": {
+  "nhl": {
    "ok": true,
-   "items": 24
-  },
-  "wnt": {
-   "ok": true,
-   "items": 44
+   "items": 142
   },
   "umb": {
    "ok": true,
@@ -41,9 +25,25 @@
    "ok": true,
    "items": 49
   },
+  "premierleague": {
+   "ok": false,
+   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
+  },
+  "wta": {
+   "ok": false,
+   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "wnt": {
+   "ok": true,
+   "items": 44
+  },
   "viaplay": {
    "ok": true,
-   "items": 57
+   "items": 56
   },
   "ziggosport": {
    "ok": true,
