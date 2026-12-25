@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-25T04:10+01:00",
+ "bijgewerkt": "2026-12-25T05:08+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-25T04:10+01:00",
-  "premierleague": "2026-12-25T04:10+01:00",
-  "wta": "2026-12-25T04:10+01:00",
-  "nos": "2026-12-25T04:10+01:00",
-  "uefa": "2026-12-25T04:10+01:00",
-  "nhl": "2026-12-25T04:10+01:00",
-  "eredivisie": "2026-12-25T04:10+01:00",
-  "umb": "2026-12-25T04:10+01:00",
-  "f1": "2026-12-25T04:10+01:00",
-  "padel-kalender": "2026-12-25T04:10+01:00",
-  "wnt": "2026-12-25T04:10+01:00",
-  "viaplay": "2026-12-25T04:10+01:00",
-  "ziggosport": "2026-12-25T04:10+01:00",
-  "ziggogo": "2026-12-25T04:10+01:00",
-  "padel-schema": "2026-12-25T04:10+01:00"
+  "tvgids": "2026-12-25T05:08+01:00",
+  "premierleague": "2026-12-25T05:08+01:00",
+  "wta": "2026-12-25T05:08+01:00",
+  "nos": "2026-12-25T05:08+01:00",
+  "uefa": "2026-12-25T05:08+01:00",
+  "nhl": "2026-12-25T05:08+01:00",
+  "eredivisie": "2026-12-25T05:08+01:00",
+  "umb": "2026-12-25T05:08+01:00",
+  "f1": "2026-12-25T05:08+01:00",
+  "padel-kalender": "2026-12-25T05:08+01:00",
+  "wnt": "2026-12-25T05:08+01:00",
+  "viaplay": "2026-12-25T05:08+01:00",
+  "ziggosport": "2026-12-25T05:08+01:00",
+  "ziggogo": "2026-12-25T05:08+01:00",
+  "padel-schema": "2026-12-25T05:08+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "b3825a1964",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Hawai'i Bowl: San Diego State - UNLV",
-   "start": "2026-12-25T01:00+01:00",
-   "eind": "2026-12-25T04:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "9b4c7276f5",
    "sport": "football",
@@ -995,12 +974,12 @@
    ]
   },
   {
-   "id": "60777cb360",
+   "id": "46dc3ea051",
    "sport": "schaatsen",
    "sub": null,
    "competitie": "Speed Skating",
    "titel": "OK NK Allround & Sprint",
-   "start": "2026-12-28T10:20+01:00",
+   "start": "2026-12-28T10:25+01:00",
    "eind": "2026-12-28T18:00+01:00",
    "tijd_volgt": false,
    "zenders": [
@@ -1227,7 +1206,7 @@
    "competitie": "Primeira Liga",
    "titel": "FC Porto - CD Nacional Funchal",
    "start": "2026-12-28T21:40+01:00",
-   "eind": "2026-12-28T23:45+01:00",
+   "eind": "2026-12-28T23:40+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport"
@@ -3151,6 +3130,26 @@
    ]
   },
   {
+   "id": "e4afff6298",
+   "sport": "football",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Jacksonville Jaguars - Washington Commanders",
+   "start": "2027-01-02T22:30+01:00",
+   "eind": "2027-01-03T02:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "b99a1470a3",
    "sport": "football",
    "sub": null,
@@ -3197,7 +3196,7 @@
    "competitie": "2027 Brisbane International Tennis",
    "titel": "Dag 1, Mannen",
    "start": "2027-01-03T05:00+01:00",
-   "eind": "2027-01-03T06:00+01:00",
+   "eind": "2027-01-03T09:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 4"
@@ -3380,13 +3379,13 @@
    ]
   },
   {
-   "id": "09c09fef35",
+   "id": "8f2dbe978d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
    "titel": "Chelsea - Newcastle United",
-   "start": "2027-01-03T14:55+01:00",
-   "eind": "2027-01-03T17:00+01:00",
+   "start": "2027-01-03T14:30+01:00",
+   "eind": "2027-01-03T17:25+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV+",
@@ -3599,7 +3598,7 @@
    "competitie": "Premier League",
    "titel": "Manchester City - Tottenham Hotspur",
    "start": "2027-01-03T17:25+01:00",
-   "eind": "2027-01-03T19:30+01:00",
+   "eind": "2027-01-03T20:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV+",
@@ -3785,11 +3784,11 @@
    ]
   },
   {
-   "id": "9c2ed38851",
+   "id": "cbdf2ed9bc",
    "sport": "football",
    "sub": null,
    "competitie": "NFL",
-   "titel": "San Francisco 49ers - Philadelphia Eagles",
+   "titel": "New England Patriots - Denver Broncos",
    "start": "2027-01-04T02:20+01:00",
    "eind": "2027-01-04T05:20+01:00",
    "tijd_volgt": false,
@@ -3811,7 +3810,7 @@
    "competitie": "2027 Bank of Hong Kong Tennis Open",
    "titel": "Dag 1, Mannen",
    "start": "2027-01-04T06:30+01:00",
-   "eind": "2027-01-05T06:00+01:00",
+   "eind": "2027-01-04T10:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport",
@@ -3837,6 +3836,27 @@
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "55972aa4dc",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Bank of Hong Kong Tennis Open",
+   "titel": "Dag 1, Mannen",
+   "start": "2027-01-04T11:00+01:00",
+   "eind": "2027-01-04T15:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
    ],
    "soort": "live",
    "gratis": false,
@@ -4018,7 +4038,7 @@
    "competitie": "2027 Brisbane International Tennis",
    "titel": "Dag 3, Mannen",
    "start": "2027-01-05T05:30+01:00",
-   "eind": "2027-01-05T06:00+01:00",
+   "eind": "2027-01-05T07:35+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 3"
@@ -4039,7 +4059,7 @@
    "competitie": "2027 Bank of Hong Kong Tennis Open",
    "titel": "Dag 2, Mannen",
    "start": "2027-01-05T06:30+01:00",
-   "eind": "2027-01-05T18:55+01:00",
+   "eind": "2027-01-05T10:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport",
@@ -4065,6 +4085,27 @@
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "53bc5ada58",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Bank of Hong Kong Tennis Open",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-05T11:00+01:00",
+   "eind": "2027-01-05T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
    ],
    "soort": "live",
    "gratis": false,
@@ -4269,7 +4310,7 @@
    "competitie": "Serie A",
    "titel": "Venezia - AS Roma",
    "start": "2027-01-05T18:25+01:00",
-   "eind": "2027-01-05T20:40+01:00",
+   "eind": "2027-01-05T20:55+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2"
@@ -4289,6 +4330,28 @@
    "sub": null,
    "competitie": "Premier League",
    "titel": "Arsenal - Brentford",
+   "start": "2027-01-05T20:20+01:00",
+   "eind": "2027-01-05T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-05T20:30+01:00"
+  },
+  {
+   "id": "00bd361a2d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Brighton - Bournemouth",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
@@ -4353,7 +4416,7 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "49edf97033",
+   "id": "748cfb28be",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Serie A",
@@ -4362,7 +4425,7 @@
    "eind": "2027-01-05T23:05+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Ziggo Sport 2",
+    "Ziggo Sport",
     "Ziggo Sport 5"
    ],
    "soort": "live",
@@ -4393,6 +4456,31 @@
    "bronnen": [
     "ziggogo"
    ]
+  },
+  {
+   "id": "606f47d209",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Copa del Rey",
+   "titel": "Rayo Majadahonda - Atlético Madrid",
+   "start": "2027-01-05T20:55+01:00",
+   "eind": "2027-01-05T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2",
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ],
+   "vanaf": {
+    "Ziggo Sport": "22:45"
+   }
   },
   {
    "id": "938fb8d320",
@@ -4505,7 +4593,7 @@
    "competitie": "2027 Brisbane International Tennis",
    "titel": "Dag 4, Mannen",
    "start": "2027-01-06T04:00+01:00",
-   "eind": "2027-01-06T06:00+01:00",
+   "eind": "2027-01-06T07:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 3"
@@ -4626,6 +4714,46 @@
    ]
   },
   {
+   "id": "2d20e85c92",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Oberstdorf: Heat Massastart: Vrouwen",
+   "start": "2027-01-06T12:50+01:00",
+   "eind": "2027-01-06T14:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "6c5cc1ae4c",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Ruhpolding: Relay: Vrouwen",
+   "start": "2027-01-06T14:00+01:00",
+   "eind": "2027-01-06T15:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "df868ef2bd",
    "sport": "voetbal",
    "sub": null,
@@ -4644,6 +4772,46 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "6c3c106ad0",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Oberstdorf: Heat Massastart: Mannen",
+   "start": "2027-01-06T15:30+01:00",
+   "eind": "2027-01-06T16:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "9d35cd6bec",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Ski Jumping",
+   "titel": "Bischofshofen - HS142 Vierschansentoernooi",
+   "start": "2027-01-06T16:25+01:00",
+   "eind": "2027-01-06T19:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -4668,12 +4836,12 @@
    ]
   },
   {
-   "id": "bbb6e0c022",
+   "id": "db235af8a1",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
    "titel": "Everton - Aston Villa",
-   "start": "2027-01-06T18:20+01:00",
+   "start": "2027-01-06T18:25+01:00",
    "eind": "2027-01-06T20:25+01:00",
    "tijd_volgt": false,
    "zenders": [
@@ -4686,6 +4854,27 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo"
+   ]
+  },
+  {
+   "id": "f0c08da9ed",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Copa del Rey",
+   "titel": "Athletic Bilbao - Deportivo de A Coruña",
+   "start": "2027-01-06T18:40+01:00",
+   "eind": "2027-01-06T20:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
    ]
   },
   {
@@ -4779,6 +4968,31 @@
    ]
   },
   {
+   "id": "6bfecd7f48",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Copa del Rey",
+   "titel": "CE Europa - Real Madrid",
+   "start": "2027-01-06T20:55+01:00",
+   "eind": "2027-01-06T23:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3",
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ],
+   "vanaf": {
+    "Ziggo Sport": "22:45"
+   }
+  },
+  {
    "id": "faffdcc19b",
    "sport": "voetbal",
    "sub": null,
@@ -4801,11 +5015,11 @@
    "aftrap": "2027-01-06T21:15+01:00"
   },
   {
-   "id": "26ffbebbac",
+   "id": "6cd3079674",
    "sport": "tennis",
    "sub": null,
    "competitie": "2027 ASB Classic Tennis",
-   "titel": "",
+   "titel": "Dag 4, Vrouwen",
    "start": "2027-01-07T01:00+01:00",
    "eind": "2027-01-07T07:00+01:00",
    "tijd_volgt": false,
@@ -4887,11 +5101,11 @@
    ]
   },
   {
-   "id": "592b770dc1",
+   "id": "9231fd8e37",
    "sport": "tennis",
    "sub": null,
    "competitie": "2027 Brisbane International Tennis",
-   "titel": "",
+   "titel": "Dag 5, Mannen",
    "start": "2027-01-07T05:00+01:00",
    "eind": "2027-01-07T05:20+01:00",
    "tijd_volgt": false,
@@ -4951,6 +5165,27 @@
    ]
   },
   {
+   "id": "2d9b5307f5",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Dag 5, Mannen",
+   "start": "2027-01-07T09:30+01:00",
+   "eind": "2027-01-07T11:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
    "id": "cce54c6231",
    "sport": "tennis",
    "sub": null,
@@ -4993,6 +5228,26 @@
    ]
   },
   {
+   "id": "224413d072",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Ruhpolding: Relay: Mannen",
+   "start": "2027-01-07T14:00+01:00",
+   "eind": "2027-01-07T15:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "cbf305492e",
    "sport": "voetbal",
    "sub": null,
@@ -5014,15 +5269,37 @@
    ]
   },
   {
-   "id": "4cd56900b1",
+   "id": "b263580c1b",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Copa del Rey",
+   "titel": "CD Castellón - Real Betis",
+   "start": "2027-01-07T18:55+01:00",
+   "eind": "2027-01-07T20:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "71d62cbca6",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
    "titel": "Manchester United - Newcastle United",
-   "start": "2027-01-07T19:55+01:00",
-   "eind": "2027-01-08T00:00+01:00",
+   "start": "2027-01-07T20:25+01:00",
+   "eind": "2027-01-07T23:30+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "Viaplay TV+",
     "Viaplay"
    ],
    "soort": "live",
@@ -5030,6 +5307,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "viaplay",
     "premierleague"
    ],
@@ -5046,6 +5324,49 @@
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "ad1872ffbb",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Copa del Rey",
+   "titel": "Real Sporting - FC Barcelona",
+   "start": "2027-01-07T20:55+01:00",
+   "eind": "2027-01-07T23:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "4bb8d6ed92",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Copa del Rey",
+   "titel": "Valencia CF - Deportivo Alavés",
+   "start": "2027-01-07T20:55+01:00",
+   "eind": "2027-01-07T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
    ],
    "soort": "live",
    "gratis": false,
@@ -5073,7 +5394,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "b3825a1964",
     "1bcb912211",
     "28fb7954b8",
     "d2a37e2f98",
@@ -5097,7 +5417,8 @@
     "fc3031ce68",
     "f7c454d3ac",
     "ede4ab54b2",
-    "9c2ed38851",
+    "e4afff6298",
+    "cbdf2ed9bc",
     "b2f21ff4bd",
     "bb7bf35b6d",
     "30cd3c87a0",
@@ -5241,7 +5562,7 @@
     "e7a68bd52c",
     "2db2e11a9b",
     "03c9cbca6f",
-    "60777cb360",
+    "46dc3ea051",
     "fdfa461eef"
    ],
    "bron": "gids",
@@ -5313,13 +5634,7 @@
     "0450478d7c",
     "9599b44c4c",
     "ead441a59a",
-    "ad860b5ab9",
-    "0bde6f1940",
-    "c0bfe9d506",
-    "d56c67ef70",
-    "b17a07994f",
-    "7c08f620fc",
-    "0110c9238b"
+    "ad860b5ab9"
    ],
    "bron": "gids",
    "niveau": null,
@@ -5332,7 +5647,7 @@
    "sub": null,
    "naam": "FIS Ski Jumping",
    "start": "2026-12-28",
-   "eind": "2027-01-05",
+   "eind": "2027-01-07",
    "plaats": "",
    "zenders": [
     "Eurosport 2",
@@ -5353,21 +5668,32 @@
     "6ecbc5fd13",
     "0873d0b34b",
     "f5634af792",
+    "9d35cd6bec",
     "2b4002654a",
     "f157333d06",
     "baa48fc779",
     "41710f466c",
     "7098a1cf51",
     "5d27c1bbf5",
+    "2d20e85c92",
+    "6c3c106ad0",
+    "0bde6f1940",
+    "c0bfe9d506",
+    "d56c67ef70",
+    "b17a07994f",
+    "7c08f620fc",
+    "0110c9238b",
     "cba724648e",
     "20d3b8e221",
     "53e0196261",
-    "9f3c81a3f6"
+    "9f3c81a3f6",
+    "6c5cc1ae4c",
+    "224413d072"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "tennis-united-cup-2027-01-01",
@@ -5431,8 +5757,9 @@
     "f4325665d6",
     "8b726f029b",
     "5d66c996b4",
-    "592b770dc1",
+    "9231fd8e37",
     "836e0fda4d",
+    "2d9b5307f5",
     "4bf473e896"
    ],
    "bron": "wta",
@@ -5454,7 +5781,9 @@
    ],
    "uitzendingen": [
     "8b5de6c4d0",
+    "55972aa4dc",
     "fc971dd13a",
+    "53bc5ada58",
     "70d03663af",
     "7d1e59cbb5",
     "8da7af5bd9",
@@ -5478,7 +5807,7 @@
     "Ziggo Sport 5"
    ],
    "uitzendingen": [
-    "26ffbebbac"
+    "6cd3079674"
    ],
    "bron": "wta",
    "niveau": "WTA 250",
