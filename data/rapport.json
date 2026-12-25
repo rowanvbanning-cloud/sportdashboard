@@ -1,6 +1,10 @@
 {
- "run": "2026-12-25T05:08+01:00",
+ "run": "2026-12-25T06:06+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "nos": {
    "ok": true,
    "items": 49
@@ -8,10 +12,6 @@
   "premierleague": {
    "ok": true,
    "items": 60
-  },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
   },
   "nhl": {
    "ok": true,
@@ -85,7 +85,7 @@
   "alleen op ziggosport.nl: 08-01 06:30 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 08-01 02:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ"
  ],
- "uitzendingen": 249,
+ "uitzendingen": 248,
  "onzeker": 3,
  "conflicten": 2,
  "toernooien": 68,
