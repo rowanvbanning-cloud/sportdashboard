@@ -1,47 +1,25 @@
 {
- "bijgewerkt": "2026-12-25T22:33+01:00",
+ "bijgewerkt": "2026-12-25T23:31+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-25T22:33+01:00",
-  "premierleague": "2026-12-25T22:33+01:00",
-  "wta": "2026-12-25T22:33+01:00",
-  "nos": "2026-12-25T22:33+01:00",
-  "uefa": "2026-12-25T22:33+01:00",
-  "nhl": "2026-12-25T22:33+01:00",
-  "eredivisie": "2026-12-25T22:33+01:00",
-  "umb": "2026-12-25T22:33+01:00",
-  "f1": "2026-12-25T22:33+01:00",
-  "padel-kalender": "2026-12-25T22:33+01:00",
-  "wnt": "2026-12-25T22:33+01:00",
-  "viaplay": "2026-12-25T22:33+01:00",
-  "ziggosport": "2026-12-25T22:33+01:00",
-  "ziggogo": "2026-12-25T22:33+01:00",
-  "padel-schema": "2026-12-25T22:33+01:00"
+  "tvgids": "2026-12-25T23:31+01:00",
+  "premierleague": "2026-12-25T23:31+01:00",
+  "wta": "2026-12-25T23:31+01:00",
+  "nos": "2026-12-25T23:31+01:00",
+  "uefa": "2026-12-25T23:31+01:00",
+  "nhl": "2026-12-25T23:31+01:00",
+  "eredivisie": "2026-12-25T23:31+01:00",
+  "umb": "2026-12-25T23:31+01:00",
+  "f1": "2026-12-25T23:31+01:00",
+  "padel-kalender": "2026-12-25T23:31+01:00",
+  "wnt": "2026-12-25T23:31+01:00",
+  "viaplay": "2026-12-25T23:31+01:00",
+  "ziggosport": "2026-12-25T23:31+01:00",
+  "ziggogo": "2026-12-25T23:31+01:00",
+  "padel-schema": "2026-12-25T23:31+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "7d029fa889",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "NL: Boston Celtics - Miami Heat",
-   "start": "2026-12-25T20:30+01:00",
-   "eind": "2026-12-25T23:01+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN",
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "e0e97718e3",
    "sport": "basketbal",
@@ -4343,6 +4321,28 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
+   "id": "00bd361a2d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Brighton - Bournemouth",
+   "start": "2027-01-05T20:20+01:00",
+   "eind": "2027-01-05T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-05T20:30+01:00"
+  },
+  {
    "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
@@ -5363,11 +5363,9 @@
    "plaats": "",
    "zenders": [
     "ESPN",
-    "ESPN 4",
     "ESPN 3"
    ],
    "uitzendingen": [
-    "7d029fa889",
     "e0e97718e3",
     "9d20ec2b63",
     "cfa62dbf55",
