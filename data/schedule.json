@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-25T10:57+01:00",
+ "bijgewerkt": "2026-12-25T11:54+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-25T10:57+01:00",
-  "wta": "2026-12-25T10:57+01:00",
-  "tvgids": "2026-12-25T10:57+01:00",
-  "nos": "2026-12-25T10:57+01:00",
-  "uefa": "2026-12-25T10:57+01:00",
-  "nhl": "2026-12-25T10:57+01:00",
-  "eredivisie": "2026-12-25T10:57+01:00",
-  "umb": "2026-12-25T10:57+01:00",
-  "f1": "2026-12-25T10:57+01:00",
-  "padel-kalender": "2026-12-25T10:57+01:00",
-  "wnt": "2026-12-25T10:57+01:00",
-  "viaplay": "2026-12-25T10:57+01:00",
-  "ziggosport": "2026-12-25T10:57+01:00",
-  "ziggogo": "2026-12-25T10:57+01:00",
-  "padel-schema": "2026-12-25T10:57+01:00"
+  "premierleague": "2026-12-25T11:54+01:00",
+  "wta": "2026-12-25T11:54+01:00",
+  "tvgids": "2026-12-25T11:54+01:00",
+  "nos": "2026-12-25T11:54+01:00",
+  "uefa": "2026-12-25T11:54+01:00",
+  "nhl": "2026-12-25T11:54+01:00",
+  "eredivisie": "2026-12-25T11:54+01:00",
+  "umb": "2026-12-25T11:54+01:00",
+  "f1": "2026-12-25T11:54+01:00",
+  "padel-kalender": "2026-12-25T11:54+01:00",
+  "wnt": "2026-12-25T11:54+01:00",
+  "viaplay": "2026-12-25T11:54+01:00",
+  "ziggosport": "2026-12-25T11:54+01:00",
+  "ziggogo": "2026-12-25T11:54+01:00",
+  "padel-schema": "2026-12-25T11:54+01:00"
  },
  "uitzendingen": [
   {
@@ -2585,6 +2585,26 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo"
+   ]
+  },
+  {
+   "id": "c1ea4f14c2",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "NK marathonschaatsen",
+   "titel": "",
+   "start": "2027-01-02T14:45+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
    ]
   },
   {
@@ -5541,7 +5561,8 @@
     "2db2e11a9b",
     "03c9cbca6f",
     "46dc3ea051",
-    "fdfa461eef"
+    "fdfa461eef",
+    "c1ea4f14c2"
    ],
    "bron": "gids",
    "niveau": null,
