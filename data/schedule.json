@@ -1,47 +1,25 @@
 {
- "bijgewerkt": "2026-12-25T19:39+01:00",
+ "bijgewerkt": "2026-12-25T20:37+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-25T19:39+01:00",
-  "premierleague": "2026-12-25T19:39+01:00",
-  "wta": "2026-12-25T19:39+01:00",
-  "nos": "2026-12-25T19:39+01:00",
-  "uefa": "2026-12-25T19:39+01:00",
-  "nhl": "2026-12-25T19:39+01:00",
-  "eredivisie": "2026-12-25T19:39+01:00",
-  "umb": "2026-12-25T19:39+01:00",
-  "f1": "2026-12-25T19:39+01:00",
-  "padel-kalender": "2026-12-25T19:39+01:00",
-  "wnt": "2026-12-25T19:39+01:00",
-  "viaplay": "2026-12-25T19:39+01:00",
-  "ziggosport": "2026-12-25T19:39+01:00",
-  "ziggogo": "2026-12-25T19:39+01:00",
-  "padel-schema": "2026-12-25T19:39+01:00"
+  "tvgids": "2026-12-25T20:37+01:00",
+  "premierleague": "2026-12-25T20:37+01:00",
+  "wta": "2026-12-25T20:37+01:00",
+  "nos": "2026-12-25T20:37+01:00",
+  "uefa": "2026-12-25T20:37+01:00",
+  "nhl": "2026-12-25T20:37+01:00",
+  "eredivisie": "2026-12-25T20:37+01:00",
+  "umb": "2026-12-25T20:37+01:00",
+  "f1": "2026-12-25T20:37+01:00",
+  "padel-kalender": "2026-12-25T20:37+01:00",
+  "wnt": "2026-12-25T20:37+01:00",
+  "viaplay": "2026-12-25T20:37+01:00",
+  "ziggosport": "2026-12-25T20:37+01:00",
+  "ziggogo": "2026-12-25T20:37+01:00",
+  "padel-schema": "2026-12-25T20:37+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "80b823bb81",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "NL: New York Knicks - San Antonio Spurs",
-   "start": "2026-12-25T18:00+01:00",
-   "eind": "2026-12-25T20:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN",
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "7d029fa889",
    "sport": "basketbal",
@@ -5389,7 +5367,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "80b823bb81",
     "7d029fa889",
     "e0e97718e3",
     "9d20ec2b63",
