@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-26T06:18+01:00",
+ "bijgewerkt": "2026-12-26T07:16+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-26T06:18+01:00",
-  "premierleague": "2026-12-26T06:18+01:00",
-  "wta": "2026-12-26T06:18+01:00",
-  "nos": "2026-12-26T06:18+01:00",
-  "uefa": "2026-12-26T06:18+01:00",
-  "nhl": "2026-12-26T06:18+01:00",
-  "eredivisie": "2026-12-26T06:18+01:00",
-  "umb": "2026-12-26T06:18+01:00",
-  "f1": "2026-12-26T06:18+01:00",
-  "padel-kalender": "2026-12-26T06:18+01:00",
-  "wnt": "2026-12-26T06:18+01:00",
-  "viaplay": "2026-12-26T06:18+01:00",
-  "ziggosport": "2026-12-26T06:18+01:00",
-  "ziggogo": "2026-12-26T06:18+01:00",
-  "padel-schema": "2026-12-26T06:18+01:00"
+  "tvgids": "2026-12-26T07:16+01:00",
+  "premierleague": "2026-12-26T07:16+01:00",
+  "wta": "2026-12-26T07:16+01:00",
+  "nos": "2026-12-26T07:16+01:00",
+  "uefa": "2026-12-26T07:16+01:00",
+  "nhl": "2026-12-26T07:16+01:00",
+  "eredivisie": "2026-12-26T07:16+01:00",
+  "umb": "2026-12-26T07:16+01:00",
+  "f1": "2026-12-26T07:16+01:00",
+  "padel-kalender": "2026-12-26T07:16+01:00",
+  "wnt": "2026-12-26T07:16+01:00",
+  "viaplay": "2026-12-26T07:16+01:00",
+  "ziggosport": "2026-12-26T07:16+01:00",
+  "ziggogo": "2026-12-26T07:16+01:00",
+  "padel-schema": "2026-12-26T07:16+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "cfa62dbf55",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Golden State Warriors - Denver Nuggets",
-   "start": "2026-12-26T04:30+01:00",
-   "eind": "2026-12-26T07:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "a5f34dda10",
    "sport": "voetbal",
@@ -4364,6 +4343,28 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
+   "id": "00bd361a2d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Brighton - Bournemouth",
+   "start": "2027-01-05T20:20+01:00",
+   "eind": "2027-01-05T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-05T20:30+01:00"
+  },
+  {
    "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
@@ -5701,37 +5702,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "basketbal-nba-2026-12-26",
-   "sport": "basketbal",
-   "sub": null,
-   "naam": "NBA",
-   "start": "2026-12-26",
-   "eind": "2027-01-08",
-   "plaats": "",
-   "zenders": [
-    "ESPN",
-    "ESPN 3"
-   ],
-   "uitzendingen": [
-    "cfa62dbf55",
-    "f597ac7764",
-    "1852a10790",
-    "3a0df3cbee",
-    "00a94007fc",
-    "d18bbe5524",
-    "165343a61e",
-    "0aa9c8ed31",
-    "dd0ba734d9",
-    "9657b3f439",
-    "18c7aee5de",
-    "1faacfba63"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
    "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-26",
    "sport": "wielrennen",
    "sub": null,
@@ -5963,6 +5933,36 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "basketbal-nba-2026-12-29",
+   "sport": "basketbal",
+   "sub": null,
+   "naam": "NBA",
+   "start": "2026-12-29",
+   "eind": "2027-01-08",
+   "plaats": "",
+   "zenders": [
+    "ESPN",
+    "ESPN 3"
+   ],
+   "uitzendingen": [
+    "f597ac7764",
+    "1852a10790",
+    "3a0df3cbee",
+    "00a94007fc",
+    "d18bbe5524",
+    "165343a61e",
+    "0aa9c8ed31",
+    "dd0ba734d9",
+    "9657b3f439",
+    "18c7aee5de",
+    "1faacfba63"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "tennis-united-cup-2027-01-01",

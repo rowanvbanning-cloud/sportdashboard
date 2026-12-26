@@ -1,13 +1,9 @@
 {
- "run": "2026-12-26T06:18+01:00",
+ "run": "2026-12-26T07:16+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
    "items": 306
-  },
-  "nos": {
-   "ok": true,
-   "items": 48
   },
   "premierleague": {
    "ok": true,
@@ -20,6 +16,10 @@
   "uefa": {
    "ok": true,
    "items": 0
+  },
+  "nos": {
+   "ok": true,
+   "items": 48
   },
   "wta": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 56
+   "items": 57
   },
   "ziggosport": {
    "ok": true,
