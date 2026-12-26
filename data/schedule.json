@@ -1,48 +1,25 @@
 {
- "bijgewerkt": "2026-12-26T15:59+01:00",
+ "bijgewerkt": "2026-12-26T16:56+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-26T15:59+01:00",
-  "premierleague": "2026-12-26T15:59+01:00",
-  "wta": "2026-12-26T15:59+01:00",
-  "nos": "2026-12-26T15:59+01:00",
-  "uefa": "2026-12-26T15:59+01:00",
-  "nhl": "2026-12-26T15:59+01:00",
-  "eredivisie": "2026-12-26T15:59+01:00",
-  "umb": "2026-12-26T15:59+01:00",
-  "f1": "2026-12-26T15:59+01:00",
-  "padel-kalender": "2026-12-26T15:59+01:00",
-  "wnt": "2026-12-26T15:59+01:00",
-  "viaplay": "2026-12-26T15:59+01:00",
-  "ziggosport": "2026-12-26T15:59+01:00",
-  "ziggogo": "2026-12-26T15:59+01:00",
-  "padel-schema": "2026-12-26T15:59+01:00"
+  "tvgids": "2026-12-26T16:56+01:00",
+  "premierleague": "2026-12-26T16:56+01:00",
+  "wta": "2026-12-26T16:56+01:00",
+  "nos": "2026-12-26T16:56+01:00",
+  "uefa": "2026-12-26T16:56+01:00",
+  "nhl": "2026-12-26T16:56+01:00",
+  "eredivisie": "2026-12-26T16:56+01:00",
+  "umb": "2026-12-26T16:56+01:00",
+  "f1": "2026-12-26T16:56+01:00",
+  "padel-kalender": "2026-12-26T16:56+01:00",
+  "wnt": "2026-12-26T16:56+01:00",
+  "viaplay": "2026-12-26T16:56+01:00",
+  "ziggosport": "2026-12-26T16:56+01:00",
+  "ziggogo": "2026-12-26T16:56+01:00",
+  "padel-schema": "2026-12-26T16:56+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "cf6991e536",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "UCI Cyclo-cross World Cup",
-   "titel": "Gavere - Mannen",
-   "start": "2026-12-26T15:00+01:00",
-   "eind": "2026-12-26T16:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1",
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nos"
-   ]
-  },
   {
    "id": "1ec27302f0",
    "sport": "voetbal",
@@ -5636,30 +5613,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-26",
-   "sport": "wielrennen",
-   "sub": null,
-   "naam": "UCI Cyclo-cross World Cup",
-   "start": "2026-12-26",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "cf6991e536",
-    "3a2b462840",
-    "01b71b1970",
-    "969585a3da",
-    "9f0c0a30f1"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "darts-2027-pdc-world-darts-championship-2026-12-27",
    "sport": "darts",
    "sub": null,
@@ -5896,6 +5849,29 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": true
+  },
+  {
+   "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-29",
+   "sport": "wielrennen",
+   "sub": null,
+   "naam": "UCI Cyclo-cross World Cup",
+   "start": "2026-12-29",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "3a2b462840",
+    "01b71b1970",
+    "969585a3da",
+    "9f0c0a30f1"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
   },
   {
    "id": "tennis-united-cup-2027-01-01",
