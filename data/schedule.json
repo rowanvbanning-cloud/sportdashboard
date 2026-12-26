@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-26T16:56+01:00",
+ "bijgewerkt": "2026-12-26T17:54+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
   "tvgids": "2026-12-26T16:56+01:00",
-  "premierleague": "2026-12-26T16:56+01:00",
-  "wta": "2026-12-26T16:56+01:00",
-  "nos": "2026-12-26T16:56+01:00",
-  "uefa": "2026-12-26T16:56+01:00",
-  "nhl": "2026-12-26T16:56+01:00",
-  "eredivisie": "2026-12-26T16:56+01:00",
-  "umb": "2026-12-26T16:56+01:00",
-  "f1": "2026-12-26T16:56+01:00",
-  "padel-kalender": "2026-12-26T16:56+01:00",
-  "wnt": "2026-12-26T16:56+01:00",
-  "viaplay": "2026-12-26T16:56+01:00",
-  "ziggosport": "2026-12-26T16:56+01:00",
-  "ziggogo": "2026-12-26T16:56+01:00",
-  "padel-schema": "2026-12-26T16:56+01:00"
+  "premierleague": "2026-12-26T17:54+01:00",
+  "wta": "2026-12-26T17:54+01:00",
+  "nos": "2026-12-26T17:54+01:00",
+  "uefa": "2026-12-26T17:54+01:00",
+  "nhl": "2026-12-26T17:54+01:00",
+  "eredivisie": "2026-12-26T17:54+01:00",
+  "umb": "2026-12-26T17:54+01:00",
+  "f1": "2026-12-26T17:54+01:00",
+  "padel-kalender": "2026-12-26T17:54+01:00",
+  "wnt": "2026-12-26T17:54+01:00",
+  "viaplay": "2026-12-26T17:54+01:00",
+  "ziggosport": "2026-12-26T17:54+01:00",
+  "ziggogo": "2026-12-26T17:54+01:00",
+  "padel-schema": "2026-12-26T17:54+01:00"
  },
  "uitzendingen": [
   {
@@ -57,10 +57,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-26T16:00+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "7263bca548",
@@ -104,10 +102,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-26T16:00+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "ea52ad4eed",
@@ -149,10 +145,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-26T16:00+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "1bcb912211",
@@ -956,7 +950,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "nhl"
    ],
    "aftrap": "2026-12-28T20:00+01:00"
@@ -4237,28 +4230,6 @@
    "sub": null,
    "competitie": "Premier League",
    "titel": "Arsenal - Brentford",
-   "start": "2027-01-05T20:20+01:00",
-   "eind": "2027-01-05T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-05T20:30+01:00"
-  },
-  {
-   "id": "00bd361a2d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton - Bournemouth",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
