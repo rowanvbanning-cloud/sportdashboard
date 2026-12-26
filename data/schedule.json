@@ -1,67 +1,25 @@
 {
- "bijgewerkt": "2026-12-26T04:22+01:00",
+ "bijgewerkt": "2026-12-26T05:20+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-26T04:22+01:00",
-  "premierleague": "2026-12-26T04:22+01:00",
-  "wta": "2026-12-26T04:22+01:00",
-  "nos": "2026-12-26T04:22+01:00",
-  "uefa": "2026-12-26T04:22+01:00",
-  "nhl": "2026-12-26T04:22+01:00",
-  "eredivisie": "2026-12-26T04:22+01:00",
-  "umb": "2026-12-26T04:22+01:00",
-  "f1": "2026-12-26T04:22+01:00",
-  "padel-kalender": "2026-12-26T04:22+01:00",
-  "wnt": "2026-12-26T04:22+01:00",
-  "viaplay": "2026-12-26T04:22+01:00",
-  "ziggosport": "2026-12-26T04:22+01:00",
-  "ziggogo": "2026-12-26T04:22+01:00",
-  "padel-schema": "2026-12-26T04:22+01:00"
+  "tvgids": "2026-12-26T05:20+01:00",
+  "premierleague": "2026-12-26T05:20+01:00",
+  "wta": "2026-12-26T05:20+01:00",
+  "nos": "2026-12-26T05:20+01:00",
+  "uefa": "2026-12-26T05:20+01:00",
+  "nhl": "2026-12-26T05:20+01:00",
+  "eredivisie": "2026-12-26T05:20+01:00",
+  "umb": "2026-12-26T05:20+01:00",
+  "f1": "2026-12-26T05:20+01:00",
+  "padel-kalender": "2026-12-26T05:20+01:00",
+  "wnt": "2026-12-26T05:20+01:00",
+  "viaplay": "2026-12-26T05:20+01:00",
+  "ziggosport": "2026-12-26T05:20+01:00",
+  "ziggogo": "2026-12-26T05:20+01:00",
+  "padel-schema": "2026-12-26T05:20+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "9d20ec2b63",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Minnesota Timberwolves - Oklahoma City Thunder",
-   "start": "2026-12-26T02:00+01:00",
-   "eind": "2026-12-26T04:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "b3211fdf12",
-   "sport": "football",
-   "sub": null,
-   "competitie": "NFL",
-   "titel": "Christmas: Seattle Seahawks - Los Angeles Rams",
-   "start": "2026-12-26T02:15+01:00",
-   "eind": "2026-12-26T05:16+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "cfa62dbf55",
    "sport": "basketbal",
@@ -5327,12 +5285,12 @@
    ]
   },
   {
-   "id": "71d62cbca6",
+   "id": "0f67d715f3",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
    "titel": "Manchester United - Newcastle United",
-   "start": "2027-01-07T20:25+01:00",
+   "start": "2027-01-07T20:30+01:00",
    "eind": "2027-01-07T23:30+01:00",
    "tijd_volgt": false,
    "zenders": [
@@ -5703,9 +5661,9 @@
    "plaats": "",
    "zenders": [
     "ESPN 4",
-    "ESPN 2",
     "ESPN",
-    "ESPN 3"
+    "ESPN 3",
+    "ESPN 2"
    ],
    "uitzendingen": [
     "1bcb912211",
@@ -5723,7 +5681,6 @@
     "3641ea9fbb",
     "e1cf79a370",
     "b99a1470a3",
-    "b3211fdf12",
     "bd0ea7ec96",
     "09824d623c",
     "f148798749",
@@ -5756,7 +5713,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "9d20ec2b63",
     "cfa62dbf55",
     "f597ac7764",
     "1852a10790",
