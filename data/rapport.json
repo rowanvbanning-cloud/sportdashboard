@@ -1,25 +1,25 @@
 {
- "run": "2026-12-26T14:02+01:00",
+ "run": "2026-12-26T15:00+01:00",
  "bronnen": {
-  "nos": {
-   "ok": true,
-   "items": 48
-  },
   "premierleague": {
    "ok": true,
    "items": 60
   },
-  "eredivisie": {
+  "nhl": {
    "ok": true,
-   "items": 306
+   "items": 153
+  },
+  "nos": {
+   "ok": true,
+   "items": 47
   },
   "uefa": {
    "ok": true,
    "items": 0
   },
-  "nhl": {
+  "eredivisie": {
    "ok": true,
-   "items": 153
+   "items": 306
   },
   "wta": {
    "ok": true,
@@ -29,13 +29,13 @@
    "ok": true,
    "items": 24
   },
-  "umb": {
-   "ok": true,
-   "items": 31
-  },
   "wnt": {
    "ok": true,
    "items": 44
+  },
+  "umb": {
+   "ok": true,
+   "items": 31
   },
   "padel-kalender": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 57
+   "items": 56
   },
   "ziggosport": {
    "ok": true,
@@ -90,7 +90,7 @@
   "alleen op ziggosport.nl: 09-01 02:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 09-01 06:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ"
  ],
- "uitzendingen": 260,
+ "uitzendingen": 258,
  "onzeker": 7,
  "conflicten": 2,
  "toernooien": 70,
