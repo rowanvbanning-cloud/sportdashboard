@@ -1,17 +1,17 @@
 {
- "run": "2026-12-26T09:12+01:00",
+ "run": "2026-12-26T10:10+01:00",
  "bronnen": {
-  "eredivisie": {
+  "nos": {
    "ok": true,
-   "items": 306
+   "items": 48
   },
   "premierleague": {
    "ok": true,
    "items": 60
   },
-  "nos": {
+  "eredivisie": {
    "ok": true,
-   "items": 47
+   "items": 306
   },
   "nhl": {
    "ok": true,
