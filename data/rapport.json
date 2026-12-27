@@ -1,6 +1,10 @@
 {
- "run": "2026-12-27T23:54+01:00",
+ "run": "2026-12-28T00:53+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "nos": {
    "ok": true,
    "items": 45
@@ -11,19 +15,15 @@
   },
   "nhl": {
    "ok": true,
-   "items": 157
+   "items": 160
   },
   "uefa": {
    "ok": true,
    "items": 0
   },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "wta": {
    "ok": true,
-   "items": 34
+   "items": 35
   },
   "f1": {
    "ok": true,
@@ -43,19 +43,19 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 54
+   "items": 55
   },
   "ziggosport": {
    "ok": true,
-   "items": 180
+   "items": 207
   },
   "ziggogo": {
    "ok": true,
-   "items": 9331
+   "items": 9075
   },
   "tvgids": {
    "ok": true,
-   "items": 5058
+   "items": 5098
   },
   "padel-schema": {
    "ok": true,
@@ -89,11 +89,20 @@
   "alleen op ziggosport.nl: 09-01 07:00 Ziggo Sport 3 Race of the Champions - ROC Nations Cup",
   "alleen op ziggosport.nl: 09-01 13:40 Ziggo Sport 3 Women's Super League: London City Lionesses - West Ham United",
   "alleen op ziggosport.nl: 09-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
-  "alleen op ziggosport.nl: 10-01 05:00 Ziggo Sport 5 WTA: ASB Classic"
+  "alleen op ziggosport.nl: 10-01 10:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
+  "alleen op ziggosport.nl: 10-01 23:30 Ziggo Sport TGL Golf League: Motor City Golf Club - Jupiter Links Golf Club",
+  "alleen op ziggosport.nl: 10-01 15:55 Ziggo Sport 3 Women's Super League: Manchester City - Chelsea",
+  "alleen op ziggosport.nl: 10-01 18:55 Ziggo Sport 3 FC Arouca - Benfica",
+  "alleen op ziggosport.nl: 11-01 05:00 Ziggo Sport 3 ATP 250: Adelaide International",
+  "alleen op ziggosport.nl: 11-01 05:30 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 10-01 07:00 Ziggo Sport 5 WTA: ASB Classic",
+  "alleen op ziggosport.nl: 10-01 08:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
+  "alleen op ziggosport.nl: 10-01 10:30 Ziggo Sport 5 WTA: ASB Classic",
+  "alleen op ziggosport.nl: 11-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 258,
- "onzeker": 11,
+ "uitzendingen": 283,
+ "onzeker": 12,
  "conflicten": 0,
- "toernooien": 70,
+ "toernooien": 72,
  "ongeldig": []
 }

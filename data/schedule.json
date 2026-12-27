@@ -1,44 +1,42 @@
 {
- "bijgewerkt": "2026-12-27T23:54+01:00",
+ "bijgewerkt": "2026-12-28T00:53+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-27T23:54+01:00",
-  "premierleague": "2026-12-27T23:54+01:00",
-  "wta": "2026-12-27T23:54+01:00",
-  "nos": "2026-12-27T23:54+01:00",
-  "uefa": "2026-12-27T23:54+01:00",
-  "nhl": "2026-12-27T23:54+01:00",
-  "eredivisie": "2026-12-27T23:54+01:00",
-  "umb": "2026-12-27T23:54+01:00",
-  "f1": "2026-12-27T23:54+01:00",
-  "padel-kalender": "2026-12-27T23:54+01:00",
-  "wnt": "2026-12-27T23:54+01:00",
-  "viaplay": "2026-12-27T23:54+01:00",
-  "ziggosport": "2026-12-27T23:54+01:00",
-  "ziggogo": "2026-12-27T23:54+01:00",
-  "padel-schema": "2026-12-27T23:54+01:00"
+  "tvgids": "2026-12-28T00:53+01:00",
+  "premierleague": "2026-12-28T00:53+01:00",
+  "wta": "2026-12-28T00:53+01:00",
+  "nos": "2026-12-28T00:53+01:00",
+  "uefa": "2026-12-28T00:53+01:00",
+  "nhl": "2026-12-28T00:53+01:00",
+  "eredivisie": "2026-12-28T00:53+01:00",
+  "umb": "2026-12-28T00:53+01:00",
+  "f1": "2026-12-28T00:53+01:00",
+  "padel-kalender": "2026-12-28T00:53+01:00",
+  "wnt": "2026-12-28T00:53+01:00",
+  "viaplay": "2026-12-28T00:53+01:00",
+  "ziggosport": "2026-12-28T00:53+01:00",
+  "ziggogo": "2026-12-28T00:53+01:00",
+  "padel-schema": "2026-12-28T00:53+01:00"
  },
  "uitzendingen": [
   {
-   "id": "e36da11f03",
+   "id": "c69a86905f",
    "sport": "darts",
    "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 14: Derde Ronde",
-   "start": "2026-12-27T20:00+01:00",
-   "eind": "2026-12-28T00:00+01:00",
+   "competitie": "WK darts",
+   "titel": "",
+   "start": "2026-12-27T19:55+01:00",
+   "eind": "2026-12-28T01:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids",
     "viaplay"
    ],
    "partijen": [
@@ -3268,6 +3266,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3289,6 +3288,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3310,6 +3310,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3330,7 +3331,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3351,6 +3353,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3371,7 +3374,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3433,7 +3437,28 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "0b46003383",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Super Bowl LVIII",
+   "titel": "",
+   "start": "2027-01-04T21:00+01:00",
+   "eind": "2027-01-04T22:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -3454,6 +3479,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3474,7 +3500,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3776,6 +3803,28 @@
    "sub": null,
    "competitie": "Premier League",
    "titel": "Arsenal - Brentford",
+   "start": "2027-01-05T20:20+01:00",
+   "eind": "2027-01-05T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-05T20:30+01:00"
+  },
+  {
+   "id": "00bd361a2d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Brighton - Bournemouth",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
@@ -5566,6 +5615,498 @@
     "ziggogo",
     "ziggosport"
    ]
+  },
+  {
+   "id": "b6a3f4ebc1",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Finale, Vrouwen",
+   "start": "2027-01-10T05:00+01:00",
+   "eind": "2027-01-10T10:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "c4d8a51c5f",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Bank of Hong Kong Tennis Open",
+   "titel": "Finale, Mannen",
+   "start": "2027-01-10T08:30+01:00",
+   "eind": "2027-01-10T11:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4",
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ],
+   "vanaf": {
+    "Ziggo Sport": "10:00"
+   }
+  },
+  {
+   "id": "316aebfa1d",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Finale, Mannen",
+   "start": "2027-01-10T11:00+01:00",
+   "eind": "2027-01-10T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "9fc72fde34",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch Eerste Divisie Soccer",
+   "titel": "Heracles Almelo - NAC Breda",
+   "start": "2027-01-10T12:05+01:00",
+   "eind": "2027-01-10T14:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "b9e7b8dde9",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Eredivisie Soccer",
+   "titel": "N.E.C. - SC Cambuur",
+   "start": "2027-01-10T12:15+01:00",
+   "eind": "2027-01-10T14:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "eredivisie"
+   ],
+   "aftrap": "2027-01-10T12:15+01:00"
+  },
+  {
+   "id": "e5ef09cbf5",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Como - Lazio",
+   "start": "2027-01-10T12:25+01:00",
+   "eind": "2027-01-10T14:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "50ed993a86",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "PDC European Tour",
+   "titel": "",
+   "start": "2027-01-10T13:00+01:00",
+   "eind": "2027-01-10T17:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "dc85e65deb",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "EK allround & sprint Heerenveen",
+   "titel": "",
+   "start": "2027-01-10T13:45+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
+  },
+  {
+   "id": "0fe57daeca",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Deportivo Alavés - Real Sociedad",
+   "start": "2027-01-10T13:55+01:00",
+   "eind": "2027-01-10T16:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "b209371b0d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Eredivisie Soccer",
+   "titel": "ADO Den Haag - Telstar",
+   "start": "2027-01-10T14:30+01:00",
+   "eind": "2027-01-10T16:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "eredivisie"
+   ],
+   "aftrap": "2027-01-10T14:30+01:00"
+  },
+  {
+   "id": "35c1569f78",
+   "sport": "voetbal",
+   "sub": "belangrijk",
+   "competitie": "Eredivisie Soccer",
+   "titel": "Feyenoord - PSV",
+   "start": "2027-01-10T14:30+01:00",
+   "eind": "2027-01-10T16:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "eredivisie"
+   ],
+   "aftrap": "2027-01-10T14:30+01:00"
+  },
+  {
+   "id": "954a8babdf",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Fiorentina - Lecce",
+   "start": "2027-01-10T14:55+01:00",
+   "eind": "2027-01-10T17:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "e63f6490d4",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Espanyol - Real Betis",
+   "start": "2027-01-10T16:10+01:00",
+   "eind": "2027-01-10T18:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "7fcb8202c2",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch Eerste Divisie Soccer",
+   "titel": "TOP Oss - Vitesse",
+   "start": "2027-01-10T16:35+01:00",
+   "eind": "2027-01-10T18:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "2115c5cedf",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Eredivisie Soccer",
+   "titel": "FC Groningen - Go Ahead Eagles",
+   "start": "2027-01-10T16:45+01:00",
+   "eind": "2027-01-10T18:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "eredivisie"
+   ],
+   "aftrap": "2027-01-10T16:45+01:00"
+  },
+  {
+   "id": "42b52a7840",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Torino - Atalanta",
+   "start": "2027-01-10T17:55+01:00",
+   "eind": "2027-01-10T20:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "3c8b72eaaf",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Athletic Bilbao - Villarreal CF",
+   "start": "2027-01-10T18:25+01:00",
+   "eind": "2027-01-10T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "2f65267d6d",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "PDC European Tour",
+   "titel": "",
+   "start": "2027-01-10T18:45+01:00",
+   "eind": "2027-01-10T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "0a71bcdf42",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Internazionale - Juventus",
+   "start": "2027-01-10T20:40+01:00",
+   "eind": "2027-01-10T22:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "53ae891cee",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "CA Osasuna - FC Barcelona",
+   "start": "2027-01-10T20:55+01:00",
+   "eind": "2027-01-10T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "106d234cd4",
+   "sport": "ijshockey",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Anaheim Ducks - Washington Capitals",
+   "start": "2027-01-10T21:30+01:00",
+   "eind": "2027-01-11T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "nhl"
+   ],
+   "aftrap": "2027-01-10T21:30+01:00"
+  },
+  {
+   "id": "7ca424cfb3",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "TGL Golf",
+   "titel": "Motor City Golf Club - Jupiter Links GC",
+   "start": "2027-01-10T22:00+01:00",
+   "eind": "2027-01-11T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 6",
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ],
+   "vanaf": {
+    "Ziggo Sport": "23:30"
+   }
+  },
+  {
+   "id": "5973a7950a",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Primeira Liga",
+   "titel": "Sporting Braga - FC Porto",
+   "start": "2027-01-10T23:00+01:00",
+   "eind": "2027-01-10T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
   }
  ],
  "toernooien": [
@@ -5578,10 +6119,10 @@
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay TV+",
+    "Viaplay"
    ],
    "uitzendingen": [
-    "e36da11f03",
     "c094225be7",
     "ce20106172",
     "36d261d929",
@@ -5591,7 +6132,8 @@
     "f571ebdae6",
     "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065"
+    "d1a6cfc065",
+    "c69a86905f"
    ],
    "bron": "gids",
    "niveau": null,
@@ -5666,7 +6208,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -5720,7 +6262,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -5729,7 +6271,7 @@
    "sub": null,
    "naam": "NHL",
    "start": "2026-12-28",
-   "eind": "2027-01-09",
+   "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
     "ESPN 2",
@@ -5743,11 +6285,12 @@
     "3240801dbe",
     "b04060de9f",
     "ba59dfb3af",
-    "9b0e4bd27a"
+    "9b0e4bd27a",
+    "106d234cd4"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": true
   },
   {
@@ -5770,7 +6313,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -5803,7 +6346,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-29",
@@ -5896,7 +6439,7 @@
    "sub": null,
    "naam": "2027 Bank of Hong Kong Tennis Open",
    "start": "2027-01-03",
-   "eind": "2027-01-09",
+   "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
     "Ziggo Sport",
@@ -5914,6 +6457,7 @@
     "a353c7a583",
     "cbc53538e1",
     "1a15bb7118",
+    "c4d8a51c5f",
     "6454719a41",
     "383d4e33fd"
    ],
@@ -5933,7 +6477,8 @@
    "zenders": [
     "Ziggo Sport 4",
     "Ziggo Sport 3",
-    "Ziggo Sport 5"
+    "Ziggo Sport 5",
+    "Ziggo Sport"
    ],
    "uitzendingen": [
     "b6cf8d9456",
@@ -5959,7 +6504,8 @@
     "0b60cd8d43",
     "62869030f6",
     "0b92a49429",
-    "25203d3d7e"
+    "25203d3d7e",
+    "316aebfa1d"
    ],
    "bron": "wta",
    "niveau": "WTA 500",
@@ -5972,15 +6518,17 @@
    "sub": null,
    "naam": "TGL Golf",
    "start": "2027-01-03",
-   "eind": "2027-01-09",
+   "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
-    "Ziggo Sport 6"
+    "Ziggo Sport 6",
+    "Ziggo Sport"
    ],
    "uitzendingen": [
     "d1593471db",
     "3db58a3c33",
-    "84dd3a1195"
+    "84dd3a1195",
+    "7ca424cfb3"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6002,10 +6550,30 @@
    "uitzendingen": [
     "6cd3079674",
     "6a98c927d1",
-    "56a17cd965"
+    "56a17cd965",
+    "b6a3f4ebc1"
    ],
    "bron": "wta",
    "niveau": "WTA 250",
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "overig-super-bowl-lviii-2027-01-04",
+   "sport": "overig",
+   "sub": null,
+   "naam": "Super Bowl LVIII",
+   "start": "2027-01-04",
+   "eind": "2027-01-04",
+   "plaats": "",
+   "zenders": [
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "0b46003383"
+   ],
+   "bron": "gids",
+   "niveau": null,
    "lopend": false,
    "eind_onbekend": false
   },
@@ -6060,14 +6628,15 @@
    "sub": null,
    "naam": "EK allround & sprint Heerenveen",
    "start": "2027-01-08",
-   "eind": "2027-01-09",
+   "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
     "NOS Live"
    ],
    "uitzendingen": [
     "1372d12163",
-    "79cd4b4e3e"
+    "79cd4b4e3e",
+    "dc85e65deb"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6080,14 +6649,16 @@
    "sub": null,
    "naam": "PDC European Tour",
    "start": "2027-01-09",
-   "eind": "2027-01-09",
+   "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
     "Viaplay TV"
    ],
    "uitzendingen": [
     "aea7019be2",
-    "447f76d045"
+    "447f76d045",
+    "50ed993a86",
+    "2f65267d6d"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6855,6 +7426,21 @@
    "uitzendingen": [],
    "bron": "wta",
    "niveau": "WTA 1000",
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "tennis-grand-prix-son-altesse-royale-la-princesse-lalla-meryem-2027-04-27",
+   "sport": "tennis",
+   "sub": "wta",
+   "naam": "Grand Prix Son Altesse Royale La Princesse Lalla Meryem",
+   "start": "2027-04-27",
+   "eind": "2027-05-02",
+   "plaats": "Rabat, MAR",
+   "zenders": [],
+   "uitzendingen": [],
+   "bron": "wta",
+   "niveau": "WTA 250",
    "lopend": false,
    "eind_onbekend": false
   }
