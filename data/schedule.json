@@ -1,68 +1,25 @@
 {
- "bijgewerkt": "2026-12-27T01:39+01:00",
+ "bijgewerkt": "2026-12-27T02:37+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-27T01:39+01:00",
-  "premierleague": "2026-12-27T01:39+01:00",
-  "wta": "2026-12-27T01:39+01:00",
-  "nos": "2026-12-27T01:39+01:00",
-  "uefa": "2026-12-27T01:39+01:00",
-  "nhl": "2026-12-27T01:39+01:00",
-  "eredivisie": "2026-12-27T01:39+01:00",
-  "umb": "2026-12-27T01:39+01:00",
-  "f1": "2026-12-27T01:39+01:00",
-  "padel-kalender": "2026-12-27T01:39+01:00",
-  "wnt": "2026-12-27T01:39+01:00",
-  "viaplay": "2026-12-27T01:39+01:00",
-  "ziggosport": "2026-12-27T01:39+01:00",
-  "ziggogo": "2026-12-27T01:39+01:00",
-  "padel-schema": "2026-12-27T01:39+01:00"
+  "tvgids": "2026-12-27T02:37+01:00",
+  "premierleague": "2026-12-27T02:37+01:00",
+  "wta": "2026-12-27T02:37+01:00",
+  "nos": "2026-12-27T02:37+01:00",
+  "uefa": "2026-12-27T02:37+01:00",
+  "nhl": "2026-12-27T02:37+01:00",
+  "eredivisie": "2026-12-27T02:37+01:00",
+  "umb": "2026-12-27T02:37+01:00",
+  "f1": "2026-12-27T02:37+01:00",
+  "padel-kalender": "2026-12-27T02:37+01:00",
+  "wnt": "2026-12-27T02:37+01:00",
+  "viaplay": "2026-12-27T02:37+01:00",
+  "ziggosport": "2026-12-27T02:37+01:00",
+  "ziggogo": "2026-12-27T02:37+01:00",
+  "padel-schema": "2026-12-27T02:37+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "bd0ea7ec96",
-   "sport": "football",
-   "sub": null,
-   "competitie": "NFL",
-   "titel": "Indianapolis Colts - Cincinnati Bengals",
-   "start": "2026-12-26T22:30+01:00",
-   "eind": "2026-12-27T02:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "2a28d9a03c",
-   "sport": "ijshockey",
-   "sub": null,
-   "competitie": "NHL",
-   "titel": "Florida Panthers - Tampa Bay Lightning",
-   "start": "2026-12-27T00:00+01:00",
-   "eind": "2026-12-27T02:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nhl"
-   ],
-   "aftrap": "2026-12-27T00:00+01:00"
-  },
   {
    "id": "d2a37e2f98",
    "sport": "football",
@@ -5947,53 +5904,6 @@
  ],
  "toernooien": [
   {
-   "id": "football-live-college-football-2026-12-26",
-   "sport": "football",
-   "sub": null,
-   "naam": "Live: College Football",
-   "start": "2026-12-26",
-   "eind": "2027-01-05",
-   "plaats": "",
-   "zenders": [
-    "ESPN 4",
-    "ESPN",
-    "ESPN 3",
-    "ESPN 2"
-   ],
-   "uitzendingen": [
-    "d2a37e2f98",
-    "6b4cdced92",
-    "a7066542ac",
-    "bc2be114c8",
-    "d612b30de9",
-    "d11bab8c95",
-    "a32c9f2885",
-    "e0f30a89cd",
-    "efaff54458",
-    "251e4151ef",
-    "3641ea9fbb",
-    "e1cf79a370",
-    "b99a1470a3",
-    "bd0ea7ec96",
-    "09824d623c",
-    "f148798749",
-    "fc3031ce68",
-    "f7c454d3ac",
-    "ede4ab54b2",
-    "e4afff6298",
-    "cbdf2ed9bc",
-    "b2f21ff4bd",
-    "bb7bf35b6d",
-    "30cd3c87a0",
-    "8a7b183aaa",
-    "d1849cc7b4"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "darts-2027-pdc-world-darts-championship-2026-12-27",
    "sport": "darts",
    "sub": null,
@@ -6024,6 +5934,52 @@
    "eind_onbekend": false
   },
   {
+   "id": "football-live-college-football-2026-12-27",
+   "sport": "football",
+   "sub": null,
+   "naam": "Live: College Football",
+   "start": "2026-12-27",
+   "eind": "2027-01-05",
+   "plaats": "",
+   "zenders": [
+    "ESPN 4",
+    "ESPN 3",
+    "ESPN 2",
+    "ESPN"
+   ],
+   "uitzendingen": [
+    "d2a37e2f98",
+    "6b4cdced92",
+    "a7066542ac",
+    "bc2be114c8",
+    "d612b30de9",
+    "d11bab8c95",
+    "a32c9f2885",
+    "e0f30a89cd",
+    "efaff54458",
+    "251e4151ef",
+    "3641ea9fbb",
+    "e1cf79a370",
+    "b99a1470a3",
+    "09824d623c",
+    "f148798749",
+    "fc3031ce68",
+    "f7c454d3ac",
+    "ede4ab54b2",
+    "e4afff6298",
+    "cbdf2ed9bc",
+    "b2f21ff4bd",
+    "bb7bf35b6d",
+    "30cd3c87a0",
+    "8a7b183aaa",
+    "d1849cc7b4"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
    "id": "ijshockey-nhl-2026-12-27",
    "sport": "ijshockey",
    "sub": null,
@@ -6037,7 +5993,6 @@
     "ESPN 4"
    ],
    "uitzendingen": [
-    "2a28d9a03c",
     "62aaf8b6a0",
     "91e3302fc2",
     "eb303fbd0c",
