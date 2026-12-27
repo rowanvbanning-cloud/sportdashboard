@@ -1,10 +1,6 @@
 {
- "run": "2026-12-27T06:29+01:00",
+ "run": "2026-12-27T07:27+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "nos": {
    "ok": true,
    "items": 46
@@ -13,25 +9,29 @@
    "ok": true,
    "items": 60
   },
+  "nhl": {
+   "ok": true,
+   "items": 157
+  },
   "uefa": {
    "ok": true,
    "items": 0
   },
-  "nhl": {
+  "eredivisie": {
    "ok": true,
-   "items": 157
+   "items": 306
   },
   "wta": {
    "ok": true,
    "items": 34
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
   },
   "wnt": {
    "ok": true,
