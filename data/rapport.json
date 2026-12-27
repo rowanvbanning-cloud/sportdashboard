@@ -1,17 +1,17 @@
 {
- "run": "2026-12-27T05:31+01:00",
+ "run": "2026-12-27T06:29+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
    "items": 306
   },
-  "premierleague": {
-   "ok": true,
-   "items": 60
-  },
   "nos": {
    "ok": true,
    "items": 46
+  },
+  "premierleague": {
+   "ok": true,
+   "items": 60
   },
   "uefa": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9324
+   "items": 9326
   },
   "tvgids": {
    "ok": true,
@@ -94,6 +94,6 @@
  "uitzendingen": 273,
  "onzeker": 12,
  "conflicten": 1,
- "toernooien": 71,
+ "toernooien": 70,
  "ongeldig": []
 }
