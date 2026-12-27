@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-27T22:57+01:00",
+ "bijgewerkt": "2026-12-27T23:54+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-27T22:57+01:00",
-  "premierleague": "2026-12-27T22:57+01:00",
-  "wta": "2026-12-27T22:57+01:00",
-  "nos": "2026-12-27T22:57+01:00",
-  "uefa": "2026-12-27T22:57+01:00",
-  "nhl": "2026-12-27T22:57+01:00",
-  "eredivisie": "2026-12-27T22:57+01:00",
-  "umb": "2026-12-27T22:57+01:00",
-  "f1": "2026-12-27T22:57+01:00",
-  "padel-kalender": "2026-12-27T22:57+01:00",
-  "wnt": "2026-12-27T22:57+01:00",
-  "viaplay": "2026-12-27T22:57+01:00",
-  "ziggosport": "2026-12-27T22:57+01:00",
-  "ziggogo": "2026-12-27T22:57+01:00",
-  "padel-schema": "2026-12-27T22:57+01:00"
+  "tvgids": "2026-12-27T23:54+01:00",
+  "premierleague": "2026-12-27T23:54+01:00",
+  "wta": "2026-12-27T23:54+01:00",
+  "nos": "2026-12-27T23:54+01:00",
+  "uefa": "2026-12-27T23:54+01:00",
+  "nhl": "2026-12-27T23:54+01:00",
+  "eredivisie": "2026-12-27T23:54+01:00",
+  "umb": "2026-12-27T23:54+01:00",
+  "f1": "2026-12-27T23:54+01:00",
+  "padel-kalender": "2026-12-27T23:54+01:00",
+  "wnt": "2026-12-27T23:54+01:00",
+  "viaplay": "2026-12-27T23:54+01:00",
+  "ziggosport": "2026-12-27T23:54+01:00",
+  "ziggogo": "2026-12-27T23:54+01:00",
+  "padel-schema": "2026-12-27T23:54+01:00"
  },
  "uitzendingen": [
   {
@@ -46,52 +46,6 @@
     "Beau Greaves – Jack Drayton",
     "Luke Littler – Scott Williams"
    ]
-  },
-  {
-   "id": "bad9c1edb3",
-   "sport": "golf",
-   "sub": null,
-   "competitie": "TGL Golf",
-   "titel": "Jupiter Links GC - Los Angeles Golf Club",
-   "start": "2026-12-27T21:00+01:00",
-   "eind": "2026-12-27T23:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport",
-    "Ziggo Sport 6"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
-   ]
-  },
-  {
-   "id": "62aaf8b6a0",
-   "sport": "ijshockey",
-   "sub": null,
-   "competitie": "NHL",
-   "titel": "Chicago Blackhawks - Philadelphia Flyers",
-   "start": "2026-12-27T21:00+01:00",
-   "eind": "2026-12-27T23:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nhl"
-   ],
-   "aftrap": "2026-12-27T21:00+01:00"
   },
   {
    "id": "f148798749",
@@ -3839,28 +3793,6 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "00bd361a2d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton - Bournemouth",
-   "start": "2027-01-05T20:20+01:00",
-   "eind": "2027-01-05T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-05T20:30+01:00"
-  },
-  {
    "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
@@ -5711,57 +5643,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "ijshockey-nhl-2026-12-27",
-   "sport": "ijshockey",
-   "sub": null,
-   "naam": "NHL",
-   "start": "2026-12-27",
-   "eind": "2027-01-09",
-   "plaats": "",
-   "zenders": [
-    "ESPN 2",
-    "ESPN 3",
-    "ESPN 4"
-   ],
-   "uitzendingen": [
-    "62aaf8b6a0",
-    "91e3302fc2",
-    "eb303fbd0c",
-    "7c739b8b7b",
-    "3240801dbe",
-    "b04060de9f",
-    "ba59dfb3af",
-    "9b0e4bd27a"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
-   "id": "golf-tgl-golf-2026-12-27",
-   "sport": "golf",
-   "sub": null,
-   "naam": "TGL Golf",
-   "start": "2026-12-27",
-   "eind": "2027-01-09",
-   "plaats": "",
-   "zenders": [
-    "Ziggo Sport",
-    "Ziggo Sport 6"
-   ],
-   "uitzendingen": [
-    "bad9c1edb3",
-    "d1593471db",
-    "3db58a3c33",
-    "84dd3a1195"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
    "id": "wintersport-fis-alpine-ski-world-cup-2026-12-28",
    "sport": "wintersport",
    "sub": null,
@@ -5841,6 +5722,33 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "ijshockey-nhl-2026-12-28",
+   "sport": "ijshockey",
+   "sub": null,
+   "naam": "NHL",
+   "start": "2026-12-28",
+   "eind": "2027-01-09",
+   "plaats": "",
+   "zenders": [
+    "ESPN 2",
+    "ESPN 3",
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "91e3302fc2",
+    "eb303fbd0c",
+    "7c739b8b7b",
+    "3240801dbe",
+    "b04060de9f",
+    "ba59dfb3af",
+    "9b0e4bd27a"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "schaatsen-speed-skating-2026-12-28",
@@ -6057,6 +5965,27 @@
    "niveau": "WTA 500",
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "golf-tgl-golf-2027-01-03",
+   "sport": "golf",
+   "sub": null,
+   "naam": "TGL Golf",
+   "start": "2027-01-03",
+   "eind": "2027-01-09",
+   "plaats": "",
+   "zenders": [
+    "Ziggo Sport 6"
+   ],
+   "uitzendingen": [
+    "d1593471db",
+    "3db58a3c33",
+    "84dd3a1195"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "tennis-asb-classic-2027-01-04",
