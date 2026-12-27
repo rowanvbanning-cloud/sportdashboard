@@ -1,6 +1,10 @@
 {
- "run": "2026-12-27T04:33+01:00",
+ "run": "2026-12-27T05:31+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "premierleague": {
    "ok": true,
    "items": 60
@@ -9,17 +13,13 @@
    "ok": true,
    "items": 46
   },
-  "nhl": {
-   "ok": true,
-   "items": 157
-  },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "uefa": {
    "ok": true,
    "items": 0
+  },
+  "nhl": {
+   "ok": true,
+   "items": 157
   },
   "wta": {
    "ok": true,
@@ -33,17 +33,17 @@
    "ok": true,
    "items": 31
   },
-  "padel-kalender": {
-   "ok": true,
-   "items": 49
-  },
   "wnt": {
    "ok": true,
    "items": 44
   },
+  "padel-kalender": {
+   "ok": true,
+   "items": 49
+  },
   "viaplay": {
    "ok": true,
-   "items": 54
+   "items": 55
   },
   "ziggosport": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 4974
+   "items": 5059
   },
   "padel-schema": {
    "ok": true,
@@ -63,7 +63,6 @@
   }
  },
  "meldingen": [
-  "tvgids: https://www.tvgids.nl/gids/01-01-2027/rtl7-ziggosport-ziggosport2: URLError: <urlopen error timed out>",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
