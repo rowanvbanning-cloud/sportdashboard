@@ -1,45 +1,25 @@
 {
- "bijgewerkt": "2026-12-27T00:41+01:00",
+ "bijgewerkt": "2026-12-27T01:39+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-27T00:41+01:00",
-  "premierleague": "2026-12-27T00:41+01:00",
-  "wta": "2026-12-27T00:41+01:00",
-  "nos": "2026-12-27T00:41+01:00",
-  "uefa": "2026-12-27T00:41+01:00",
-  "nhl": "2026-12-27T00:41+01:00",
-  "eredivisie": "2026-12-27T00:41+01:00",
-  "umb": "2026-12-27T00:41+01:00",
-  "f1": "2026-12-27T00:41+01:00",
-  "padel-kalender": "2026-12-27T00:41+01:00",
-  "wnt": "2026-12-27T00:41+01:00",
-  "viaplay": "2026-12-27T00:41+01:00",
-  "ziggosport": "2026-12-27T00:41+01:00",
-  "ziggogo": "2026-12-27T00:41+01:00",
-  "padel-schema": "2026-12-27T00:41+01:00"
+  "tvgids": "2026-12-27T01:39+01:00",
+  "premierleague": "2026-12-27T01:39+01:00",
+  "wta": "2026-12-27T01:39+01:00",
+  "nos": "2026-12-27T01:39+01:00",
+  "uefa": "2026-12-27T01:39+01:00",
+  "nhl": "2026-12-27T01:39+01:00",
+  "eredivisie": "2026-12-27T01:39+01:00",
+  "umb": "2026-12-27T01:39+01:00",
+  "f1": "2026-12-27T01:39+01:00",
+  "padel-kalender": "2026-12-27T01:39+01:00",
+  "wnt": "2026-12-27T01:39+01:00",
+  "viaplay": "2026-12-27T01:39+01:00",
+  "ziggosport": "2026-12-27T01:39+01:00",
+  "ziggogo": "2026-12-27T01:39+01:00",
+  "padel-schema": "2026-12-27T01:39+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "f5cb76000c",
-   "sport": "football",
-   "sub": null,
-   "competitie": "NCAA College Football · CFB",
-   "titel": "North Carolina vs Illinois",
-   "start": "2026-12-26T21:30+01:00",
-   "eind": "2026-12-27T01:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
   {
    "id": "bd0ea7ec96",
    "sport": "football",
@@ -6003,7 +5983,6 @@
     "e4afff6298",
     "cbdf2ed9bc",
     "b2f21ff4bd",
-    "f5cb76000c",
     "bb7bf35b6d",
     "30cd3c87a0",
     "8a7b183aaa",

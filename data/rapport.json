@@ -1,10 +1,6 @@
 {
- "run": "2026-12-27T00:41+01:00",
+ "run": "2026-12-27T01:39+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "premierleague": {
    "ok": true,
    "items": 60
@@ -13,13 +9,17 @@
    "ok": true,
    "items": 46
   },
-  "uefa": {
-   "ok": true,
-   "items": 0
-  },
   "nhl": {
    "ok": true,
    "items": 157
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "wta": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9322
+   "items": 9324
   },
   "tvgids": {
    "ok": true,
@@ -91,8 +91,8 @@
   "alleen op ziggosport.nl: 09-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 10-01 05:00 Ziggo Sport 5 WTA: ASB Classic"
  ],
- "uitzendingen": 276,
- "onzeker": 13,
+ "uitzendingen": 275,
+ "onzeker": 12,
  "conflicten": 1,
  "toernooien": 71,
  "ongeldig": []
