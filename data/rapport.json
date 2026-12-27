@@ -1,10 +1,6 @@
 {
- "run": "2026-12-27T12:18+01:00",
+ "run": "2026-12-27T13:16+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "nos": {
    "ok": true,
    "items": 46
@@ -13,17 +9,21 @@
    "ok": true,
    "items": 60
   },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "nhl": {
    "ok": true,
    "items": 157
   },
-  "uefa": {
-   "ok": true,
-   "items": 0
-  },
   "wta": {
    "ok": true,
    "items": 34
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "f1": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5059
+   "items": 4986
   },
   "padel-schema": {
    "ok": true,
@@ -63,6 +63,7 @@
   }
  },
  "meldingen": [
+  "tvgids: https://www.tvgids.nl/gids/30-12-2026/viaplaytvplus-eurosport1-eurosport2: URLError: <urlopen error timed out>",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
