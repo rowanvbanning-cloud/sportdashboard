@@ -1,71 +1,25 @@
 {
- "bijgewerkt": "2026-12-27T18:06+01:00",
+ "bijgewerkt": "2026-12-27T19:04+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-27T18:06+01:00",
-  "premierleague": "2026-12-27T18:06+01:00",
-  "wta": "2026-12-27T18:06+01:00",
-  "nos": "2026-12-27T18:06+01:00",
-  "uefa": "2026-12-27T18:06+01:00",
-  "nhl": "2026-12-27T18:06+01:00",
-  "eredivisie": "2026-12-27T18:06+01:00",
-  "umb": "2026-12-27T18:06+01:00",
-  "f1": "2026-12-27T18:06+01:00",
-  "padel-kalender": "2026-12-27T18:06+01:00",
-  "wnt": "2026-12-27T18:06+01:00",
-  "viaplay": "2026-12-27T18:06+01:00",
-  "ziggosport": "2026-12-27T18:06+01:00",
-  "ziggogo": "2026-12-27T18:06+01:00",
-  "padel-schema": "2026-12-27T18:06+01:00"
+  "tvgids": "2026-12-27T19:04+01:00",
+  "premierleague": "2026-12-27T19:04+01:00",
+  "wta": "2026-12-27T19:04+01:00",
+  "nos": "2026-12-27T19:04+01:00",
+  "uefa": "2026-12-27T19:04+01:00",
+  "nhl": "2026-12-27T19:04+01:00",
+  "eredivisie": "2026-12-27T19:04+01:00",
+  "umb": "2026-12-27T19:04+01:00",
+  "f1": "2026-12-27T19:04+01:00",
+  "padel-kalender": "2026-12-27T19:04+01:00",
+  "wnt": "2026-12-27T19:04+01:00",
+  "viaplay": "2026-12-27T19:04+01:00",
+  "ziggosport": "2026-12-27T19:04+01:00",
+  "ziggogo": "2026-12-27T19:04+01:00",
+  "padel-schema": "2026-12-27T19:04+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "1b824e105c",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-27T13:25+01:00",
-   "eind": "2026-12-27T18:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Adam Gawlas – Jermaine Wattimena",
-    "Cor Dekker – Kevin Doets",
-    "Callan Rydz – Rob Cross"
-   ]
-  },
-  {
-   "id": "52eca181da",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "AFC Champions League Elite Soccer",
-   "titel": "Al-Nassr - Al-Wasl FC",
-   "start": "2026-12-27T16:50+01:00",
-   "eind": "2026-12-27T19:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "ec437458b7",
    "sport": "voetbal",
@@ -3972,28 +3926,6 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "00bd361a2d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton - Bournemouth",
-   "start": "2027-01-05T20:20+01:00",
-   "eind": "2027-01-05T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-05T20:30+01:00"
-  },
-  {
    "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
@@ -5779,8 +5711,7 @@
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "Viaplay TV+",
-    "Viaplay"
+    "Viaplay TV+"
    ],
    "uitzendingen": [
     "e36da11f03",
@@ -5793,8 +5724,7 @@
     "f571ebdae6",
     "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065",
-    "1b824e105c"
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
