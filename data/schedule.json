@@ -1,50 +1,25 @@
 {
- "bijgewerkt": "2026-12-28T18:18+01:00",
+ "bijgewerkt": "2026-12-28T19:16+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-28T18:18+01:00",
-  "premierleague": "2026-12-28T18:18+01:00",
-  "wta": "2026-12-28T18:18+01:00",
-  "nos": "2026-12-28T18:18+01:00",
-  "uefa": "2026-12-28T18:18+01:00",
-  "nhl": "2026-12-28T18:18+01:00",
-  "eredivisie": "2026-12-28T18:18+01:00",
-  "umb": "2026-12-28T18:18+01:00",
-  "f1": "2026-12-28T18:18+01:00",
-  "padel-kalender": "2026-12-28T18:18+01:00",
-  "wnt": "2026-12-28T18:18+01:00",
-  "viaplay": "2026-12-28T18:18+01:00",
-  "ziggosport": "2026-12-28T18:18+01:00",
-  "ziggogo": "2026-12-28T18:18+01:00",
-  "padel-schema": "2026-12-28T18:18+01:00"
+  "tvgids": "2026-12-28T19:16+01:00",
+  "premierleague": "2026-12-28T19:16+01:00",
+  "wta": "2026-12-28T19:16+01:00",
+  "nos": "2026-12-28T19:16+01:00",
+  "uefa": "2026-12-28T19:16+01:00",
+  "nhl": "2026-12-28T19:16+01:00",
+  "eredivisie": "2026-12-28T19:16+01:00",
+  "umb": "2026-12-28T19:16+01:00",
+  "f1": "2026-12-28T19:16+01:00",
+  "padel-kalender": "2026-12-28T19:16+01:00",
+  "wnt": "2026-12-28T19:16+01:00",
+  "viaplay": "2026-12-28T19:16+01:00",
+  "ziggosport": "2026-12-28T19:16+01:00",
+  "ziggogo": "2026-12-28T19:16+01:00",
+  "padel-schema": "2026-12-28T19:16+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "73fc0008ea",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-28T13:25+01:00",
-   "eind": "2026-12-28T18:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Alan Soutar – Niko Springer",
-    "Archie Self – Andrew Gilding",
-    "Justin Hood – Gary Anderson"
-   ]
-  },
   {
    "id": "44c5c2d2d4",
    "sport": "wintersport",
@@ -3634,28 +3609,6 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "00bd361a2d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton - Bournemouth",
-   "start": "2027-01-05T20:20+01:00",
-   "eind": "2027-01-05T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-05T20:30+01:00"
-  },
-  {
    "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
@@ -5955,8 +5908,7 @@
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "Viaplay TV+",
-    "Viaplay"
+    "Viaplay TV+"
    ],
    "uitzendingen": [
     "ce20106172",
@@ -5967,8 +5919,7 @@
     "f571ebdae6",
     "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065",
-    "73fc0008ea"
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
