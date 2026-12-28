@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-28T10:33+01:00",
+ "bijgewerkt": "2026-12-28T11:31+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-28T09:35+01:00",
-  "premierleague": "2026-12-28T10:33+01:00",
-  "wta": "2026-12-28T10:33+01:00",
-  "nos": "2026-12-28T10:33+01:00",
-  "uefa": "2026-12-28T10:33+01:00",
-  "nhl": "2026-12-28T10:33+01:00",
-  "eredivisie": "2026-12-28T10:33+01:00",
-  "umb": "2026-12-28T10:33+01:00",
-  "f1": "2026-12-28T10:33+01:00",
-  "padel-kalender": "2026-12-28T10:33+01:00",
-  "wnt": "2026-12-28T10:33+01:00",
-  "viaplay": "2026-12-28T10:33+01:00",
-  "ziggosport": "2026-12-28T10:33+01:00",
-  "ziggogo": "2026-12-28T10:33+01:00",
-  "padel-schema": "2026-12-28T10:33+01:00"
+  "tvgids": "2026-12-28T11:31+01:00",
+  "premierleague": "2026-12-28T11:31+01:00",
+  "wta": "2026-12-28T11:31+01:00",
+  "nos": "2026-12-28T11:31+01:00",
+  "uefa": "2026-12-28T11:31+01:00",
+  "nhl": "2026-12-28T11:31+01:00",
+  "eredivisie": "2026-12-28T11:31+01:00",
+  "umb": "2026-12-28T11:31+01:00",
+  "f1": "2026-12-28T11:31+01:00",
+  "padel-kalender": "2026-12-28T11:31+01:00",
+  "wnt": "2026-12-28T11:31+01:00",
+  "viaplay": "2026-12-28T11:31+01:00",
+  "ziggosport": "2026-12-28T11:31+01:00",
+  "ziggogo": "2026-12-28T11:31+01:00",
+  "padel-schema": "2026-12-28T11:31+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "f783934bc2",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Skiing",
-   "titel": "Reuzenslalom : Run 1",
-   "start": "2026-12-28T09:45+01:00",
-   "eind": "2026-12-28T11:16+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "46dc3ea051",
    "sport": "schaatsen",
@@ -3389,8 +3368,7 @@
    "afwijking": "alleen in tvgids.nl",
    "bronnen": [
     "tvgids"
-   ],
-   "bewaard": "2026-12-28T09:35+01:00"
+   ]
   },
   {
    "id": "0010bb059b",
@@ -3734,6 +3712,28 @@
    "sub": null,
    "competitie": "Premier League",
    "titel": "Arsenal - Brentford",
+   "start": "2027-01-05T20:20+01:00",
+   "eind": "2027-01-05T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-05T20:30+01:00"
+  },
+  {
+   "id": "00bd361a2d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Brighton - Bournemouth",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
@@ -5005,14 +5005,16 @@
    "eind": "2027-01-08T22:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV"
+    "Viaplay TV",
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "viaplay"
    ]
   },
   {
@@ -6130,18 +6132,17 @@
     "5d27c1bbf5",
     "2d20e85c92",
     "6c3c106ad0",
-    "f783934bc2",
-    "3a45ef2a78",
-    "d56c67ef70",
-    "b17a07994f",
-    "7c08f620fc",
-    "0110c9238b",
     "cba724648e",
     "20d3b8e221",
     "53e0196261",
     "9f3c81a3f6",
     "6c5cc1ae4c",
     "224413d072",
+    "3a45ef2a78",
+    "d56c67ef70",
+    "b17a07994f",
+    "7c08f620fc",
+    "0110c9238b",
     "f2e332a911"
    ],
    "bron": "gids",
