@@ -1,5 +1,5 @@
 {
- "run": "2026-12-28T09:35+01:00",
+ "run": "2026-12-28T10:33+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5098
+   "items": 4935
   },
   "padel-schema": {
    "ok": true,
@@ -63,6 +63,7 @@
   }
  },
  "meldingen": [
+  "tvgids: https://www.tvgids.nl/gids/04-01-2027/npo1-npo2-npo3: URLError: <urlopen error timed out>",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
