@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-28T21:12+01:00",
+ "bijgewerkt": "2026-12-28T22:10+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-28T21:12+01:00",
-  "premierleague": "2026-12-28T21:12+01:00",
-  "wta": "2026-12-28T21:12+01:00",
-  "nos": "2026-12-28T21:12+01:00",
-  "uefa": "2026-12-28T21:12+01:00",
-  "nhl": "2026-12-28T21:12+01:00",
-  "eredivisie": "2026-12-28T21:12+01:00",
-  "umb": "2026-12-28T21:12+01:00",
-  "f1": "2026-12-28T21:12+01:00",
-  "padel-kalender": "2026-12-28T21:12+01:00",
-  "wnt": "2026-12-28T21:12+01:00",
-  "viaplay": "2026-12-28T21:12+01:00",
-  "ziggosport": "2026-12-28T21:12+01:00",
-  "ziggogo": "2026-12-28T21:12+01:00",
-  "padel-schema": "2026-12-28T21:12+01:00"
+  "tvgids": "2026-12-28T22:10+01:00",
+  "premierleague": "2026-12-28T22:10+01:00",
+  "wta": "2026-12-28T22:10+01:00",
+  "nos": "2026-12-28T22:10+01:00",
+  "uefa": "2026-12-28T22:10+01:00",
+  "nhl": "2026-12-28T22:10+01:00",
+  "eredivisie": "2026-12-28T22:10+01:00",
+  "umb": "2026-12-28T22:10+01:00",
+  "f1": "2026-12-28T22:10+01:00",
+  "padel-kalender": "2026-12-28T22:10+01:00",
+  "wnt": "2026-12-28T22:10+01:00",
+  "viaplay": "2026-12-28T22:10+01:00",
+  "ziggosport": "2026-12-28T22:10+01:00",
+  "ziggogo": "2026-12-28T22:10+01:00",
+  "padel-schema": "2026-12-28T22:10+01:00"
  },
  "uitzendingen": [
   {
@@ -3702,6 +3702,25 @@
    "vanaf": {
     "Ziggo Sport": "22:45"
    }
+  },
+  {
+   "id": "70bd8e2a57",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Sunderland - Liverpool",
+   "start": "2027-01-05T21:15+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "zender nog onbekend",
+   "bronnen": [
+    "premierleague"
+   ],
+   "aftrap": "2027-01-05T21:15+01:00"
   },
   {
    "id": "938fb8d320",
