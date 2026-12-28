@@ -1,10 +1,6 @@
 {
- "run": "2026-12-28T06:41+01:00",
+ "run": "2026-12-28T07:39+01:00",
  "bronnen": {
-  "nos": {
-   "ok": true,
-   "items": 45
-  },
   "eredivisie": {
    "ok": true,
    "items": 306
@@ -13,13 +9,17 @@
    "ok": true,
    "items": 60
   },
-  "uefa": {
+  "nos": {
    "ok": true,
-   "items": 0
+   "items": 45
   },
   "nhl": {
    "ok": true,
    "items": 160
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "wta": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 55
+   "items": 54
   },
   "ziggosport": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 4987
+   "items": 5098
   },
   "padel-schema": {
    "ok": true,
@@ -63,7 +63,6 @@
   }
  },
  "meldingen": [
-  "tvgids: https://www.tvgids.nl/gids/30-12-2026/ziggosport6-espn-espn2: URLError: <urlopen error timed out>",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
@@ -101,7 +100,7 @@
   "alleen op ziggosport.nl: 10-01 10:30 Ziggo Sport 5 WTA: ASB Classic",
   "alleen op ziggosport.nl: 11-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 281,
+ "uitzendingen": 280,
  "onzeker": 13,
  "conflicten": 0,
  "toernooien": 72,
