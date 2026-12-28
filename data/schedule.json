@@ -1,33 +1,33 @@
 {
- "bijgewerkt": "2026-12-28T05:43+01:00",
+ "bijgewerkt": "2026-12-28T06:41+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2026-12-28T05:43+01:00",
-  "wta": "2026-12-28T05:43+01:00",
   "tvgids": "2026-12-28T05:43+01:00",
-  "nos": "2026-12-28T05:43+01:00",
-  "uefa": "2026-12-28T05:43+01:00",
-  "nhl": "2026-12-28T05:43+01:00",
-  "eredivisie": "2026-12-28T05:43+01:00",
-  "umb": "2026-12-28T05:43+01:00",
-  "f1": "2026-12-28T05:43+01:00",
-  "padel-kalender": "2026-12-28T05:43+01:00",
-  "wnt": "2026-12-28T05:43+01:00",
-  "viaplay": "2026-12-28T05:43+01:00",
-  "ziggosport": "2026-12-28T05:43+01:00",
-  "ziggogo": "2026-12-28T05:43+01:00",
-  "padel-schema": "2026-12-28T05:43+01:00"
+  "premierleague": "2026-12-28T06:41+01:00",
+  "wta": "2026-12-28T06:41+01:00",
+  "nos": "2026-12-28T06:41+01:00",
+  "uefa": "2026-12-28T06:41+01:00",
+  "nhl": "2026-12-28T06:41+01:00",
+  "eredivisie": "2026-12-28T06:41+01:00",
+  "umb": "2026-12-28T06:41+01:00",
+  "f1": "2026-12-28T06:41+01:00",
+  "padel-kalender": "2026-12-28T06:41+01:00",
+  "wnt": "2026-12-28T06:41+01:00",
+  "viaplay": "2026-12-28T06:41+01:00",
+  "ziggosport": "2026-12-28T06:41+01:00",
+  "ziggogo": "2026-12-28T06:41+01:00",
+  "padel-schema": "2026-12-28T06:41+01:00"
  },
  "uitzendingen": [
   {
-   "id": "0bde6f1940",
+   "id": "f783934bc2",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Alpine Skiing",
-   "titel": "Gosau: Reuzenslalom: Run 1 Vrouwen",
+   "titel": "Reuzenslalom : Run 1",
    "start": "2026-12-28T09:45+01:00",
-   "eind": "2026-12-28T11:15+01:00",
+   "eind": "2026-12-28T11:16+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -65,13 +65,13 @@
    ]
   },
   {
-   "id": "7646583dba",
+   "id": "4c2a01e421",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Alpine Ski World Cup",
    "titel": "Bormio: Afdaling: Mannen",
-   "start": "2026-12-28T11:15+01:00",
-   "eind": "2026-12-28T13:00+01:00",
+   "start": "2026-12-28T11:16+01:00",
+   "eind": "2026-12-28T13:04+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -86,13 +86,13 @@
    ]
   },
   {
-   "id": "c0bfe9d506",
+   "id": "3a45ef2a78",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Alpine Skiing",
-   "titel": "Gosau: Reuzenslalom: Run 2 Vrouwen",
-   "start": "2026-12-28T13:00+01:00",
-   "eind": "2026-12-28T14:15+01:00",
+   "titel": "Reuzenslalom : Run 2",
+   "start": "2026-12-28T13:04+01:00",
+   "eind": "2026-12-28T14:19+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -155,12 +155,12 @@
    ]
   },
   {
-   "id": "aa7f13a96d",
+   "id": "21cf4863a8",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
-   "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Vrouwen",
-   "start": "2026-12-28T15:00+01:00",
+   "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Mannen",
+   "start": "2026-12-28T15:05+01:00",
    "eind": "2026-12-28T17:00+01:00",
    "tijd_volgt": false,
    "zenders": [
@@ -182,7 +182,7 @@
    "competitie": "FIS Ski Jumping",
    "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Mannen",
    "start": "2026-12-28T17:30+01:00",
-   "eind": "2026-12-28T18:50+01:00",
+   "eind": "2026-12-28T19:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -193,6 +193,26 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "f2e332a911",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Vierschansentoernooi Oberstdorf",
+   "titel": "World Cup : Vrouwen HS137",
+   "start": "2026-12-28T18:50+01:00",
+   "eind": "2026-12-28T19:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
     "tvgids"
    ]
   },
@@ -6083,7 +6103,7 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "7646583dba",
+    "4c2a01e421",
     "bbc1579a49",
     "48b7e485f4",
     "617ac6ea4c",
@@ -6111,7 +6131,7 @@
    ],
    "uitzendingen": [
     "0ea02a0d0c",
-    "aa7f13a96d",
+    "21cf4863a8",
     "dd565d4b56",
     "a028e653ed",
     "243ee93a1e",
@@ -6133,8 +6153,8 @@
     "5d27c1bbf5",
     "2d20e85c92",
     "6c3c106ad0",
-    "0bde6f1940",
-    "c0bfe9d506",
+    "f783934bc2",
+    "3a45ef2a78",
     "d56c67ef70",
     "b17a07994f",
     "7c08f620fc",
@@ -6144,7 +6164,8 @@
     "53e0196261",
     "9f3c81a3f6",
     "6c5cc1ae4c",
-    "224413d072"
+    "224413d072",
+    "f2e332a911"
    ],
    "bron": "gids",
    "niveau": null,
