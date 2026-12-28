@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-28T22:10+01:00",
+ "bijgewerkt": "2026-12-28T23:08+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-28T22:10+01:00",
-  "premierleague": "2026-12-28T22:10+01:00",
-  "wta": "2026-12-28T22:10+01:00",
-  "nos": "2026-12-28T22:10+01:00",
-  "uefa": "2026-12-28T22:10+01:00",
-  "nhl": "2026-12-28T22:10+01:00",
-  "eredivisie": "2026-12-28T22:10+01:00",
-  "umb": "2026-12-28T22:10+01:00",
-  "f1": "2026-12-28T22:10+01:00",
-  "padel-kalender": "2026-12-28T22:10+01:00",
-  "wnt": "2026-12-28T22:10+01:00",
-  "viaplay": "2026-12-28T22:10+01:00",
-  "ziggosport": "2026-12-28T22:10+01:00",
-  "ziggogo": "2026-12-28T22:10+01:00",
-  "padel-schema": "2026-12-28T22:10+01:00"
+  "tvgids": "2026-12-28T23:08+01:00",
+  "premierleague": "2026-12-28T23:08+01:00",
+  "wta": "2026-12-28T23:08+01:00",
+  "nos": "2026-12-28T23:08+01:00",
+  "uefa": "2026-12-28T23:08+01:00",
+  "nhl": "2026-12-28T23:08+01:00",
+  "eredivisie": "2026-12-28T23:08+01:00",
+  "umb": "2026-12-28T23:08+01:00",
+  "f1": "2026-12-28T23:08+01:00",
+  "padel-kalender": "2026-12-28T23:08+01:00",
+  "wnt": "2026-12-28T23:08+01:00",
+  "viaplay": "2026-12-28T23:08+01:00",
+  "ziggosport": "2026-12-28T23:08+01:00",
+  "ziggogo": "2026-12-28T23:08+01:00",
+  "padel-schema": "2026-12-28T23:08+01:00"
  },
  "uitzendingen": [
   {
@@ -67,29 +67,6 @@
     "ziggogo",
     "tvgids"
    ]
-  },
-  {
-   "id": "eb303fbd0c",
-   "sport": "ijshockey",
-   "sub": null,
-   "competitie": "NHL",
-   "titel": "Minnesota Wild - Vegas Golden Knights",
-   "start": "2026-12-28T20:00+01:00",
-   "eind": "2026-12-28T22:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nhl"
-   ],
-   "aftrap": "2026-12-28T20:00+01:00"
   },
   {
    "id": "469356292c",
@@ -1662,8 +1639,8 @@
    ],
    "soort": "live",
    "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
+   "status": "onzeker",
+   "afwijking": "tvgids.nl: 15:20",
    "bronnen": [
     "ziggogo",
     "tvgids"
@@ -5969,33 +5946,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "ijshockey-nhl-2026-12-28",
-   "sport": "ijshockey",
-   "sub": null,
-   "naam": "NHL",
-   "start": "2026-12-28",
-   "eind": "2027-01-10",
-   "plaats": "",
-   "zenders": [
-    "ESPN 2",
-    "ESPN 3",
-    "ESPN 4"
-   ],
-   "uitzendingen": [
-    "eb303fbd0c",
-    "7c739b8b7b",
-    "3240801dbe",
-    "b04060de9f",
-    "ba59dfb3af",
-    "9b0e4bd27a",
-    "106d234cd4"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
    "id": "wintersport-fis-alpine-ski-world-cup-2026-12-29",
    "sport": "wintersport",
    "sub": null,
@@ -6124,6 +6074,32 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "ijshockey-nhl-2026-12-30",
+   "sport": "ijshockey",
+   "sub": null,
+   "naam": "NHL",
+   "start": "2026-12-30",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "ESPN 2",
+    "ESPN 3",
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "7c739b8b7b",
+    "3240801dbe",
+    "b04060de9f",
+    "ba59dfb3af",
+    "9b0e4bd27a",
+    "106d234cd4"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "tennis-united-cup-2027-01-01",
