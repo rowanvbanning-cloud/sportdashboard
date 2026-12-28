@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-28T14:25+01:00",
+ "bijgewerkt": "2026-12-28T15:24+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-28T13:28+01:00",
-  "premierleague": "2026-12-28T14:25+01:00",
-  "wta": "2026-12-28T14:25+01:00",
-  "nos": "2026-12-28T14:25+01:00",
-  "uefa": "2026-12-28T14:25+01:00",
-  "nhl": "2026-12-28T14:25+01:00",
-  "eredivisie": "2026-12-28T14:25+01:00",
-  "umb": "2026-12-28T14:25+01:00",
-  "f1": "2026-12-28T14:25+01:00",
-  "padel-kalender": "2026-12-28T14:25+01:00",
-  "wnt": "2026-12-28T14:25+01:00",
-  "viaplay": "2026-12-28T14:25+01:00",
-  "ziggosport": "2026-12-28T14:25+01:00",
-  "ziggogo": "2026-12-28T14:25+01:00",
-  "padel-schema": "2026-12-28T14:25+01:00"
+  "tvgids": "2026-12-28T15:24+01:00",
+  "premierleague": "2026-12-28T15:24+01:00",
+  "wta": "2026-12-28T15:24+01:00",
+  "nos": "2026-12-28T15:24+01:00",
+  "uefa": "2026-12-28T15:24+01:00",
+  "nhl": "2026-12-28T15:24+01:00",
+  "eredivisie": "2026-12-28T15:24+01:00",
+  "umb": "2026-12-28T15:24+01:00",
+  "f1": "2026-12-28T15:24+01:00",
+  "padel-kalender": "2026-12-28T15:24+01:00",
+  "wnt": "2026-12-28T15:24+01:00",
+  "viaplay": "2026-12-28T15:24+01:00",
+  "ziggosport": "2026-12-28T15:24+01:00",
+  "ziggogo": "2026-12-28T15:24+01:00",
+  "padel-schema": "2026-12-28T15:24+01:00"
  },
  "uitzendingen": [
   {
@@ -34,26 +34,6 @@
    ],
    "soort": "live",
    "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
-   ]
-  },
-  {
-   "id": "0ea02a0d0c",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Oberstdorf: HS 137: Vierschansentoernooi: Vrouwen",
-   "start": "2026-12-28T13:25+01:00",
-   "eind": "2026-12-28T14:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
@@ -148,8 +128,7 @@
    "afwijking": "alleen in tvgids.nl",
    "bronnen": [
     "tvgids"
-   ],
-   "bewaard": "2026-12-28T13:28+01:00"
+   ]
   },
   {
    "id": "ce20106172",
@@ -240,6 +219,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3698,28 +3678,6 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "00bd361a2d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton - Bournemouth",
-   "start": "2027-01-05T20:20+01:00",
-   "eind": "2027-01-05T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-05T20:30+01:00"
-  },
-  {
    "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
@@ -6047,11 +6005,10 @@
    "eind": "2027-01-07",
    "plaats": "",
    "zenders": [
-    "Eurosport 2",
-    "Eurosport 1"
+    "Eurosport 1",
+    "Eurosport 2"
    ],
    "uitzendingen": [
-    "0ea02a0d0c",
     "21cf4863a8",
     "dd565d4b56",
     "a028e653ed",

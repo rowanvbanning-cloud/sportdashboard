@@ -1,5 +1,5 @@
 {
- "run": "2026-12-28T14:25+01:00",
+ "run": "2026-12-28T15:24+01:00",
  "bronnen": {
   "premierleague": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "nos": {
    "ok": true,
-   "items": 44
+   "items": 46
   },
   "eredivisie": {
    "ok": true,
@@ -33,17 +33,17 @@
    "ok": true,
    "items": 31
   },
-  "padel-kalender": {
-   "ok": true,
-   "items": 49
-  },
   "wnt": {
    "ok": true,
    "items": 44
   },
+  "padel-kalender": {
+   "ok": true,
+   "items": 49
+  },
   "viaplay": {
    "ok": true,
-   "items": 55
+   "items": 54
   },
   "ziggosport": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 4505
+   "items": 5121
   },
   "padel-schema": {
    "ok": true,
@@ -63,11 +63,6 @@
   }
  },
  "meldingen": [
-  "tvgids: https://www.tvgids.nl/gids/npo1-npo2-npo3: URLError: <urlopen error timed out>",
-  "tvgids: https://www.tvgids.nl/gids/rtl7-ziggosport-ziggosport2: URLError: <urlopen error timed out>",
-  "tvgids: https://www.tvgids.nl/gids/ziggosport3-ziggosport4-ziggosport5: URLError: <urlopen error timed out>",
-  "tvgids: https://www.tvgids.nl/gids/01-01-2027/rtl7-ziggosport-ziggosport2: URLError: <urlopen error timed out>",
-  "tvgids: https://www.tvgids.nl/gids/01-01-2027/ziggosport3-ziggosport4-ziggosport5: URLError: <urlopen error timed out>",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
@@ -105,7 +100,7 @@
   "alleen op ziggosport.nl: 10-01 10:30 Ziggo Sport 5 WTA: ASB Classic",
   "alleen op ziggosport.nl: 11-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 278,
+ "uitzendingen": 276,
  "onzeker": 13,
  "conflicten": 0,
  "toernooien": 72,
