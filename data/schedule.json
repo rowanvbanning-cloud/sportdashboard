@@ -1,23 +1,26 @@
 {
- "bijgewerkt": "2026-12-28T12:29+01:00",
+ "bijgewerkt": "2026-12-28T13:28+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [],
+ "bronnen_uitgevallen": [
+  "premierleague",
+  "wta"
+ ],
  "laatst_goed": {
-  "tvgids": "2026-12-28T12:29+01:00",
   "premierleague": "2026-12-28T12:29+01:00",
   "wta": "2026-12-28T12:29+01:00",
-  "nos": "2026-12-28T12:29+01:00",
-  "uefa": "2026-12-28T12:29+01:00",
-  "nhl": "2026-12-28T12:29+01:00",
-  "eredivisie": "2026-12-28T12:29+01:00",
-  "umb": "2026-12-28T12:29+01:00",
-  "f1": "2026-12-28T12:29+01:00",
-  "padel-kalender": "2026-12-28T12:29+01:00",
-  "wnt": "2026-12-28T12:29+01:00",
-  "viaplay": "2026-12-28T12:29+01:00",
-  "ziggosport": "2026-12-28T12:29+01:00",
-  "ziggogo": "2026-12-28T12:29+01:00",
-  "padel-schema": "2026-12-28T12:29+01:00"
+  "tvgids": "2026-12-28T13:28+01:00",
+  "nos": "2026-12-28T13:28+01:00",
+  "uefa": "2026-12-28T13:28+01:00",
+  "nhl": "2026-12-28T13:28+01:00",
+  "eredivisie": "2026-12-28T13:28+01:00",
+  "umb": "2026-12-28T13:28+01:00",
+  "f1": "2026-12-28T13:28+01:00",
+  "padel-kalender": "2026-12-28T13:28+01:00",
+  "wnt": "2026-12-28T13:28+01:00",
+  "viaplay": "2026-12-28T13:28+01:00",
+  "ziggosport": "2026-12-28T13:28+01:00",
+  "ziggogo": "2026-12-28T13:28+01:00",
+  "padel-schema": "2026-12-28T13:28+01:00"
  },
  "uitzendingen": [
   {
@@ -34,27 +37,6 @@
    ],
    "soort": "live",
    "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "4c2a01e421",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Bormio: Afdaling: Mannen",
-   "start": "2026-12-28T11:16+01:00",
-   "eind": "2026-12-28T13:04+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
@@ -174,13 +156,13 @@
    ]
   },
   {
-   "id": "f2e332a911",
+   "id": "c6b867d2d0",
    "sport": "wintersport",
    "sub": null,
    "competitie": "Vierschansentoernooi Oberstdorf",
    "titel": "World Cup : Vrouwen HS137",
-   "start": "2026-12-28T18:50+01:00",
-   "eind": "2026-12-28T19:30+01:00",
+   "start": "2026-12-28T18:55+01:00",
+   "eind": "2026-12-28T19:35+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -409,7 +391,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Cam Crabtree – Man Lok Leung",
+    "Max Hopp – Dave Chisnall",
+    "Stephen Bunting – Raymond van Barneveld"
    ]
   },
   {
@@ -520,7 +508,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Michael van Gerwen – Ryan Joyce",
+    "Beau Greaves – Rob Cross",
+    "Luke Littler – Cor Dekker"
    ]
   },
   {
@@ -545,11 +539,11 @@
    ]
   },
   {
-   "id": "7e27dafa59",
+   "id": "8fcdb1f3ca",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Hull City - Leeds United",
+   "titel": "Hull - Leeds",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -561,17 +555,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
   {
-   "id": "e0124405f1",
+   "id": "e2021fce10",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Tottenham Hotspur - Brighton",
+   "titel": "Tottenham - Brighton",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -583,8 +576,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-29T20:30+01:00"
   },
@@ -609,11 +601,11 @@
    ]
   },
   {
-   "id": "2324b78a45",
+   "id": "9be82bf4fc",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Everton - Manchester City",
+   "titel": "Everton - Man City",
    "start": "2026-12-29T21:05+01:00",
    "eind": "2026-12-29T23:45+01:00",
    "tijd_volgt": false,
@@ -625,8 +617,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-29T21:15+01:00"
   },
@@ -802,11 +793,11 @@
    ]
   },
   {
-   "id": "10a1efab79",
+   "id": "2976a107f7",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry City - Brentford",
+   "titel": "Coventry - Brentford",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -818,8 +809,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -840,8 +830,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -862,17 +851,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
   {
-   "id": "bda9c03ecc",
+   "id": "4d7ec23307",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Newcastle United - Nottingham Forest",
+   "titel": "Newcastle - Nottingham Forest",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -884,8 +872,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T20:30+01:00"
   },
@@ -906,8 +893,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -928,7 +914,8 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2026-12-30T20:30+01:00"
+   "aftrap": "2026-12-30T20:30+01:00",
+   "bewaard": "2026-12-28T12:29+01:00"
   },
   {
    "id": "a32c9f2885",
@@ -952,11 +939,11 @@
    ]
   },
   {
-   "id": "cbabf8073a",
+   "id": "193d0efc95",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Ipswich Town - Chelsea",
+   "titel": "Ipswich - Chelsea",
    "start": "2026-12-30T21:05+01:00",
    "eind": "2026-12-30T23:45+01:00",
    "tijd_volgt": false,
@@ -968,8 +955,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2026-12-30T21:15+01:00"
   },
@@ -1462,8 +1448,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-01T21:00+01:00"
   },
@@ -1674,7 +1659,8 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2027-01-02T13:30+01:00"
+   "aftrap": "2027-01-02T13:30+01:00",
+   "bewaard": "2026-12-28T12:29+01:00"
   },
   {
    "id": "6d101696b7",
@@ -1831,11 +1817,11 @@
    ]
   },
   {
-   "id": "58b4e83fb4",
+   "id": "9934f0165d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich Town",
+   "titel": "Arsenal - Ipswich",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -1847,8 +1833,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -1869,17 +1854,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
   {
-   "id": "f2f928ad7d",
+   "id": "c1a9b2587e",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull City",
+   "titel": "Sunderland - Hull",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -1891,8 +1875,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -1916,8 +1899,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -1941,8 +1923,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -2113,8 +2094,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T18:30+01:00"
   },
@@ -2694,8 +2674,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-03T15:00+01:00"
   },
@@ -2916,8 +2895,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-03T17:30+01:00"
   },
@@ -3723,17 +3701,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "8ac848df00",
+   "id": "ff0a4b1fb7",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Nottingham Forest - Hull City",
+   "titel": "Nottingham Forest - Hull",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
@@ -3745,8 +3722,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -3770,8 +3746,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -4254,17 +4229,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
   {
-   "id": "a3314f2cd8",
+   "id": "a53f9f9096",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Fulham - Tottenham Hotspur",
+   "titel": "Fulham - Tottenham",
    "start": "2027-01-06T20:20+01:00",
    "eind": "2027-01-06T23:00+01:00",
    "tijd_volgt": false,
@@ -4276,8 +4250,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -4301,8 +4274,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -4353,11 +4325,11 @@
    }
   },
   {
-   "id": "faffdcc19b",
+   "id": "7a29b979d2",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Leeds United - Manchester City",
+   "titel": "Leeds - Man City",
    "start": "2027-01-06T21:05+01:00",
    "eind": "2027-01-06T23:45+01:00",
    "tijd_volgt": false,
@@ -4369,8 +4341,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T21:15+01:00"
   },
@@ -4668,8 +4639,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-07T21:00+01:00"
   },
@@ -6048,33 +6018,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-28",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Alpine Ski World Cup",
-   "start": "2026-12-28",
-   "eind": "2027-01-05",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "4c2a01e421",
-    "bbc1579a49",
-    "48b7e485f4",
-    "617ac6ea4c",
-    "0450478d7c",
-    "9599b44c4c",
-    "ead441a59a",
-    "ad860b5ab9"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "wintersport-fis-ski-jumping-2026-12-28",
    "sport": "wintersport",
    "sub": null,
@@ -6121,7 +6064,7 @@
     "b17a07994f",
     "7c08f620fc",
     "0110c9238b",
-    "f2e332a911"
+    "c6b867d2d0"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6218,6 +6161,32 @@
    "bron": "gids",
    "niveau": null,
    "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-alpine-ski-world-cup-2026-12-29",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Alpine Ski World Cup",
+   "start": "2026-12-29",
+   "eind": "2027-01-05",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "bbc1579a49",
+    "48b7e485f4",
+    "617ac6ea4c",
+    "0450478d7c",
+    "9599b44c4c",
+    "ead441a59a",
+    "ad860b5ab9"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
    "eind_onbekend": false
   },
   {
