@@ -1,5 +1,5 @@
 {
- "run": "2026-12-28T23:08+01:00",
+ "run": "2026-12-29T00:06+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -13,13 +13,13 @@
    "ok": true,
    "items": 41
   },
+  "nhl": {
+   "ok": true,
+   "items": 157
+  },
   "uefa": {
    "ok": true,
    "items": 0
-  },
-  "nhl": {
-   "ok": true,
-   "items": 160
   },
   "wta": {
    "ok": true,
@@ -43,19 +43,19 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 49
+   "items": 48
   },
   "ziggosport": {
    "ok": true,
-   "items": 207
+   "items": 222
   },
   "ziggogo": {
    "ok": true,
-   "items": 9118
+   "items": 8811
   },
   "tvgids": {
    "ok": true,
-   "items": 5123
+   "items": 5040
   },
   "padel-schema": {
    "ok": true,
@@ -94,15 +94,27 @@
   "alleen op ziggosport.nl: 10-01 15:55 Ziggo Sport 3 Women's Super League: Manchester City - Chelsea",
   "alleen op ziggosport.nl: 10-01 18:55 Ziggo Sport 3 FC Arouca - Benfica",
   "alleen op ziggosport.nl: 11-01 05:00 Ziggo Sport 3 ATP 250: Adelaide International",
-  "alleen op ziggosport.nl: 11-01 05:30 Ziggo Sport 4 ATP 250: ASB Classic",
   "alleen op ziggosport.nl: 10-01 07:00 Ziggo Sport 5 WTA: ASB Classic",
   "alleen op ziggosport.nl: 10-01 08:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 10-01 10:30 Ziggo Sport 5 WTA: ASB Classic",
-  "alleen op ziggosport.nl: 11-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
+  "alleen op ziggosport.nl: 11-01 01:30 Ziggo Sport 5 WTA: Adelaide International",
+  "alleen op ziggosport.nl: 11-01 10:30 Ziggo Sport ATP 250: Adelaide International",
+  "alleen op ziggosport.nl: 11-01 12:30 Ziggo Sport ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 11-01 18:25 Ziggo Sport Cagliari - Sassuolo",
+  "alleen op ziggosport.nl: 11-01 20:55 Ziggo Sport 3 Sevilla FC - Celta de Vigo",
+  "alleen op ziggosport.nl: 12-01 01:00 Ziggo Sport 3 ATP 250: Adelaide International",
+  "alleen op ziggosport.nl: 11-01 07:00 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 11-01 10:30 Ziggo Sport 4 ATP 250: Adelaide International",
+  "alleen op ziggosport.nl: 11-01 12:30 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 12-01 00:30 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 12-01 05:30 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 11-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
+  "alleen op ziggosport.nl: 11-01 09:00 Ziggo Sport 5 WTA: Adelaide International",
+  "alleen op ziggosport.nl: 12-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 272,
- "onzeker": 14,
- "conflicten": 1,
+ "uitzendingen": 274,
+ "onzeker": 16,
+ "conflicten": 2,
  "toernooien": 72,
  "ongeldig": []
 }
