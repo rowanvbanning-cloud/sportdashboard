@@ -1,71 +1,25 @@
 {
- "bijgewerkt": "2026-12-29T18:29+01:00",
+ "bijgewerkt": "2026-12-29T19:27+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T18:29+01:00",
-  "premierleague": "2026-12-29T18:29+01:00",
-  "wta": "2026-12-29T18:29+01:00",
-  "nos": "2026-12-29T18:29+01:00",
-  "uefa": "2026-12-29T18:29+01:00",
-  "nhl": "2026-12-29T18:29+01:00",
-  "eredivisie": "2026-12-29T18:29+01:00",
-  "umb": "2026-12-29T18:29+01:00",
-  "f1": "2026-12-29T18:29+01:00",
-  "padel-kalender": "2026-12-29T18:29+01:00",
-  "wnt": "2026-12-29T18:29+01:00",
-  "viaplay": "2026-12-29T18:29+01:00",
-  "ziggosport": "2026-12-29T18:29+01:00",
-  "ziggogo": "2026-12-29T18:29+01:00",
-  "padel-schema": "2026-12-29T18:29+01:00"
+  "tvgids": "2026-12-29T19:27+01:00",
+  "premierleague": "2026-12-29T19:27+01:00",
+  "wta": "2026-12-29T19:27+01:00",
+  "nos": "2026-12-29T19:27+01:00",
+  "uefa": "2026-12-29T19:27+01:00",
+  "nhl": "2026-12-29T19:27+01:00",
+  "eredivisie": "2026-12-29T19:27+01:00",
+  "umb": "2026-12-29T19:27+01:00",
+  "f1": "2026-12-29T19:27+01:00",
+  "padel-kalender": "2026-12-29T19:27+01:00",
+  "wnt": "2026-12-29T19:27+01:00",
+  "viaplay": "2026-12-29T19:27+01:00",
+  "ziggosport": "2026-12-29T19:27+01:00",
+  "ziggogo": "2026-12-29T19:27+01:00",
+  "padel-schema": "2026-12-29T19:27+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "57e0a436ac",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-29T13:25+01:00",
-   "eind": "2026-12-29T19:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Cam Crabtree – Man Lok Leung",
-    "Max Hopp – Dave Chisnall",
-    "Stephen Bunting – Raymond van Barneveld"
-   ]
-  },
-  {
-   "id": "a028e653ed",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Oberstdorf: HS137: Vierschansentoernooi: Mannen",
-   "start": "2026-12-29T16:30+01:00",
-   "eind": "2026-12-29T18:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "0042171fe9",
    "sport": "voetbal",
@@ -6345,8 +6299,7 @@
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "Viaplay TV+",
-    "Viaplay"
+    "Viaplay TV+"
    ],
    "uitzendingen": [
     "71579bf754",
@@ -6355,62 +6308,7 @@
     "f571ebdae6",
     "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065",
-    "57e0a436ac"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "wintersport-fis-ski-jumping-2026-12-29",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Ski Jumping",
-   "start": "2026-12-29",
-   "eind": "2027-01-10",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "a028e653ed",
-    "243ee93a1e",
-    "82120add1e",
-    "71e2729829",
-    "7dc0d28a96",
-    "c8133e8131",
-    "9911a3f25f",
-    "a580966a5a",
-    "6ecbc5fd13",
-    "0873d0b34b",
-    "f5634af792",
-    "dba9393570",
-    "2b4002654a",
-    "f157333d06",
-    "baa48fc779",
-    "41710f466c",
-    "7098a1cf51",
-    "5d27c1bbf5",
-    "2d20e85c92",
-    "875350c967",
-    "4dd407ad30",
-    "221a7919c9",
-    "5e3c84f18a",
-    "68010c86d2",
-    "cba724648e",
-    "20d3b8e221",
-    "53e0196261",
-    "9f3c81a3f6",
-    "a5c89ad3ff",
-    "224413d072",
-    "fc7fcfbecf",
-    "007dbacc3d",
-    "7c08f620fc",
-    "0110c9238b",
-    "144dbd42b0"
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6511,6 +6409,78 @@
     "ba59dfb3af",
     "9b0e4bd27a",
     "106d234cd4"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-ski-jumping-2026-12-31",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Ski Jumping",
+   "start": "2026-12-31",
+   "eind": "2027-01-06",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "243ee93a1e",
+    "82120add1e",
+    "71e2729829",
+    "7dc0d28a96",
+    "c8133e8131",
+    "9911a3f25f",
+    "a580966a5a",
+    "6ecbc5fd13",
+    "0873d0b34b",
+    "f5634af792",
+    "dba9393570"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-cross-country-skiing-world-cup-2027-01-01",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Cross-Country Skiing World Cup",
+   "start": "2027-01-01",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "2b4002654a",
+    "f157333d06",
+    "baa48fc779",
+    "41710f466c",
+    "7098a1cf51",
+    "5d27c1bbf5",
+    "2d20e85c92",
+    "875350c967",
+    "4dd407ad30",
+    "221a7919c9",
+    "5e3c84f18a",
+    "68010c86d2",
+    "cba724648e",
+    "20d3b8e221",
+    "53e0196261",
+    "9f3c81a3f6",
+    "a5c89ad3ff",
+    "224413d072",
+    "fc7fcfbecf",
+    "007dbacc3d",
+    "7c08f620fc",
+    "0110c9238b",
+    "144dbd42b0"
    ],
    "bron": "gids",
    "niveau": null,

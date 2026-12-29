@@ -1,21 +1,17 @@
 {
- "run": "2026-12-29T18:29+01:00",
+ "run": "2026-12-29T19:27+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "premierleague": {
    "ok": true,
    "items": 60
   },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "nos": {
    "ok": true,
    "items": 44
-  },
-  "uefa": {
-   "ok": true,
-   "items": 0
   },
   "nhl": {
    "ok": true,
@@ -24,6 +20,10 @@
   "wta": {
    "ok": true,
    "items": 35
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "f1": {
    "ok": true,
@@ -99,9 +99,9 @@
   "alleen op ziggosport.nl: 11-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 12-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 294,
+ "uitzendingen": 292,
  "onzeker": 15,
  "conflicten": 2,
- "toernooien": 75,
+ "toernooien": 76,
  "ongeldig": []
 }
