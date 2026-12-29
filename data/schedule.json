@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-29T14:37+01:00",
+ "bijgewerkt": "2026-12-29T15:35+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T14:37+01:00",
-  "premierleague": "2026-12-29T14:37+01:00",
-  "wta": "2026-12-29T14:37+01:00",
-  "nos": "2026-12-29T14:37+01:00",
-  "uefa": "2026-12-29T14:37+01:00",
-  "nhl": "2026-12-29T14:37+01:00",
-  "eredivisie": "2026-12-29T14:37+01:00",
-  "umb": "2026-12-29T14:37+01:00",
-  "f1": "2026-12-29T14:37+01:00",
-  "padel-kalender": "2026-12-29T14:37+01:00",
-  "wnt": "2026-12-29T14:37+01:00",
-  "viaplay": "2026-12-29T14:37+01:00",
-  "ziggosport": "2026-12-29T14:37+01:00",
-  "ziggogo": "2026-12-29T14:37+01:00",
-  "padel-schema": "2026-12-29T14:37+01:00"
+  "tvgids": "2026-12-29T15:35+01:00",
+  "premierleague": "2026-12-29T15:35+01:00",
+  "wta": "2026-12-29T15:35+01:00",
+  "nos": "2026-12-29T15:35+01:00",
+  "uefa": "2026-12-29T15:35+01:00",
+  "nhl": "2026-12-29T15:35+01:00",
+  "eredivisie": "2026-12-29T15:35+01:00",
+  "umb": "2026-12-29T15:35+01:00",
+  "f1": "2026-12-29T15:35+01:00",
+  "padel-kalender": "2026-12-29T15:35+01:00",
+  "wnt": "2026-12-29T15:35+01:00",
+  "viaplay": "2026-12-29T15:35+01:00",
+  "ziggosport": "2026-12-29T15:35+01:00",
+  "ziggogo": "2026-12-29T15:35+01:00",
+  "padel-schema": "2026-12-29T15:35+01:00"
  },
  "uitzendingen": [
   {
@@ -45,29 +45,6 @@
     "Cam Crabtree – Man Lok Leung",
     "Max Hopp – Dave Chisnall",
     "Stephen Bunting – Raymond van Barneveld"
-   ]
-  },
-  {
-   "id": "3a2b462840",
-   "sport": "wielrennen",
-   "sub": null,
-   "competitie": "UCI Cyclo-cross World Cup",
-   "titel": "Besançon: Vrouwen",
-   "start": "2026-12-29T13:30+01:00",
-   "eind": "2026-12-29T14:50+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1",
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nos"
    ]
   },
   {
@@ -2164,10 +2141,10 @@
    ]
   },
   {
-   "id": "62182f3570",
+   "id": "c55ba66939",
    "sport": "shorttrack",
    "sub": null,
-   "competitie": "NK shorttrack",
+   "competitie": "Odido NK shorttrack",
    "titel": "",
    "start": "2027-01-03T12:00+01:00",
    "eind": null,
@@ -3424,6 +3401,28 @@
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
+   "id": "00bd361a2d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Brighton - Bournemouth",
+   "start": "2027-01-05T20:20+01:00",
+   "eind": "2027-01-05T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay",
+    "premierleague"
+   ],
+   "aftrap": "2027-01-05T20:30+01:00"
+  },
+  {
    "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
@@ -3467,25 +3466,6 @@
     "ziggogo",
     "tvgids",
     "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-05T20:30+01:00"
-  },
-  {
-   "id": "060f7ac3fe",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton - Bournemouth",
-   "start": "2027-01-05T20:30+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "zender nog onbekend",
-   "bronnen": [
     "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
@@ -6515,7 +6495,6 @@
     "NOS Live"
    ],
    "uitzendingen": [
-    "3a2b462840",
     "01b71b1970",
     "969585a3da",
     "9f0c0a30f1"
@@ -6660,7 +6639,7 @@
    ],
    "uitzendingen": [
     "be9350dffd",
-    "62182f3570"
+    "c55ba66939"
    ],
    "bron": "gids",
    "niveau": null,
