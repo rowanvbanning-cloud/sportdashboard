@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-29T03:58+01:00",
+ "bijgewerkt": "2026-12-29T04:57+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T03:53+01:00",
-  "premierleague": "2026-12-29T03:58+01:00",
-  "wta": "2026-12-29T03:58+01:00",
-  "nos": "2026-12-29T03:58+01:00",
-  "uefa": "2026-12-29T03:58+01:00",
-  "nhl": "2026-12-29T03:58+01:00",
-  "eredivisie": "2026-12-29T03:58+01:00",
-  "umb": "2026-12-29T03:58+01:00",
-  "f1": "2026-12-29T03:58+01:00",
-  "padel-kalender": "2026-12-29T03:58+01:00",
-  "wnt": "2026-12-29T03:58+01:00",
-  "viaplay": "2026-12-29T03:58+01:00",
-  "ziggosport": "2026-12-29T03:58+01:00",
-  "ziggogo": "2026-12-29T03:58+01:00",
-  "padel-schema": "2026-12-29T03:58+01:00"
+  "tvgids": "2026-12-29T04:57+01:00",
+  "premierleague": "2026-12-29T04:57+01:00",
+  "wta": "2026-12-29T04:57+01:00",
+  "nos": "2026-12-29T04:57+01:00",
+  "uefa": "2026-12-29T04:57+01:00",
+  "nhl": "2026-12-29T04:57+01:00",
+  "eredivisie": "2026-12-29T04:57+01:00",
+  "umb": "2026-12-29T04:57+01:00",
+  "f1": "2026-12-29T04:57+01:00",
+  "padel-kalender": "2026-12-29T04:57+01:00",
+  "wnt": "2026-12-29T04:57+01:00",
+  "viaplay": "2026-12-29T04:57+01:00",
+  "ziggosport": "2026-12-29T04:57+01:00",
+  "ziggogo": "2026-12-29T04:57+01:00",
+  "padel-schema": "2026-12-29T04:57+01:00"
  },
  "uitzendingen": [
   {
@@ -2732,6 +2732,26 @@
    ]
   },
   {
+   "id": "1efbd06602",
+   "sport": "football",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Dallas Cowboys - New York Giants",
+   "start": "2027-01-03T19:00+01:00",
+   "eind": "2027-01-03T22:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "d1593471db",
    "sport": "golf",
    "sub": null,
@@ -2859,6 +2879,26 @@
    "afwijking": "alleen in tvgids.nl",
    "bronnen": [
     "tvgids"
+   ]
+  },
+  {
+   "id": "c61ef1237e",
+   "sport": "football",
+   "sub": null,
+   "competitie": "NFL",
+   "titel": "Chicago Bears - Detroit Lions",
+   "start": "2027-01-03T22:25+01:00",
+   "eind": "2027-01-04T01:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -3177,6 +3217,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3221,6 +3262,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3242,6 +3284,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3263,6 +3306,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3372,11 +3416,11 @@
    ]
   },
   {
-   "id": "ead441a59a",
+   "id": "293cccc63f",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Alpine Ski World Cup",
-   "titel": "Flachau-Vrouwen Slalom -Run 1",
+   "titel": "Flachau: Slalom: Run 1: Vrouwen",
    "start": "2027-01-05T17:45+01:00",
    "eind": "2027-01-05T19:30+01:00",
    "tijd_volgt": false,
@@ -3723,6 +3767,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3789,6 +3834,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3905,7 +3951,7 @@
    "competitie": "FIS Cross-Country Skiing World Cup",
    "titel": "Oberstdorf: Heat Massastart: Vrouwen",
    "start": "2027-01-06T12:50+01:00",
-   "eind": "2027-01-06T14:00+01:00",
+   "eind": "2027-01-06T14:15+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -3919,12 +3965,12 @@
    ]
   },
   {
-   "id": "6c5cc1ae4c",
+   "id": "a5c89ad3ff",
    "sport": "wintersport",
    "sub": null,
    "competitie": "IBU Biathlon World Cup",
    "titel": "Ruhpolding: Relay: Vrouwen",
-   "start": "2027-01-06T14:00+01:00",
+   "start": "2027-01-06T14:15+01:00",
    "eind": "2027-01-06T15:30+01:00",
    "tijd_volgt": false,
    "zenders": [
@@ -3960,16 +4006,16 @@
    ]
   },
   {
-   "id": "6c3c106ad0",
+   "id": "875350c967",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Cross-Country Skiing World Cup",
    "titel": "Oberstdorf: Heat Massastart: Mannen",
-   "start": "2027-01-06T15:30+01:00",
-   "eind": "2027-01-06T16:25+01:00",
+   "start": "2027-01-06T15:20+01:00",
+   "eind": "2027-01-06T16:35+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Eurosport 1"
+    "Eurosport 2"
    ],
    "soort": "live",
    "gratis": false,
@@ -3980,12 +4026,12 @@
    ]
   },
   {
-   "id": "9d35cd6bec",
+   "id": "dba9393570",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
-   "titel": "Bischofshofen - HS142 Vierschansentoernooi",
-   "start": "2027-01-06T16:25+01:00",
+   "titel": "Bischofshofen: HS142 Vierschansentoernooi: Mannen",
+   "start": "2027-01-06T16:00+01:00",
    "eind": "2027-01-06T19:00+01:00",
    "tijd_volgt": false,
    "zenders": [
@@ -4757,6 +4803,86 @@
    ]
   },
   {
+   "id": "4dd407ad30",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Val di Fiemme: Skiatlon: Vrouwen",
+   "start": "2027-01-08T12:45+01:00",
+   "eind": "2027-01-08T14:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "fc7fcfbecf",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Ruhpolding: Sprint: Vrouwen",
+   "start": "2027-01-08T14:00+01:00",
+   "eind": "2027-01-08T15:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "221a7919c9",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Val di Fiemme: Skiatlon: Mannen",
+   "start": "2027-01-08T15:30+01:00",
+   "eind": "2027-01-08T16:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "144dbd42b0",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Freestyle Skiing World Cup",
+   "titel": "Kreischberg: Big Air: Mannen en Vrouwen",
+   "start": "2027-01-08T17:35+01:00",
+   "eind": "2027-01-08T19:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "1372d12163",
    "sport": "schaatsen",
    "sub": null,
@@ -4991,6 +5117,26 @@
    }
   },
   {
+   "id": "624ee38fc8",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Nordic Combined World Cup",
+   "titel": "Klingenthal: HS140: Mannen",
+   "start": "2027-01-09T09:20+01:00",
+   "eind": "2027-01-09T10:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "25203d3d7e",
    "sport": "tennis",
    "sub": null,
@@ -5032,19 +5178,79 @@
    ]
   },
   {
-   "id": "aea7019be2",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "PDC European Tour",
+   "id": "54c591a4e7",
+   "sport": "biljart",
+   "sub": "pool",
+   "competitie": "KNBB Cavero NK Pool",
    "titel": "",
-   "start": "2027-01-09T13:00+01:00",
-   "eind": "2027-01-09T17:00+01:00",
+   "start": "2027-01-09T10:00+01:00",
+   "eind": "2027-01-09T16:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV"
    ],
    "soort": "live",
    "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "dcfdbf6638",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Nordic Combined World Cup",
+   "titel": "Klingenthal: Vrouwen HS140",
+   "start": "2027-01-09T10:25+01:00",
+   "eind": "2027-01-09T11:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "1a751a786f",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Nordic Combined World Cup",
+   "titel": "Klingenthal: Mannen 10 km Gundersen",
+   "start": "2027-01-09T12:50+01:00",
+   "eind": "2027-01-09T13:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "795a28b48d",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Nordic Combined World Cup",
+   "titel": "Klingenthal: Vrouwen 5km Gundersen",
+   "start": "2027-01-09T13:35+01:00",
+   "eind": "2027-01-09T14:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
@@ -5070,6 +5276,46 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "9eed9828cc",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Snowboard World Cup",
+   "titel": "Scuol: Parallelreuzenslalom",
+   "start": "2027-01-09T14:05+01:00",
+   "eind": "2027-01-09T14:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "5e3c84f18a",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Val di Fiemme: Mannen en Vrouwen Sprint Vrije Stijl",
+   "start": "2027-01-09T14:50+01:00",
+   "eind": "2027-01-09T17:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -5132,6 +5378,26 @@
    ],
    "soort": "live",
    "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "6b62aab79f",
+   "sport": "biljart",
+   "sub": "pool",
+   "competitie": "KNBB Cavero NK Pool",
+   "titel": "",
+   "start": "2027-01-09T17:00+01:00",
+   "eind": "2027-01-09T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
@@ -5221,26 +5487,6 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
-   ]
-  },
-  {
-   "id": "447f76d045",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "PDC European Tour",
-   "titel": "",
-   "start": "2027-01-09T18:45+01:00",
-   "eind": "2027-01-09T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
    ]
   },
   {
@@ -5337,7 +5583,7 @@
    "competitie": "2027 ASB Classic Tennis",
    "titel": "Finale, Vrouwen",
    "start": "2027-01-10T05:00+01:00",
-   "eind": "2027-01-10T10:00+01:00",
+   "eind": "2027-01-10T07:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 5"
@@ -5372,6 +5618,27 @@
    ]
   },
   {
+   "id": "ac43c03bf3",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 Brisbane International Tennis",
+   "titel": "Finale, Vrouwen",
+   "start": "2027-01-10T08:00+01:00",
+   "eind": "2027-01-10T10:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
    "id": "c4d8a51c5f",
    "sport": "tennis",
    "sub": null,
@@ -5397,6 +5664,67 @@
    }
   },
   {
+   "id": "bc8735091a",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Nordic Combined World Cup",
+   "titel": "Klingenthal: Mannen HS140",
+   "start": "2027-01-10T09:20+01:00",
+   "eind": "2027-01-10T10:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "b183ceb575",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Finale, Vrouwen",
+   "start": "2027-01-10T10:30+01:00",
+   "eind": "2027-01-10T12:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "42eba269db",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Nordic Combined World Cup",
+   "titel": "Klingenthal: Vrouwen HS140",
+   "start": "2027-01-10T10:35+01:00",
+   "eind": "2027-01-10T11:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "316aebfa1d",
    "sport": "tennis",
    "sub": null,
@@ -5416,6 +5744,26 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "e0c1937b15",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Val di Fassa: Super-G: Vrouwen",
+   "start": "2027-01-10T11:25+01:00",
+   "eind": "2027-01-10T13:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -5495,6 +5843,26 @@
    ],
    "soort": "live",
    "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "7a33fa4423",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Alpine Ski World Cup",
+   "titel": "Adelboden: Slalom: Run 2: Mannen",
+   "start": "2027-01-10T13:15+01:00",
+   "eind": "2027-01-10T14:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
@@ -5587,6 +5955,26 @@
    "aftrap": "2027-01-10T14:30+01:00"
   },
   {
+   "id": "007dbacc3d",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "IBU Biathlon World Cup",
+   "titel": "Ruhpolding: Pursuit: Mannen",
+   "start": "2027-01-10T14:30+01:00",
+   "eind": "2027-01-10T15:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
    "id": "954a8babdf",
    "sport": "voetbal",
    "sub": null,
@@ -5605,6 +5993,26 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "68010c86d2",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "FIS Cross-Country Skiing World Cup",
+   "titel": "Val di Fiemme: Vrouwen 10KM Freestyle Massastart",
+   "start": "2027-01-10T15:30+01:00",
+   "eind": "2027-01-10T16:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -5733,6 +6141,27 @@
    ]
   },
   {
+   "id": "fdcc9cd690",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Primeira Liga",
+   "titel": "Arouca - Benfica",
+   "start": "2027-01-10T18:55+01:00",
+   "eind": "2027-01-10T21:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
    "id": "0a71bcdf42",
    "sport": "voetbal",
    "sub": null,
@@ -5773,6 +6202,31 @@
     "ziggogo",
     "ziggosport"
    ]
+  },
+  {
+   "id": "01db1e60f5",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Primeira Liga",
+   "titel": "Sporting Braga - FC Porto",
+   "start": "2027-01-10T21:25+01:00",
+   "eind": "2027-01-10T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3",
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ],
+   "vanaf": {
+    "Ziggo Sport": "23:00"
+   }
   },
   {
    "id": "106d234cd4",
@@ -5822,27 +6276,6 @@
    }
   },
   {
-   "id": "5973a7950a",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Primeira Liga",
-   "titel": "Sporting Braga - FC Porto",
-   "start": "2027-01-10T23:00+01:00",
-   "eind": "2027-01-10T23:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "ziggosport"
-   ]
-  },
-  {
    "id": "7b1d66db64",
    "sport": "tennis",
    "sub": null,
@@ -5864,16 +6297,144 @@
    ]
   },
   {
+   "id": "2852d34520",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 1, Vrouwen",
+   "start": "2027-01-11T01:30+01:00",
+   "eind": "2027-01-11T07:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "5bb853f45f",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 1, Mannen",
+   "start": "2027-01-11T05:00+01:00",
+   "eind": "2027-01-11T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
    "id": "e2bb43aa2b",
    "sport": "tennis",
    "sub": null,
    "competitie": "2027 ASB Classic Tennis",
    "titel": "Dag 1, Mannen",
    "start": "2027-01-11T05:30+01:00",
-   "eind": "2027-01-11T10:00+01:00",
+   "eind": "2027-01-11T06:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "a817afe415",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 1, Vrouwen",
+   "start": "2027-01-11T09:00+01:00",
+   "eind": "2027-01-11T11:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "bbe796ae8e",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 1, Mannen",
+   "start": "2027-01-11T10:30+01:00",
+   "eind": "2027-01-11T12:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "b4bd4776d5",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Dag 1, Mannen",
+   "start": "2027-01-11T12:30+01:00",
+   "eind": "2027-01-11T14:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "1ca34c961a",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Cagliari - Sassuolo",
+   "start": "2027-01-11T18:25+01:00",
+   "eind": "2027-01-11T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
    ],
    "soort": "live",
    "gratis": false,
@@ -5895,6 +6456,27 @@
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "a909a2b1a2",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Sevilla - Celta de Vigo",
+   "start": "2027-01-11T20:55+01:00",
+   "eind": "2027-01-11T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
    ],
    "soort": "live",
    "gratis": false,
@@ -5939,7 +6521,7 @@
    "sub": null,
    "naam": "FIS Alpine Ski World Cup",
    "start": "2026-12-29",
-   "eind": "2027-01-05",
+   "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -5951,8 +6533,10 @@
     "617ac6ea4c",
     "0450478d7c",
     "9599b44c4c",
-    "ead441a59a",
-    "ad860b5ab9"
+    "293cccc63f",
+    "ad860b5ab9",
+    "e0c1937b15",
+    "7a33fa4423"
    ],
    "bron": "gids",
    "niveau": null,
@@ -5965,7 +6549,7 @@
    "sub": null,
    "naam": "FIS Ski Jumping",
    "start": "2026-12-29",
-   "eind": "2027-01-07",
+   "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -5983,7 +6567,7 @@
     "6ecbc5fd13",
     "0873d0b34b",
     "f5634af792",
-    "9d35cd6bec",
+    "dba9393570",
     "2b4002654a",
     "f157333d06",
     "baa48fc779",
@@ -5991,17 +6575,24 @@
     "7098a1cf51",
     "5d27c1bbf5",
     "2d20e85c92",
-    "6c3c106ad0",
+    "875350c967",
+    "4dd407ad30",
+    "221a7919c9",
+    "5e3c84f18a",
+    "68010c86d2",
     "cba724648e",
     "20d3b8e221",
     "53e0196261",
     "9f3c81a3f6",
-    "6c5cc1ae4c",
+    "a5c89ad3ff",
     "224413d072",
+    "fc7fcfbecf",
+    "007dbacc3d",
     "d56c67ef70",
     "b17a07994f",
     "7c08f620fc",
-    "0110c9238b"
+    "0110c9238b",
+    "144dbd42b0"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6037,6 +6628,8 @@
     "f7c454d3ac",
     "ede4ab54b2",
     "e4afff6298",
+    "1efbd06602",
+    "c61ef1237e",
     "cbdf2ed9bc",
     "b2f21ff4bd",
     "bb7bf35b6d",
@@ -6242,6 +6835,7 @@
     "c4d8a51c5f",
     "7b1d66db64",
     "e2bb43aa2b",
+    "b4bd4776d5",
     "6454719a41",
     "383d4e33fd"
    ],
@@ -6289,6 +6883,7 @@
     "62869030f6",
     "0b92a49429",
     "25203d3d7e",
+    "ac43c03bf3",
     "316aebfa1d"
    ],
    "bron": "wta",
@@ -6335,7 +6930,8 @@
     "6cd3079674",
     "6a98c927d1",
     "56a17cd965",
-    "b6a3f4ebc1"
+    "b6a3f4ebc1",
+    "b183ceb575"
    ],
    "bron": "wta",
    "niveau": "WTA 250",
@@ -6428,19 +7024,80 @@
    "eind_onbekend": false
   },
   {
-   "id": "darts-pdc-european-tour-2027-01-09",
+   "id": "wintersport-fis-nordic-combined-world-cup-2027-01-09",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Nordic Combined World Cup",
+   "start": "2027-01-09",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "624ee38fc8",
+    "dcfdbf6638",
+    "1a751a786f",
+    "795a28b48d",
+    "bc8735091a",
+    "42eba269db"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-snowboard-world-cup-2027-01-09",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Snowboard World Cup",
+   "start": "2027-01-09",
+   "eind": "2027-01-09",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "9eed9828cc"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "biljart-knbb-cavero-nk-pool-2027-01-09",
+   "sport": "biljart",
+   "sub": "pool",
+   "naam": "KNBB Cavero NK Pool",
+   "start": "2027-01-09",
+   "eind": "2027-01-09",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "uitzendingen": [
+    "54c591a4e7",
+    "6b62aab79f"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "darts-pdc-european-tour-2027-01-10",
    "sport": "darts",
    "sub": null,
    "naam": "PDC European Tour",
-   "start": "2027-01-09",
+   "start": "2027-01-10",
    "eind": "2027-01-10",
    "plaats": "",
    "zenders": [
     "Viaplay TV"
    ],
    "uitzendingen": [
-    "aea7019be2",
-    "447f76d045",
     "50ed993a86",
     "2f65267d6d"
    ],
@@ -6457,8 +7114,18 @@
    "start": "2027-01-11",
    "eind": "2027-01-16",
    "plaats": "Adelaide, AUS",
-   "zenders": [],
-   "uitzendingen": [],
+   "zenders": [
+    "Ziggo Sport 5",
+    "Ziggo Sport 3",
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "uitzendingen": [
+    "2852d34520",
+    "5bb853f45f",
+    "a817afe415",
+    "bbe796ae8e"
+   ],
    "bron": "wta",
    "niveau": "WTA 500",
    "lopend": false,
