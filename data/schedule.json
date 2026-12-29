@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-29T13:39+01:00",
+ "bijgewerkt": "2026-12-29T14:37+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T13:39+01:00",
-  "premierleague": "2026-12-29T13:39+01:00",
-  "wta": "2026-12-29T13:39+01:00",
-  "nos": "2026-12-29T13:39+01:00",
-  "uefa": "2026-12-29T13:39+01:00",
-  "nhl": "2026-12-29T13:39+01:00",
-  "eredivisie": "2026-12-29T13:39+01:00",
-  "umb": "2026-12-29T13:39+01:00",
-  "f1": "2026-12-29T13:39+01:00",
-  "padel-kalender": "2026-12-29T13:39+01:00",
-  "wnt": "2026-12-29T13:39+01:00",
-  "viaplay": "2026-12-29T13:39+01:00",
-  "ziggosport": "2026-12-29T13:39+01:00",
-  "ziggogo": "2026-12-29T13:39+01:00",
-  "padel-schema": "2026-12-29T13:39+01:00"
+  "tvgids": "2026-12-29T14:37+01:00",
+  "premierleague": "2026-12-29T14:37+01:00",
+  "wta": "2026-12-29T14:37+01:00",
+  "nos": "2026-12-29T14:37+01:00",
+  "uefa": "2026-12-29T14:37+01:00",
+  "nhl": "2026-12-29T14:37+01:00",
+  "eredivisie": "2026-12-29T14:37+01:00",
+  "umb": "2026-12-29T14:37+01:00",
+  "f1": "2026-12-29T14:37+01:00",
+  "padel-kalender": "2026-12-29T14:37+01:00",
+  "wnt": "2026-12-29T14:37+01:00",
+  "viaplay": "2026-12-29T14:37+01:00",
+  "ziggosport": "2026-12-29T14:37+01:00",
+  "ziggogo": "2026-12-29T14:37+01:00",
+  "padel-schema": "2026-12-29T14:37+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "b17a07994f",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Skiing",
-   "titel": "Gosau: Slalom: Run 2 Vrouwen",
-   "start": "2026-12-29T12:45+01:00",
-   "eind": "2026-12-29T14:13+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "36d261d929",
    "sport": "darts",
@@ -6473,7 +6452,6 @@
     "224413d072",
     "fc7fcfbecf",
     "007dbacc3d",
-    "b17a07994f",
     "7c08f620fc",
     "0110c9238b",
     "144dbd42b0"
