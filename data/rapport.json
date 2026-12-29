@@ -1,13 +1,9 @@
 {
- "run": "2026-12-29T05:55+01:00",
+ "run": "2026-12-29T06:53+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
    "items": 306
-  },
-  "nos": {
-   "ok": true,
-   "items": 41
   },
   "premierleague": {
    "ok": true,
@@ -25,21 +21,25 @@
    "ok": true,
    "items": 35
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
   },
-  "wnt": {
+  "nos": {
    "ok": true,
-   "items": 44
+   "items": 42
   },
   "padel-kalender": {
    "ok": true,
    "items": 49
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
+  },
+  "wnt": {
+   "ok": true,
+   "items": 44
   },
   "viaplay": {
    "ok": true,
