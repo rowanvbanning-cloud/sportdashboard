@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-29T21:24+01:00",
+ "bijgewerkt": "2026-12-29T22:22+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T21:24+01:00",
-  "premierleague": "2026-12-29T21:24+01:00",
-  "wta": "2026-12-29T21:24+01:00",
-  "nos": "2026-12-29T21:24+01:00",
-  "uefa": "2026-12-29T21:24+01:00",
-  "nhl": "2026-12-29T21:24+01:00",
-  "eredivisie": "2026-12-29T21:24+01:00",
-  "umb": "2026-12-29T21:24+01:00",
-  "f1": "2026-12-29T21:24+01:00",
-  "padel-kalender": "2026-12-29T21:24+01:00",
-  "wnt": "2026-12-29T21:24+01:00",
-  "viaplay": "2026-12-29T21:24+01:00",
-  "ziggosport": "2026-12-29T21:24+01:00",
-  "ziggogo": "2026-12-29T21:24+01:00",
-  "padel-schema": "2026-12-29T21:24+01:00"
+  "tvgids": "2026-12-29T22:22+01:00",
+  "premierleague": "2026-12-29T22:22+01:00",
+  "wta": "2026-12-29T22:22+01:00",
+  "nos": "2026-12-29T22:22+01:00",
+  "uefa": "2026-12-29T22:22+01:00",
+  "nhl": "2026-12-29T22:22+01:00",
+  "eredivisie": "2026-12-29T22:22+01:00",
+  "umb": "2026-12-29T22:22+01:00",
+  "f1": "2026-12-29T22:22+01:00",
+  "padel-kalender": "2026-12-29T22:22+01:00",
+  "wnt": "2026-12-29T22:22+01:00",
+  "viaplay": "2026-12-29T22:22+01:00",
+  "ziggosport": "2026-12-29T22:22+01:00",
+  "ziggogo": "2026-12-29T22:22+01:00",
+  "padel-schema": "2026-12-29T22:22+01:00"
  },
  "uitzendingen": [
   {
@@ -91,11 +91,11 @@
    "aftrap": "2026-12-29T20:30+01:00"
   },
   {
-   "id": "e0124405f1",
+   "id": "e2021fce10",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Tottenham Hotspur - Brighton",
+   "titel": "Tottenham - Brighton",
    "start": "2026-12-29T20:20+01:00",
    "eind": "2026-12-29T23:00+01:00",
    "tijd_volgt": false,
@@ -107,10 +107,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-29T20:30+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "6c830e4e8f",
@@ -200,6 +198,26 @@
    ]
   },
   {
+   "id": "35b2d6af4e",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Alpineskiën",
+   "titel": "Wereldbeker Bormio (m) · Super-G",
+   "start": "2026-12-29T23:00+01:00",
+   "eind": "2026-12-29T23:54+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "bc2be114c8",
    "sport": "football",
    "sub": null,
@@ -217,6 +235,26 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "81383cba30",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Vierschansentoernooi Oberstdorf",
+   "titel": "HS 137",
+   "start": "2026-12-29T23:54+01:00",
+   "eind": "2026-12-30T01:28+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
     "tvgids"
    ]
   },
@@ -6313,6 +6351,26 @@
    "eind_onbekend": false
   },
   {
+   "id": "wintersport-alpineski-n-2026-12-29",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "Alpineskiën",
+   "start": "2026-12-29",
+   "eind": "2026-12-30",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "uitzendingen": [
+    "35b2d6af4e",
+    "36a4c62b71"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
    "id": "football-live-college-football-2026-12-29",
    "sport": "football",
    "sub": null,
@@ -6354,22 +6412,22 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-alpineski-n-2026-12-30",
+   "id": "wintersport-vierschansentoernooi-oberstdorf-2026-12-29",
    "sport": "wintersport",
    "sub": null,
-   "naam": "Alpineskiën",
-   "start": "2026-12-30",
-   "eind": "2026-12-30",
+   "naam": "Vierschansentoernooi Oberstdorf",
+   "start": "2026-12-29",
+   "eind": "2026-12-29",
    "plaats": "",
    "zenders": [
     "Eurosport 1"
    ],
    "uitzendingen": [
-    "36a4c62b71"
+    "81383cba30"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
