@@ -1,45 +1,45 @@
 {
- "run": "2026-12-29T16:33+01:00",
+ "run": "2026-12-29T17:31+01:00",
  "bronnen": {
   "nos": {
    "ok": true,
-   "items": 46
+   "items": 45
   },
   "premierleague": {
    "ok": true,
    "items": 60
   },
-  "eredivisie": {
+  "nhl": {
    "ok": true,
-   "items": 306
+   "items": 157
   },
   "uefa": {
    "ok": true,
    "items": 0
   },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "wta": {
    "ok": true,
    "items": 35
-  },
-  "nhl": {
-   "ok": true,
-   "items": 157
-  },
-  "f1": {
-   "ok": true,
-   "items": 24
   },
   "umb": {
    "ok": true,
    "items": 31
   },
-  "wnt": {
+  "f1": {
    "ok": true,
-   "items": 44
+   "items": 24
   },
   "padel-kalender": {
    "ok": true,
    "items": 49
+  },
+  "wnt": {
+   "ok": true,
+   "items": 44
   },
   "viaplay": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9103
+   "items": 9104
   },
   "tvgids": {
    "ok": true,
