@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-29T22:22+01:00",
+ "bijgewerkt": "2026-12-29T23:20+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T22:22+01:00",
-  "premierleague": "2026-12-29T22:22+01:00",
-  "wta": "2026-12-29T22:22+01:00",
-  "nos": "2026-12-29T22:22+01:00",
-  "uefa": "2026-12-29T22:22+01:00",
-  "nhl": "2026-12-29T22:22+01:00",
-  "eredivisie": "2026-12-29T22:22+01:00",
-  "umb": "2026-12-29T22:22+01:00",
-  "f1": "2026-12-29T22:22+01:00",
-  "padel-kalender": "2026-12-29T22:22+01:00",
-  "wnt": "2026-12-29T22:22+01:00",
-  "viaplay": "2026-12-29T22:22+01:00",
-  "ziggosport": "2026-12-29T22:22+01:00",
-  "ziggogo": "2026-12-29T22:22+01:00",
-  "padel-schema": "2026-12-29T22:22+01:00"
+  "tvgids": "2026-12-29T23:20+01:00",
+  "premierleague": "2026-12-29T23:20+01:00",
+  "wta": "2026-12-29T23:20+01:00",
+  "nos": "2026-12-29T23:20+01:00",
+  "uefa": "2026-12-29T23:20+01:00",
+  "nhl": "2026-12-29T23:20+01:00",
+  "eredivisie": "2026-12-29T23:20+01:00",
+  "umb": "2026-12-29T23:20+01:00",
+  "f1": "2026-12-29T23:20+01:00",
+  "padel-kalender": "2026-12-29T23:20+01:00",
+  "wnt": "2026-12-29T23:20+01:00",
+  "viaplay": "2026-12-29T23:20+01:00",
+  "ziggosport": "2026-12-29T23:20+01:00",
+  "ziggogo": "2026-12-29T23:20+01:00",
+  "padel-schema": "2026-12-29T23:20+01:00"
  },
  "uitzendingen": [
   {
@@ -69,73 +69,11 @@
    ]
   },
   {
-   "id": "7e27dafa59",
+   "id": "9be82bf4fc",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Hull City - Leeds United",
-   "start": "2026-12-29T20:20+01:00",
-   "eind": "2026-12-29T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-29T20:30+01:00"
-  },
-  {
-   "id": "e2021fce10",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Tottenham - Brighton",
-   "start": "2026-12-29T20:20+01:00",
-   "eind": "2026-12-29T23:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
-  {
-   "id": "6c830e4e8f",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Championship",
-   "titel": "Middlesbrough - Bolton",
-   "start": "2026-12-29T20:35+01:00",
-   "eind": "2026-12-29T23:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
-  {
-   "id": "2324b78a45",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Everton - Manchester City",
+   "titel": "Everton - Man City",
    "start": "2026-12-29T21:05+01:00",
    "eind": "2026-12-29T23:45+01:00",
    "tijd_volgt": false,
@@ -147,31 +85,6 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-29T21:15+01:00"
-  },
-  {
-   "id": "f8bc53ec17",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "EFL Championship",
-   "titel": "Southampton - West Ham United",
-   "start": "2026-12-29T21:10+01:00",
-   "eind": "2026-12-29T23:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
     "viaplay"
    ]
   },
@@ -1612,13 +1525,13 @@
    ]
   },
   {
-   "id": "1faacfba63",
+   "id": "4bf10b219b",
    "sport": "basketbal",
    "sub": null,
    "competitie": "NCAA College Basketball · CBB",
-   "titel": "vs",
+   "titel": "Iowa State vs Arizona",
    "start": "2027-01-02T18:00+01:00",
-   "eind": "2027-01-03T02:00+01:00",
+   "eind": "2027-01-02T20:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN 3"
@@ -1748,6 +1661,26 @@
     "nhl"
    ],
    "aftrap": "2027-01-02T19:00+01:00"
+  },
+  {
+   "id": "44a9e64588",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NCAA College Basketball · CBB",
+   "titel": "vs",
+   "start": "2027-01-02T20:00+01:00",
+   "eind": "2027-01-03T04:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
   },
   {
    "id": "30142d48d9",
@@ -1976,8 +1909,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -2696,6 +2628,28 @@
     "tvgids",
     "ziggosport"
    ]
+  },
+  {
+   "id": "43f339a2f2",
+   "sport": "ijshockey",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Pittsburgh Penguins - Edmonton Oilers",
+   "start": "2027-01-03T21:00+01:00",
+   "eind": "2027-01-03T23:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids",
+    "nhl"
+   ],
+   "aftrap": "2027-01-03T21:00+01:00"
   },
   {
    "id": "d9ff3599f4",
@@ -6455,7 +6409,8 @@
     "dd0ba734d9",
     "9657b3f439",
     "18c7aee5de",
-    "1faacfba63",
+    "4bf10b219b",
+    "44a9e64588",
     "8fc76a919d"
    ],
    "bron": "gids",
@@ -6479,6 +6434,7 @@
    "uitzendingen": [
     "7c739b8b7b",
     "3240801dbe",
+    "43f339a2f2",
     "b04060de9f",
     "ba59dfb3af",
     "9b0e4bd27a",

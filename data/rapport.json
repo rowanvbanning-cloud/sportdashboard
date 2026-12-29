@@ -1,37 +1,37 @@
 {
- "run": "2026-12-29T22:22+01:00",
+ "run": "2026-12-29T23:20+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
-  "nos": {
-   "ok": true,
-   "items": 43
-  },
   "premierleague": {
    "ok": true,
    "items": 60
   },
-  "uefa": {
+  "nos": {
    "ok": true,
-   "items": 0
+   "items": 42
   },
   "nhl": {
    "ok": true,
    "items": 157
   },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
+  },
   "wta": {
    "ok": true,
    "items": 35
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
   },
   "wnt": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5082
+   "items": 5085
   },
   "padel-schema": {
    "ok": true,
@@ -99,8 +99,8 @@
   "alleen op ziggosport.nl: 11-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 12-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 294,
- "onzeker": 18,
+ "uitzendingen": 292,
+ "onzeker": 20,
  "conflicten": 3,
  "toernooien": 78,
  "ongeldig": []
