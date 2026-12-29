@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-29T06:53+01:00",
+ "bijgewerkt": "2026-12-29T07:51+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T06:53+01:00",
-  "premierleague": "2026-12-29T06:53+01:00",
-  "wta": "2026-12-29T06:53+01:00",
-  "nos": "2026-12-29T06:53+01:00",
-  "uefa": "2026-12-29T06:53+01:00",
-  "nhl": "2026-12-29T06:53+01:00",
-  "eredivisie": "2026-12-29T06:53+01:00",
-  "umb": "2026-12-29T06:53+01:00",
-  "f1": "2026-12-29T06:53+01:00",
-  "padel-kalender": "2026-12-29T06:53+01:00",
-  "wnt": "2026-12-29T06:53+01:00",
-  "viaplay": "2026-12-29T06:53+01:00",
-  "ziggosport": "2026-12-29T06:53+01:00",
-  "ziggogo": "2026-12-29T06:53+01:00",
-  "padel-schema": "2026-12-29T06:53+01:00"
+  "tvgids": "2026-12-29T07:51+01:00",
+  "premierleague": "2026-12-29T07:51+01:00",
+  "wta": "2026-12-29T07:51+01:00",
+  "nos": "2026-12-29T07:51+01:00",
+  "uefa": "2026-12-29T07:51+01:00",
+  "nhl": "2026-12-29T07:51+01:00",
+  "eredivisie": "2026-12-29T07:51+01:00",
+  "umb": "2026-12-29T07:51+01:00",
+  "f1": "2026-12-29T07:51+01:00",
+  "padel-kalender": "2026-12-29T07:51+01:00",
+  "wnt": "2026-12-29T07:51+01:00",
+  "viaplay": "2026-12-29T07:51+01:00",
+  "ziggosport": "2026-12-29T07:51+01:00",
+  "ziggogo": "2026-12-29T07:51+01:00",
+  "padel-schema": "2026-12-29T07:51+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "f597ac7764",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Denver Nuggets - Minnesota Timberwolves",
-   "start": "2026-12-29T04:30+01:00",
-   "eind": "2026-12-29T07:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "d56c67ef70",
    "sport": "wintersport",
@@ -6620,40 +6599,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "basketbal-nba-2026-12-29",
-   "sport": "basketbal",
-   "sub": null,
-   "naam": "NBA",
-   "start": "2026-12-29",
-   "eind": "2027-01-09",
-   "plaats": "",
-   "zenders": [
-    "ESPN",
-    "ESPN 3",
-    "ESPN 4"
-   ],
-   "uitzendingen": [
-    "f597ac7764",
-    "1852a10790",
-    "3a0df3cbee",
-    "00a94007fc",
-    "d18bbe5524",
-    "165343a61e",
-    "0aa9c8ed31",
-    "e1734b8052",
-    "dc6922c0aa",
-    "dd0ba734d9",
-    "9657b3f439",
-    "18c7aee5de",
-    "1faacfba63",
-    "8fc76a919d"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "wielrennen-uci-cyclo-cross-world-cup-2026-12-29",
    "sport": "wielrennen",
    "sub": null,
@@ -6674,6 +6619,39 @@
    "bron": "gids",
    "niveau": null,
    "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "basketbal-nba-2026-12-30",
+   "sport": "basketbal",
+   "sub": null,
+   "naam": "NBA",
+   "start": "2026-12-30",
+   "eind": "2027-01-09",
+   "plaats": "",
+   "zenders": [
+    "ESPN",
+    "ESPN 3",
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "1852a10790",
+    "3a0df3cbee",
+    "00a94007fc",
+    "d18bbe5524",
+    "165343a61e",
+    "0aa9c8ed31",
+    "e1734b8052",
+    "dc6922c0aa",
+    "dd0ba734d9",
+    "9657b3f439",
+    "18c7aee5de",
+    "1faacfba63",
+    "8fc76a919d"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
    "eind_onbekend": false
   },
   {
