@@ -1,81 +1,33 @@
 {
- "bijgewerkt": "2026-12-29T23:20+01:00",
+ "bijgewerkt": "2026-12-30T00:18+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-29T23:20+01:00",
-  "premierleague": "2026-12-29T23:20+01:00",
-  "wta": "2026-12-29T23:20+01:00",
-  "nos": "2026-12-29T23:20+01:00",
-  "uefa": "2026-12-29T23:20+01:00",
-  "nhl": "2026-12-29T23:20+01:00",
-  "eredivisie": "2026-12-29T23:20+01:00",
-  "umb": "2026-12-29T23:20+01:00",
-  "f1": "2026-12-29T23:20+01:00",
-  "padel-kalender": "2026-12-29T23:20+01:00",
-  "wnt": "2026-12-29T23:20+01:00",
-  "viaplay": "2026-12-29T23:20+01:00",
-  "ziggosport": "2026-12-29T23:20+01:00",
-  "ziggogo": "2026-12-29T23:20+01:00",
-  "padel-schema": "2026-12-29T23:20+01:00"
+  "tvgids": "2026-12-30T00:18+01:00",
+  "premierleague": "2026-12-30T00:18+01:00",
+  "wta": "2026-12-30T00:18+01:00",
+  "nos": "2026-12-30T00:18+01:00",
+  "uefa": "2026-12-30T00:18+01:00",
+  "nhl": "2026-12-30T00:18+01:00",
+  "eredivisie": "2026-12-30T00:18+01:00",
+  "umb": "2026-12-30T00:18+01:00",
+  "f1": "2026-12-30T00:18+01:00",
+  "padel-kalender": "2026-12-30T00:18+01:00",
+  "wnt": "2026-12-30T00:18+01:00",
+  "viaplay": "2026-12-30T00:18+01:00",
+  "ziggosport": "2026-12-30T00:18+01:00",
+  "ziggogo": "2026-12-30T00:18+01:00",
+  "padel-schema": "2026-12-30T00:18+01:00"
  },
  "uitzendingen": [
   {
-   "id": "71579bf754",
+   "id": "f971da9b59",
    "sport": "darts",
    "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 16: Derde & Vierde Ronde",
-   "start": "2026-12-29T20:00+01:00",
-   "eind": "2026-12-30T00:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay"
-   ],
-   "partijen": [
-    "Michael van Gerwen – Ryan Joyce",
-    "Beau Greaves – Rob Cross",
-    "Luke Littler – Cor Dekker"
-   ]
-  },
-  {
-   "id": "a7066542ac",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Birmingham Bowl: South Carolina - East Carolina",
-   "start": "2026-12-29T20:00+01:00",
-   "eind": "2026-12-29T23:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "9be82bf4fc",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Everton - Man City",
-   "start": "2026-12-29T21:05+01:00",
-   "eind": "2026-12-29T23:45+01:00",
+   "competitie": "WK darts",
+   "titel": "",
+   "start": "2026-12-29T19:55+01:00",
+   "eind": "2026-12-30T01:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay"
@@ -86,48 +38,11 @@
    "afwijking": null,
    "bronnen": [
     "viaplay"
-   ]
-  },
-  {
-   "id": "c26b3381c0",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Primeira Liga",
-   "titel": "Benfica - Sporting CP",
-   "start": "2026-12-29T21:40+01:00",
-   "eind": "2026-12-29T23:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
    ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
-   ]
-  },
-  {
-   "id": "35b2d6af4e",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "Alpineskiën",
-   "titel": "Wereldbeker Bormio (m) · Super-G",
-   "start": "2026-12-29T23:00+01:00",
-   "eind": "2026-12-29T23:54+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
+   "partijen": [
+    "Michael van Gerwen – Ryan Joyce",
+    "Beau Greaves – Rob Cross",
+    "Luke Littler – Cor Dekker"
    ]
   },
   {
@@ -3647,6 +3562,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3689,6 +3605,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3710,6 +3627,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3731,6 +3649,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3751,7 +3670,28 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "74316dbf7b",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Biatlon",
+   "titel": "Wereldbeker Ruhpolding (v) · Relay",
+   "start": "2027-01-06T14:15+01:00",
+   "eind": "2027-01-06T15:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -3792,6 +3732,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3812,7 +3753,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3832,7 +3774,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3853,6 +3796,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3874,7 +3818,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3895,7 +3840,28 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "3c3222627e",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Biatlon",
+   "titel": "Wereldbeker Ruhpolding (v) · Relay",
+   "start": "2027-01-06T19:00+01:00",
+   "eind": "2027-01-06T20:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -3962,6 +3928,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -3985,6 +3952,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4007,6 +3975,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ],
    "vanaf": {
@@ -4054,6 +4023,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ],
    "vanaf": {
@@ -4077,7 +4047,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4098,7 +4069,28 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "10262b033c",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Biatlon",
+   "titel": "Wereldbeker Ruhpolding (v) · Relay",
+   "start": "2027-01-07T03:00+01:00",
+   "eind": "2027-01-07T04:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -4118,7 +4110,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -6276,6 +6269,216 @@
     "ziggogo",
     "ziggosport"
    ]
+  },
+  {
+   "id": "3c92348a18",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-12T00:30+01:00",
+   "eind": "2027-01-12T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "35fc616eed",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-12T01:00+01:00",
+   "eind": "2027-01-12T05:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "de3d3eae62",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 2, Vrouwen",
+   "start": "2027-01-12T01:30+01:00",
+   "eind": "2027-01-12T07:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "5b8ce90ef2",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-12T05:30+01:00",
+   "eind": "2027-01-12T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "ae2402fbba",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-12T09:00+01:00",
+   "eind": "2027-01-12T11:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "f027c9ed0e",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 2, Vrouwen",
+   "start": "2027-01-12T10:30+01:00",
+   "eind": "2027-01-12T12:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "19ac5f70cb",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Dag 2, Mannen",
+   "start": "2027-01-12T11:00+01:00",
+   "eind": "2027-01-12T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "65c0dd7534",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch KNVB Beker Soccer",
+   "titel": "RKAV Volendam - Fortuna Sittard",
+   "start": "2027-01-12T18:45+01:00",
+   "eind": "2027-01-12T20:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "bca0923292",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Coppa Italia",
+   "titel": "AS Roma - Hellas Verona",
+   "start": "2027-01-12T20:55+01:00",
+   "eind": "2027-01-12T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "214d1afe56",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch KNVB Beker Soccer",
+   "titel": "AZ - FC Utrecht",
+   "start": "2027-01-12T21:00+01:00",
+   "eind": "2027-01-12T22:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   }
  ],
  "toernooien": [
@@ -6288,36 +6491,17 @@
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay TV+",
+    "Viaplay"
    ],
    "uitzendingen": [
-    "71579bf754",
     "e086dded0b",
     "eab9dd7ac5",
     "f571ebdae6",
     "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "wintersport-alpineski-n-2026-12-29",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "Alpineskiën",
-   "start": "2026-12-29",
-   "eind": "2026-12-30",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "uitzendingen": [
-    "35b2d6af4e",
-    "36a4c62b71"
+    "d1a6cfc065",
+    "f971da9b59"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6338,7 +6522,6 @@
     "ESPN 3"
    ],
    "uitzendingen": [
-    "a7066542ac",
     "bc2be114c8",
     "d612b30de9",
     "d11bab8c95",
@@ -6366,18 +6549,18 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-vierschansentoernooi-oberstdorf-2026-12-29",
+   "id": "wintersport-alpineski-n-2026-12-30",
    "sport": "wintersport",
    "sub": null,
-   "naam": "Vierschansentoernooi Oberstdorf",
-   "start": "2026-12-29",
-   "eind": "2026-12-29",
+   "naam": "Alpineskiën",
+   "start": "2026-12-30",
+   "eind": "2026-12-30",
    "plaats": "",
    "zenders": [
     "Eurosport 1"
    ],
    "uitzendingen": [
-    "81383cba30"
+    "36a4c62b71"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6415,7 +6598,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6439,6 +6622,25 @@
     "ba59dfb3af",
     "9b0e4bd27a",
     "106d234cd4"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-vierschansentoernooi-oberstdorf-2026-12-29",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "Vierschansentoernooi Oberstdorf",
+   "start": "2026-12-29",
+   "eind": "2026-12-29",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "uitzendingen": [
+    "81383cba30"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6538,7 +6740,7 @@
    "sub": null,
    "naam": "Biatlon",
    "start": "2027-01-02",
-   "eind": "2027-01-03",
+   "eind": "2027-01-07",
    "plaats": "",
    "zenders": [
     "Eurosport 1",
@@ -6551,7 +6753,10 @@
     "f044c053c7",
     "617a35d2ea",
     "65a8cddba0",
-    "d9ff3599f4"
+    "d9ff3599f4",
+    "74316dbf7b",
+    "3c3222627e",
+    "10262b033c"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6606,7 +6811,7 @@
    "sub": null,
    "naam": "2027 Bank of Hong Kong Tennis Open",
    "start": "2027-01-03",
-   "eind": "2027-01-11",
+   "eind": "2027-01-12",
    "plaats": "",
    "zenders": [
     "Ziggo Sport",
@@ -6628,6 +6833,9 @@
     "7b1d66db64",
     "e2bb43aa2b",
     "b4bd4776d5",
+    "3c92348a18",
+    "5b8ce90ef2",
+    "19ac5f70cb",
     "6454719a41",
     "383d4e33fd"
    ],
@@ -6964,7 +7172,11 @@
     "2852d34520",
     "5bb853f45f",
     "a817afe415",
-    "bbe796ae8e"
+    "bbe796ae8e",
+    "35fc616eed",
+    "de3d3eae62",
+    "ae2402fbba",
+    "f027c9ed0e"
    ],
    "bron": "wta",
    "niveau": "WTA 500",
