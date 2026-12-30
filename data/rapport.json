@@ -1,21 +1,21 @@
 {
- "run": "2026-12-30T11:54+01:00",
+ "run": "2026-12-30T12:52+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "premierleague": {
    "ok": true,
    "items": 60
   },
   "nos": {
    "ok": true,
-   "items": 42
+   "items": 43
   },
   "nhl": {
    "ok": true,
    "items": 160
-  },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
   },
   "uefa": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 4932
+   "items": 5128
   },
   "padel-schema": {
    "ok": true,
@@ -63,7 +63,6 @@
   }
  },
  "meldingen": [
-  "tvgids: https://www.tvgids.nl/gids/npo1-npo2-npo3: URLError: <urlopen error timed out>",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 04-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
@@ -105,9 +104,9 @@
   "alleen op ziggosport.nl: 13-01 01:30 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 13-01 01:00 Ziggo Sport 6 TGL Golf League: Jupiter Links Golf Club - Boston Common Golf"
  ],
- "uitzendingen": 295,
- "onzeker": 18,
+ "uitzendingen": 281,
+ "onzeker": 5,
  "conflicten": 1,
- "toernooien": 76,
+ "toernooien": 74,
  "ongeldig": []
 }

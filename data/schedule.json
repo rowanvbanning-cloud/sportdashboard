@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-30T11:54+01:00",
+ "bijgewerkt": "2026-12-30T12:52+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-30T10:57+01:00",
-  "premierleague": "2026-12-30T11:54+01:00",
-  "wta": "2026-12-30T11:54+01:00",
-  "nos": "2026-12-30T11:54+01:00",
-  "uefa": "2026-12-30T11:54+01:00",
-  "nhl": "2026-12-30T11:54+01:00",
-  "eredivisie": "2026-12-30T11:54+01:00",
-  "umb": "2026-12-30T11:54+01:00",
-  "f1": "2026-12-30T11:54+01:00",
-  "padel-kalender": "2026-12-30T11:54+01:00",
-  "wnt": "2026-12-30T11:54+01:00",
-  "viaplay": "2026-12-30T11:54+01:00",
-  "ziggosport": "2026-12-30T11:54+01:00",
-  "ziggogo": "2026-12-30T11:54+01:00",
-  "padel-schema": "2026-12-30T11:54+01:00"
+  "tvgids": "2026-12-30T12:52+01:00",
+  "premierleague": "2026-12-30T12:52+01:00",
+  "wta": "2026-12-30T12:52+01:00",
+  "nos": "2026-12-30T12:52+01:00",
+  "uefa": "2026-12-30T12:52+01:00",
+  "nhl": "2026-12-30T12:52+01:00",
+  "eredivisie": "2026-12-30T12:52+01:00",
+  "umb": "2026-12-30T12:52+01:00",
+  "f1": "2026-12-30T12:52+01:00",
+  "padel-kalender": "2026-12-30T12:52+01:00",
+  "wnt": "2026-12-30T12:52+01:00",
+  "viaplay": "2026-12-30T12:52+01:00",
+  "ziggosport": "2026-12-30T12:52+01:00",
+  "ziggogo": "2026-12-30T12:52+01:00",
+  "padel-schema": "2026-12-30T12:52+01:00"
  },
  "uitzendingen": [
   {
@@ -86,7 +86,13 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Ross Smith – Stephen Bunting",
+    "Luke Humphries – Jermaine Wattimena",
+    "Ryan Joyce – Dave Chisnall"
    ]
   },
   {
@@ -840,26 +846,6 @@
    ]
   },
   {
-   "id": "632a10c44c",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (m) · Pokljuka | Sprint",
-   "start": "2027-01-02T11:15+01:00",
-   "eind": "2027-01-02T12:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "cba724648e",
    "sport": "wintersport",
    "sub": null,
@@ -876,7 +862,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -987,26 +974,6 @@
    ]
   },
   {
-   "id": "af8583e39f",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (v) · Sprint",
-   "start": "2027-01-02T14:00+01:00",
-   "eind": "2027-01-02T15:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "20d3b8e221",
    "sport": "wintersport",
    "sub": null,
@@ -1023,7 +990,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1280,26 +1248,6 @@
    ]
   },
   {
-   "id": "0282dde0d7",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (v) · Sprint",
-   "start": "2027-01-02T17:45+01:00",
-   "eind": "2027-01-02T18:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "0fdd7e670f",
    "sport": "basketbal",
    "sub": null,
@@ -1437,26 +1385,6 @@
     "nhl"
    ],
    "aftrap": "2027-01-02T21:30+01:00"
-  },
-  {
-   "id": "44a9e64588",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NCAA College Basketball · CBB",
-   "titel": "vs",
-   "start": "2027-01-02T20:00+01:00",
-   "eind": "2027-01-03T04:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 3"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
   },
   {
    "id": "30142d48d9",
@@ -1753,26 +1681,6 @@
    ]
   },
   {
-   "id": "f044c053c7",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (m) · Pokljuka | Relay",
-   "start": "2027-01-03T11:20+01:00",
-   "eind": "2027-01-03T12:55+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "53e0196261",
    "sport": "wintersport",
    "sub": null,
@@ -1789,7 +1697,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1905,26 +1814,6 @@
    }
   },
   {
-   "id": "617a35d2ea",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (v) · Relay",
-   "start": "2027-01-03T14:00+01:00",
-   "eind": "2027-01-03T15:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "9f3c81a3f6",
    "sport": "wintersport",
    "sub": null,
@@ -1941,7 +1830,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2192,26 +2082,6 @@
    "aftrap": "2027-01-03T17:30+01:00"
   },
   {
-   "id": "65a8cddba0",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (v) · Relay",
-   "start": "2027-01-03T17:30+01:00",
-   "eind": "2027-01-03T18:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "d9ac79628a",
    "sport": "voetbal",
    "sub": null,
@@ -2407,26 +2277,6 @@
     "nhl"
    ],
    "aftrap": "2027-01-03T21:00+01:00"
-  },
-  {
-   "id": "d9ff3599f4",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (v) · Relay",
-   "start": "2027-01-03T21:00+01:00",
-   "eind": "2027-01-03T22:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
   },
   {
    "id": "c61ef1237e",
@@ -2681,26 +2531,6 @@
     "ziggogo",
     "tvgids",
     "ziggosport"
-   ]
-  },
-  {
-   "id": "0b46003383",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Super Bowl LVIII",
-   "titel": "",
-   "start": "2027-01-04T21:00+01:00",
-   "eind": "2027-01-04T22:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
    ]
   },
   {
@@ -3256,26 +3086,6 @@
    ]
   },
   {
-   "id": "8fc76a919d",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NCAA College Basketball · CBB",
-   "titel": "vs",
-   "start": "2027-01-06T00:59+01:00",
-   "eind": "2027-01-06T05:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "00a94007fc",
    "sport": "basketbal",
    "sub": null,
@@ -3517,26 +3327,6 @@
    ]
   },
   {
-   "id": "74316dbf7b",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Ruhpolding (v) · Relay",
-   "start": "2027-01-06T14:15+01:00",
-   "eind": "2027-01-06T15:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ]
-  },
-  {
    "id": "a5c89ad3ff",
    "sport": "wintersport",
    "sub": null,
@@ -3553,7 +3343,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3643,28 +3434,6 @@
    ]
   },
   {
-   "id": "db235af8a1",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Everton - Aston Villa",
-   "start": "2027-01-06T18:25+01:00",
-   "eind": "2027-01-06T20:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay TV+"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "f0c08da9ed",
    "sport": "voetbal",
    "sub": null,
@@ -3684,26 +3453,6 @@
     "ziggogo",
     "tvgids",
     "ziggosport"
-   ]
-  },
-  {
-   "id": "3c3222627e",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Ruhpolding (v) · Relay",
-   "start": "2027-01-06T19:00+01:00",
-   "eind": "2027-01-06T20:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
    ]
   },
   {
@@ -3913,26 +3662,6 @@
     "ziggogo",
     "tvgids",
     "ziggosport"
-   ]
-  },
-  {
-   "id": "10262b033c",
-   "sport": "overig",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Ruhpolding (v) · Relay",
-   "start": "2027-01-07T03:00+01:00",
-   "eind": "2027-01-07T04:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
    ]
   },
   {
@@ -6487,8 +6216,7 @@
    "plaats": "",
    "zenders": [
     "ESPN",
-    "ESPN 3",
-    "ESPN 4"
+    "ESPN 3"
    ],
    "uitzendingen": [
     "3a0df3cbee",
@@ -6500,9 +6228,7 @@
     "dc6922c0aa",
     "dd0ba734d9",
     "9657b3f439",
-    "0fdd7e670f",
-    "44a9e64588",
-    "8fc76a919d"
+    "0fdd7e670f"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6588,35 +6314,6 @@
    "uitzendingen": [],
    "bron": "wta",
    "niveau": "WTA 500",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "overig-biatlon-2027-01-02",
-   "sport": "overig",
-   "sub": null,
-   "naam": "Biatlon",
-   "start": "2027-01-02",
-   "eind": "2027-01-07",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "632a10c44c",
-    "af8583e39f",
-    "0282dde0d7",
-    "f044c053c7",
-    "617a35d2ea",
-    "65a8cddba0",
-    "d9ff3599f4",
-    "74316dbf7b",
-    "3c3222627e",
-    "10262b033c"
-   ],
-   "bron": "gids",
-   "niveau": null,
    "lopend": false,
    "eind_onbekend": false
   },
@@ -6843,25 +6540,6 @@
    ],
    "bron": "wta",
    "niveau": "WTA 250",
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "overig-super-bowl-lviii-2027-01-04",
-   "sport": "overig",
-   "sub": null,
-   "naam": "Super Bowl LVIII",
-   "start": "2027-01-04",
-   "eind": "2027-01-04",
-   "plaats": "",
-   "zenders": [
-    "ESPN 4"
-   ],
-   "uitzendingen": [
-    "0b46003383"
-   ],
-   "bron": "gids",
-   "niveau": null,
    "lopend": false,
    "eind_onbekend": false
   },
