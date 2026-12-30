@@ -1,21 +1,21 @@
 {
- "run": "2026-12-30T17:43+01:00",
+ "run": "2026-12-30T18:41+01:00",
  "bronnen": {
-  "nos": {
-   "ok": true,
-   "items": 43
-  },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "premierleague": {
    "ok": true,
    "items": 60
   },
+  "nos": {
+   "ok": true,
+   "items": 43
+  },
   "nhl": {
    "ok": true,
    "items": 160
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
   },
   "uefa": {
    "ok": true,
@@ -51,11 +51,11 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9177
+   "items": 9201
   },
   "tvgids": {
    "ok": true,
-   "items": 5129
+   "items": 5128
   },
   "padel-schema": {
    "ok": true,
