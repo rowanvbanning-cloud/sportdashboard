@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-30T20:37+01:00",
+ "bijgewerkt": "2026-12-30T21:35+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-30T19:39+01:00",
-  "premierleague": "2026-12-30T20:37+01:00",
-  "wta": "2026-12-30T20:37+01:00",
-  "nos": "2026-12-30T20:37+01:00",
-  "uefa": "2026-12-30T20:37+01:00",
-  "nhl": "2026-12-30T20:37+01:00",
-  "eredivisie": "2026-12-30T20:37+01:00",
-  "umb": "2026-12-30T20:37+01:00",
-  "f1": "2026-12-30T20:37+01:00",
-  "padel-kalender": "2026-12-30T20:37+01:00",
-  "wnt": "2026-12-30T20:37+01:00",
-  "viaplay": "2026-12-30T20:37+01:00",
-  "ziggosport": "2026-12-30T20:37+01:00",
-  "ziggogo": "2026-12-30T20:37+01:00",
-  "padel-schema": "2026-12-30T20:37+01:00"
+  "tvgids": "2026-12-30T21:35+01:00",
+  "premierleague": "2026-12-30T21:35+01:00",
+  "wta": "2026-12-30T21:35+01:00",
+  "nos": "2026-12-30T21:35+01:00",
+  "uefa": "2026-12-30T21:35+01:00",
+  "nhl": "2026-12-30T21:35+01:00",
+  "eredivisie": "2026-12-30T21:35+01:00",
+  "umb": "2026-12-30T21:35+01:00",
+  "f1": "2026-12-30T21:35+01:00",
+  "padel-kalender": "2026-12-30T21:35+01:00",
+  "wnt": "2026-12-30T21:35+01:00",
+  "viaplay": "2026-12-30T21:35+01:00",
+  "ziggosport": "2026-12-30T21:35+01:00",
+  "ziggogo": "2026-12-30T21:35+01:00",
+  "padel-schema": "2026-12-30T21:35+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "d11bab8c95",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Gator Bowl: Auburn - Louisville",
-   "start": "2026-12-30T17:30+01:00",
-   "eind": "2026-12-30T21:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "eab9dd7ac5",
    "sport": "darts",
@@ -1590,8 +1569,7 @@
    "afwijking": "alleen in tvgids.nl",
    "bronnen": [
     "tvgids"
-   ],
-   "bewaard": "2026-12-30T19:39+01:00"
+   ]
   },
   {
    "id": "383d4e33fd",
@@ -1612,8 +1590,7 @@
    "bronnen": [
     "tvgids",
     "ziggosport"
-   ],
-   "bewaard": "2026-12-30T19:39+01:00"
+   ]
   },
   {
    "id": "48b7e485f4",
@@ -1632,7 +1609,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1652,7 +1630,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1714,7 +1693,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1736,6 +1716,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -1782,7 +1763,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1804,6 +1786,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -1850,6 +1833,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay"
    ]
   },
@@ -1894,6 +1878,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -1914,7 +1899,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1956,7 +1942,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1978,6 +1965,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay"
    ]
   },
@@ -2020,6 +2008,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -2107,6 +2096,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -2151,15 +2141,16 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay"
    ]
   },
   {
-   "id": "f4a6046ca2",
+   "id": "d1a6cfc065",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 20: Finale",
    "start": "2027-01-03T20:45+01:00",
    "eind": "2027-01-03T23:30+01:00",
    "tijd_volgt": false,
@@ -2171,7 +2162,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -2214,6 +2206,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nhl"
    ],
    "aftrap": "2027-01-03T21:00+01:00"
@@ -6051,7 +6044,7 @@
     "f571ebdae6",
     "434f771ee3",
     "30142d48d9",
-    "f4a6046ca2"
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6070,7 +6063,6 @@
     "ESPN 4"
    ],
    "uitzendingen": [
-    "d11bab8c95",
     "a32c9f2885",
     "e0f30a89cd",
     "efaff54458",
