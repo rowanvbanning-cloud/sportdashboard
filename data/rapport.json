@@ -1,6 +1,10 @@
 {
- "run": "2026-12-30T18:41+01:00",
+ "run": "2026-12-30T19:39+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "premierleague": {
    "ok": true,
    "items": 60
@@ -9,17 +13,13 @@
    "ok": true,
    "items": 43
   },
-  "nhl": {
-   "ok": true,
-   "items": 160
-  },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "uefa": {
    "ok": true,
    "items": 0
+  },
+  "nhl": {
+   "ok": true,
+   "items": 160
   },
   "wta": {
    "ok": true,
@@ -29,13 +29,13 @@
    "ok": true,
    "items": 24
   },
-  "umb": {
-   "ok": true,
-   "items": 31
-  },
   "wnt": {
    "ok": true,
    "items": 44
+  },
+  "umb": {
+   "ok": true,
+   "items": 31
   },
   "padel-kalender": {
    "ok": true,
@@ -103,7 +103,7 @@
   "alleen op ziggosport.nl: 13-01 01:30 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 13-01 01:00 Ziggo Sport 6 TGL Golf League: Jupiter Links Golf Club - Boston Common Golf"
  ],
- "uitzendingen": 281,
+ "uitzendingen": 280,
  "onzeker": 5,
  "conflicten": 1,
  "toernooien": 74,
