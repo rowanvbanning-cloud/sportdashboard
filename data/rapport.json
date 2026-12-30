@@ -1,5 +1,5 @@
 {
- "run": "2026-12-30T16:45+01:00",
+ "run": "2026-12-30T17:43+01:00",
  "bronnen": {
   "nos": {
    "ok": true,
@@ -13,25 +13,25 @@
    "ok": true,
    "items": 60
   },
-  "uefa": {
-   "ok": true,
-   "items": 0
-  },
   "nhl": {
    "ok": true,
    "items": 160
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "wta": {
    "ok": true,
    "items": 35
   },
-  "umb": {
-   "ok": true,
-   "items": 31
-  },
   "f1": {
    "ok": true,
    "items": 24
+  },
+  "umb": {
+   "ok": true,
+   "items": 31
   },
   "wnt": {
    "ok": true,
@@ -47,11 +47,11 @@
   },
   "ziggosport": {
    "ok": true,
-   "items": 239
+   "items": 237
   },
   "ziggogo": {
    "ok": true,
-   "items": 9176
+   "items": 9177
   },
   "tvgids": {
    "ok": true,
@@ -73,7 +73,6 @@
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 3 ATP 250: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
-  "alleen op ziggosport.nl: 07-01 09:15 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 07-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 07-01 07:00 Ziggo Sport 2 WTA: ASB Classic",
   "alleen op ziggosport.nl: 08-01 05:30 Ziggo Sport 2 WTA: ASB Classic",
