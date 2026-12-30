@@ -1,50 +1,25 @@
 {
- "bijgewerkt": "2026-12-30T01:16+01:00",
+ "bijgewerkt": "2026-12-30T02:14+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-30T01:16+01:00",
-  "premierleague": "2026-12-30T01:16+01:00",
-  "wta": "2026-12-30T01:16+01:00",
-  "nos": "2026-12-30T01:16+01:00",
-  "uefa": "2026-12-30T01:16+01:00",
-  "nhl": "2026-12-30T01:16+01:00",
-  "eredivisie": "2026-12-30T01:16+01:00",
-  "umb": "2026-12-30T01:16+01:00",
-  "f1": "2026-12-30T01:16+01:00",
-  "padel-kalender": "2026-12-30T01:16+01:00",
-  "wnt": "2026-12-30T01:16+01:00",
-  "viaplay": "2026-12-30T01:16+01:00",
-  "ziggosport": "2026-12-30T01:16+01:00",
-  "ziggogo": "2026-12-30T01:16+01:00",
-  "padel-schema": "2026-12-30T01:16+01:00"
+  "tvgids": "2026-12-30T02:14+01:00",
+  "premierleague": "2026-12-30T02:14+01:00",
+  "wta": "2026-12-30T02:14+01:00",
+  "nos": "2026-12-30T02:14+01:00",
+  "uefa": "2026-12-30T02:14+01:00",
+  "nhl": "2026-12-30T02:14+01:00",
+  "eredivisie": "2026-12-30T02:14+01:00",
+  "umb": "2026-12-30T02:14+01:00",
+  "f1": "2026-12-30T02:14+01:00",
+  "padel-kalender": "2026-12-30T02:14+01:00",
+  "wnt": "2026-12-30T02:14+01:00",
+  "viaplay": "2026-12-30T02:14+01:00",
+  "ziggosport": "2026-12-30T02:14+01:00",
+  "ziggogo": "2026-12-30T02:14+01:00",
+  "padel-schema": "2026-12-30T02:14+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "f971da9b59",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-29T19:55+01:00",
-   "eind": "2026-12-30T01:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Michael van Gerwen – Ryan Joyce",
-    "Beau Greaves – Rob Cross",
-    "Luke Littler – Cor Dekker"
-   ]
-  },
   {
    "id": "bc2be114c8",
    "sport": "football",
@@ -63,26 +38,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "81383cba30",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "Vierschansentoernooi Oberstdorf",
-   "titel": "HS 137",
-   "start": "2026-12-29T23:54+01:00",
-   "eind": "2026-12-30T01:28+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
     "tvgids"
    ]
   },
@@ -602,7 +557,7 @@
    "competitie": "Live: College Football",
    "titel": "Texas Bowl: Missouri - Baylor",
    "start": "2027-01-01T01:30+01:00",
-   "eind": "2027-01-01T04:30+01:00",
+   "eind": "2027-01-01T05:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN 4"
@@ -794,7 +749,7 @@
    "competitie": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
    "titel": "Notre Dame - Iowa",
    "start": "2027-01-01T18:00+01:00",
-   "eind": "2027-01-01T22:00+01:00",
+   "eind": "2027-01-01T21:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN 4"
@@ -6483,32 +6438,6 @@
  ],
  "toernooien": [
   {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-29",
-   "sport": "darts",
-   "sub": null,
-   "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-29",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "Viaplay TV+",
-    "Viaplay"
-   ],
-   "uitzendingen": [
-    "e086dded0b",
-    "eab9dd7ac5",
-    "f571ebdae6",
-    "434f771ee3",
-    "30142d48d9",
-    "d1a6cfc065",
-    "f971da9b59"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "football-live-college-football-2026-12-29",
    "sport": "football",
    "sub": null,
@@ -6542,6 +6471,30 @@
     "30cd3c87a0",
     "8a7b183aaa",
     "d1849cc7b4"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "darts-2027-pdc-world-darts-championship-2026-12-30",
+   "sport": "darts",
+   "sub": null,
+   "naam": "2027 PDC World Darts Championship",
+   "start": "2026-12-30",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "uitzendingen": [
+    "e086dded0b",
+    "eab9dd7ac5",
+    "f571ebdae6",
+    "434f771ee3",
+    "30142d48d9",
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6626,25 +6579,6 @@
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "wintersport-vierschansentoernooi-oberstdorf-2026-12-29",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "Vierschansentoernooi Oberstdorf",
-   "start": "2026-12-29",
-   "eind": "2026-12-29",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "uitzendingen": [
-    "81383cba30"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
    "eind_onbekend": false
   },
   {
