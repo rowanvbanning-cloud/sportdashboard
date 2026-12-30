@@ -1,111 +1,48 @@
 {
- "bijgewerkt": "2026-12-30T23:31+01:00",
+ "bijgewerkt": "2026-12-31T00:29+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-30T23:31+01:00",
-  "premierleague": "2026-12-30T23:31+01:00",
-  "wta": "2026-12-30T23:31+01:00",
-  "nos": "2026-12-30T23:31+01:00",
-  "uefa": "2026-12-30T23:31+01:00",
-  "nhl": "2026-12-30T23:31+01:00",
-  "eredivisie": "2026-12-30T23:31+01:00",
-  "umb": "2026-12-30T23:31+01:00",
-  "f1": "2026-12-30T23:31+01:00",
-  "padel-kalender": "2026-12-30T23:31+01:00",
-  "wnt": "2026-12-30T23:31+01:00",
-  "viaplay": "2026-12-30T23:31+01:00",
-  "ziggosport": "2026-12-30T23:31+01:00",
-  "ziggogo": "2026-12-30T23:31+01:00",
-  "padel-schema": "2026-12-30T23:31+01:00"
+  "tvgids": "2026-12-31T00:29+01:00",
+  "premierleague": "2026-12-31T00:29+01:00",
+  "wta": "2026-12-31T00:29+01:00",
+  "nos": "2026-12-31T00:29+01:00",
+  "uefa": "2026-12-31T00:29+01:00",
+  "nhl": "2026-12-31T00:29+01:00",
+  "eredivisie": "2026-12-31T00:29+01:00",
+  "umb": "2026-12-31T00:29+01:00",
+  "f1": "2026-12-31T00:29+01:00",
+  "padel-kalender": "2026-12-31T00:29+01:00",
+  "wnt": "2026-12-31T00:29+01:00",
+  "viaplay": "2026-12-31T00:29+01:00",
+  "ziggosport": "2026-12-31T00:29+01:00",
+  "ziggogo": "2026-12-31T00:29+01:00",
+  "padel-schema": "2026-12-31T00:29+01:00"
  },
  "uitzendingen": [
   {
-   "id": "eab9dd7ac5",
+   "id": "1755854c9b",
    "sport": "darts",
    "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 17: Vierde Ronde",
-   "start": "2026-12-30T20:00+01:00",
-   "eind": "2026-12-31T00:00+01:00",
+   "competitie": "WK darts",
+   "titel": "",
+   "start": "2026-12-30T19:55+01:00",
+   "eind": "2026-12-31T01:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids",
     "viaplay"
    ],
    "partijen": [
     "Ross Smith – Stephen Bunting",
     "Luke Humphries – Jermaine Wattimena",
     "Ryan Joyce – Dave Chisnall"
-   ]
-  },
-  {
-   "id": "d2080dff0c",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Aston Villa - Liverpool",
-   "start": "2026-12-30T20:25+01:00",
-   "eind": "2026-12-30T23:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
-  {
-   "id": "a32c9f2885",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Music City Bowl: Kentucky - Penn State",
-   "start": "2026-12-30T21:00+01:00",
-   "eind": "2026-12-31T00:29+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "193d0efc95",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Ipswich - Chelsea",
-   "start": "2026-12-30T21:05+01:00",
-   "eind": "2026-12-30T23:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
    ]
   },
   {
@@ -122,10 +59,9 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
    "bronnen": [
-    "ziggogo",
     "tvgids",
     "nhl"
    ],
@@ -3686,6 +3622,28 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "1b6a0347a4",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "WTA ASB Classic",
+   "titel": "",
+   "start": "2027-01-07T07:00+01:00",
+   "eind": "2027-01-07T07:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3728,6 +3686,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3749,6 +3708,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3770,6 +3730,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3790,7 +3751,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3811,6 +3773,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3832,6 +3795,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3854,6 +3818,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -3877,6 +3842,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3899,6 +3865,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3920,6 +3887,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3942,6 +3910,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ],
    "vanaf": {
@@ -3966,6 +3935,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3987,6 +3957,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nhl"
    ],
    "aftrap": "2027-01-08T03:30+01:00"
@@ -4008,7 +3979,29 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "f561a04388",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "WTA ASB Classic",
+   "titel": "",
+   "start": "2027-01-08T05:30+01:00",
+   "eind": "2027-01-08T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
@@ -4029,6 +4022,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -6053,61 +6047,362 @@
    "bronnen": [
     "ziggogo"
    ]
-  }
- ],
- "toernooien": [
-  {
-   "id": "darts-2027-pdc-world-darts-championship-2026-12-30",
-   "sport": "darts",
-   "sub": null,
-   "naam": "2027 PDC World Darts Championship",
-   "start": "2026-12-30",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "Viaplay TV+"
-   ],
-   "uitzendingen": [
-    "eab9dd7ac5",
-    "f571ebdae6",
-    "434f771ee3",
-    "30142d48d9",
-    "d1a6cfc065"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
   },
   {
-   "id": "football-live-college-football-2026-12-30",
-   "sport": "football",
+   "id": "32fa0958df",
+   "sport": "tennis",
    "sub": null,
-   "naam": "Live: College Football",
-   "start": "2026-12-30",
-   "eind": "2027-01-03",
-   "plaats": "",
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Dag 3, Mannen",
+   "start": "2027-01-13T00:30+01:00",
+   "eind": "2027-01-13T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "9c0b428589",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "TGL Golf",
+   "titel": "Jupiter Links GC - Boston Common Golf",
+   "start": "2027-01-13T01:00+01:00",
+   "eind": "2027-01-13T03:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 6"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "626ff5b11e",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 3, Mannen",
+   "start": "2027-01-13T01:00+01:00",
+   "eind": "2027-01-13T05:20+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "c84b12c5b4",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 3, Vrouwen",
+   "start": "2027-01-13T01:30+01:00",
+   "eind": "2027-01-13T09:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "82f4250c3e",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Live Tennis: WTA Hobart International 2027",
+   "titel": "Dag 3, Vrouwen",
+   "start": "2027-01-13T02:00+01:00",
+   "eind": "2027-01-13T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "93e42b9128",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "College Basketball",
+   "titel": "Arizona - BYU",
+   "start": "2027-01-13T05:00+01:00",
+   "eind": "2027-01-13T07:00+01:00",
+   "tijd_volgt": false,
    "zenders": [
     "ESPN 4"
    ],
-   "uitzendingen": [
-    "a32c9f2885",
-    "e0f30a89cd",
-    "efaff54458",
-    "251e4151ef",
-    "3641ea9fbb",
-    "e1cf79a370",
-    "b99a1470a3",
-    "bb7bf35b6d",
-    "30cd3c87a0",
-    "8a7b183aaa",
-    "d1849cc7b4"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   },
+  {
+   "id": "69aae79a0a",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Dag 3, Mannen",
+   "start": "2027-01-13T05:30+01:00",
+   "eind": "2027-01-13T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "6afbe463e5",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Live Tennis: WTA Hobart International 2027",
+   "titel": "Dag 3, Vrouwen",
+   "start": "2027-01-13T08:30+01:00",
+   "eind": "2027-01-13T10:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "6aa9969963",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 3, Mannen",
+   "start": "2027-01-13T09:00+01:00",
+   "eind": "2027-01-13T11:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "cfd4200b40",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Dag 3, Vrouwen",
+   "start": "2027-01-13T10:30+01:00",
+   "eind": "2027-01-13T12:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "928c73dba4",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Dag 3, Mannen",
+   "start": "2027-01-13T11:00+01:00",
+   "eind": "2027-01-13T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "a692313f9b",
+   "sport": "voetbal",
+   "sub": "belangrijk",
+   "competitie": "Dutch KNVB Beker Soccer",
+   "titel": "Ajax - Feyenoord",
+   "start": "2027-01-13T18:45+01:00",
+   "eind": "2027-01-13T20:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "7a43f16da4",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch KNVB Beker Soccer",
+   "titel": "SC Cambuur - Purmersteijn",
+   "start": "2027-01-13T20:00+01:00",
+   "eind": "2027-01-13T21:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "9078af3114",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch KNVB Beker Soccer",
+   "titel": "sc Heerenveen - N.E.C.",
+   "start": "2027-01-13T20:00+01:00",
+   "eind": "2027-01-13T21:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "e0d21abe24",
+   "sport": "handbal",
+   "sub": null,
+   "competitie": "Wereldkampioenschap handbal",
+   "titel": "Duitsland - Tunesië",
+   "start": "2027-01-13T20:25+01:00",
+   "eind": "2027-01-13T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "1ad2509537",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Coppa Italia",
+   "titel": "AC Milan - Monza",
+   "start": "2027-01-13T20:55+01:00",
+   "eind": "2027-01-13T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "a4e844eb37",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch KNVB Beker Soccer",
+   "titel": "FC Eindhoven - PSV",
+   "start": "2027-01-13T21:00+01:00",
+   "eind": "2027-01-13T22:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  }
+ ],
+ "toernooien": [
   {
    "id": "ijshockey-nhl-2026-12-30",
    "sport": "ijshockey",
@@ -6162,7 +6457,35 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "football-live-college-football-2026-12-31",
+   "sport": "football",
+   "sub": null,
+   "naam": "Live: College Football",
+   "start": "2026-12-31",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "e0f30a89cd",
+    "efaff54458",
+    "251e4151ef",
+    "3641ea9fbb",
+    "e1cf79a370",
+    "b99a1470a3",
+    "bb7bf35b6d",
+    "30cd3c87a0",
+    "8a7b183aaa",
+    "d1849cc7b4"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6171,7 +6494,7 @@
    "sub": null,
    "naam": "NBA",
    "start": "2026-12-31",
-   "eind": "2027-01-09",
+   "eind": "2027-01-13",
    "plaats": "",
    "zenders": [
     "ESPN",
@@ -6194,7 +6517,49 @@
     "8adf557605",
     "dd0ba734d9",
     "9657b3f439",
-    "0fdd7e670f"
+    "0fdd7e670f",
+    "93e42b9128"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": true
+  },
+  {
+   "id": "darts-wk-darts-2026-12-30",
+   "sport": "darts",
+   "sub": null,
+   "naam": "WK darts",
+   "start": "2026-12-30",
+   "eind": "2026-12-30",
+   "plaats": "",
+   "zenders": [
+    "Viaplay"
+   ],
+   "uitzendingen": [
+    "1755854c9b"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "darts-2027-pdc-world-darts-championship-2027-01-01",
+   "sport": "darts",
+   "sub": null,
+   "naam": "2027 PDC World Darts Championship",
+   "start": "2027-01-01",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "uitzendingen": [
+    "f571ebdae6",
+    "434f771ee3",
+    "30142d48d9",
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6334,7 +6699,7 @@
    "sub": null,
    "naam": "2027 Bank of Hong Kong Tennis Open",
    "start": "2027-01-03",
-   "eind": "2027-01-12",
+   "eind": "2027-01-13",
    "plaats": "",
    "zenders": [
     "Ziggo Sport",
@@ -6359,6 +6724,9 @@
     "3c92348a18",
     "5b8ce90ef2",
     "19ac5f70cb",
+    "32fa0958df",
+    "69aae79a0a",
+    "928c73dba4",
     "6454719a41",
     "383d4e33fd"
    ],
@@ -6447,7 +6815,7 @@
    "sub": null,
    "naam": "TGL Golf",
    "start": "2027-01-03",
-   "eind": "2027-01-10",
+   "eind": "2027-01-13",
    "plaats": "",
    "zenders": [
     "Ziggo Sport 6",
@@ -6457,12 +6825,13 @@
     "d1593471db",
     "3db58a3c33",
     "84dd3a1195",
-    "7ca424cfb3"
+    "7ca424cfb3",
+    "9c0b428589"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "wielrennen-uci-cyclo-cross-world-cup-2027-01-03",
@@ -6499,7 +6868,9 @@
    ],
    "uitzendingen": [
     "6cd3079674",
+    "1b6a0347a4",
     "6a98c927d1",
+    "f561a04388",
     "56a17cd965",
     "b6a3f4ebc1",
     "b183ceb575"
@@ -6649,7 +7020,8 @@
     "Ziggo Sport 5",
     "Ziggo Sport 3",
     "Ziggo Sport",
-    "Ziggo Sport 4"
+    "Ziggo Sport 4",
+    "Ziggo Sport 2"
    ],
    "uitzendingen": [
     "2852d34520",
@@ -6659,7 +7031,13 @@
     "35fc616eed",
     "de3d3eae62",
     "ae2402fbba",
-    "f027c9ed0e"
+    "f027c9ed0e",
+    "626ff5b11e",
+    "c84b12c5b4",
+    "82f4250c3e",
+    "6afbe463e5",
+    "6aa9969963",
+    "cfd4200b40"
    ],
    "bron": "wta",
    "niveau": "WTA 500",
@@ -6695,6 +7073,25 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
+  },
+  {
+   "id": "handbal-wereldkampioenschap-handbal-2027-01-13",
+   "sport": "handbal",
+   "sub": null,
+   "naam": "Wereldkampioenschap handbal",
+   "start": "2027-01-13",
+   "eind": "2027-01-13",
+   "plaats": "",
+   "zenders": [
+    "Viaplay"
+   ],
+   "uitzendingen": [
+    "e0d21abe24"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
   },
   {
    "id": "tennis-australian-open-2027-01-17",
@@ -7427,6 +7824,21 @@
    "uitzendingen": [],
    "bron": "wta",
    "niveau": "WTA 250",
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "f1-miami-grand-prix-2027-04-30",
+   "sport": "f1",
+   "sub": null,
+   "naam": "Miami Grand Prix",
+   "start": "2027-04-30",
+   "eind": "2027-05-02",
+   "plaats": "",
+   "zenders": [],
+   "uitzendingen": [],
+   "bron": "f1",
+   "niveau": null,
    "lopend": false,
    "eind_onbekend": false
   }
