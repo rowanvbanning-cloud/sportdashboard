@@ -124,6 +124,13 @@ class AlleLiveSport(unittest.TestCase):
         self.assertIsNone(self.sport("World Snooker Tour", "Scottish Open: Finale", "Eurosport 1"))
         self.assertIsNone(self.sport("Darts Helden", "Michael van Gerwen", "Ziggo Sport"))
 
+    def test_biatlon_lege_ploegen_en_oude_super_bowl(self):
+        # 30-12: tvgids.nl schrijft biatlon zonder h en zet 'vs' neer zolang de ploegen ontbreken
+        self.assertEqual(self.sport("Biatlon: Wereldbeker Pokljuka (v) · Sprint", "", "Eurosport 2"), ("wintersport", None))
+        self.assertIsNone(self.sport("NCAA College Basketball · CBB: vs ", "", "ESPN 3"))
+        self.assertIsNone(self.sport("Super Bowl LVIII", "", "ESPN 4"))
+        self.assertEqual(self.sport("Super Bowl LXI", "", "ESPN 4"), ("overig", None))
+
     def test_tvgids_nederlands_en_samenvatting(self):
         self.assertEqual(self.sport("Alpineskiën", "Wereldbeker Alta Badia", "Eurosport 1"), ("wintersport", None))
         self.assertIsNone(self.sport("Sunday NFL Countdown", "Episode 20", "ESPN 4"))

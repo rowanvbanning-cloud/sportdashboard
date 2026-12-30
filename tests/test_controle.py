@@ -27,6 +27,17 @@ def product(pad, titel, comp, start="2026-12-26T14:50:00.000Z", flags=("liveStre
             "content": {"title": titel, "format": {"title": comp}}}
 
 
+class Herhaling(unittest.TestCase):
+    def test_premier_league_alleen_in_de_gids_is_een_herhaling(self):
+        echt, herhaling = vb("ziggogo", "Viaplay TV", 20, 25, "Ipswich", "Coventry"), vb("ziggogo", "Viaplay TV", 18, 25, "Everton", "Aston Villa")
+        uitz, _ = samenvoegen([herhaling, echt], TZ)
+        self.assertEqual(len(uitz), 2)
+        for u in uitz:
+            if "Ipswich" in u["ploegen"]:
+                u["bronnen"].append("premierleague")
+        self.assertEqual([u["ploegen"][0] for u in controle.zonder_herhaling(uitz)], ["Ipswich"])
+
+
 class Teams(unittest.TestCase):
     def test_korte_en_lange_namen(self):
         self.assertTrue(zelfde("Man City", "Manchester City"))

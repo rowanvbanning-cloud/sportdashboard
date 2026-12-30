@@ -74,6 +74,15 @@ def aftrap(uitz, wedstrijden, bron, tz):
     return over
 
 
+def zonder_herhaling(uitz, bron="premierleague"):
+    """Haal Premier League-duels weg die alleen de tv-gids live noemt. Het officiële schema en de
+    stream van Viaplay kennen ze dan niet: het is de herhaling van de dag erna (30-12: Everton -
+    Aston Villa, gespeeld op 5 januari, op 6 januari om 18:25 opnieuw als live in Ziggo GO)."""
+    return [u for u in uitz if not (u["sport"] == "voetbal" and u["competitie"] == "Premier League"
+                                    and u["soort"] == "live" and len(u["ploegen"]) == 2
+                                    and not {bron, "viaplay"} & set(u["bronnen"]))]
+
+
 def zonder_zender(w, bron):
     """Een officieel ingeplande wedstrijd waarvan geen bron de zender noemt."""
     return {"sport": w["sport"], "sub": None, "competitie": w["competitie"],

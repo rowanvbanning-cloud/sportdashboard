@@ -184,7 +184,8 @@ def main(argv=None):
         r.meldingen += controle.ziggosport(uitz, zs[0], TZ)
     for bron, wedstrijden in schemas.items():
         over = controle.aftrap(uitz, wedstrijden, bron, TZ)
-        if bron == "premierleague" and "viaplay" not in r.uit:
+        if bron == "premierleague" and wedstrijden and "viaplay" not in r.uit:
+            uitz = controle.zonder_herhaling(uitz)
             grens = nu + dt.timedelta(days=ONBEKEND_DAGEN)
             uitz += [controle.zonder_zender(w, bron) for w in over if nu <= w["start"] < grens]
 

@@ -212,7 +212,7 @@
         "alpine ski",
         "ski ?jumping",
         "schansspring",
-        "biathlon",
+        "biath?lon",
         "langlauf",
         "cross-country ski",
         "nordic combined",
@@ -397,7 +397,8 @@
         "blitz",
         "kickoff",
         "rondo",
-        "super bowl live"
+        "super bowl live",
+        "super bowl (l|li+|li?v|lvi+|li?x|lx)\\b"
       ],
       "samenvatting": false,
       "alleen_als": [
@@ -562,7 +563,8 @@
         "blitz",
         "kickoff",
         "rondo",
-        "super bowl live"
+        "super bowl live",
+        "super bowl (l|li+|li?v|lvi+|li?x|lx)\\b"
       ],
       "samenvatting": false,
       "alleen_als": [

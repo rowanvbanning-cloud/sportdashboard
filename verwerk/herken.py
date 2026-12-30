@@ -139,6 +139,8 @@ class Herkenner:
                                         or (gevonden[0] == "voetbal" and gevonden[1] != "belangrijk")):
             soort = None  # 19-12: anders tientallen samenvattingen van gewone wedstrijden
         comp, titel = splits(item)
+        if re.fullmatch(r"\s*vs\.?\s*", titel, re.I):
+            return None  # tvgids.nl: 'CBB: vs', de ploegen zijn nog niet ingevuld (30-12)
         ploegen = teams(item["sub"] or item["titel"])
         return {**item, "sport": gevonden[0], "sub_sport": gevonden[1], "soort": soort,
                 "competitie": comp, "weergave": titel, "teams": [norm(t) for t in ploegen], "ploegen": ploegen}

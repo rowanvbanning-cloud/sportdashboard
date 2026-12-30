@@ -83,6 +83,11 @@ class Bronnen(unittest.TestCase):
         self.assertEqual(sessies[1]["partijen"], ["Cristo Reyes – Archie Self", "James Hurrell – Charlie Manby",
                                                    "Jonny Clayton – Joe Hunt", "Damon Heta – Anton Ostlund"])
 
+    def test_viaplay_partij_met_v_en_vs(self):
+        self.assertEqual(viaplay._partij("(1) Luke Humphries v Jermaine Wattimena"), "Luke Humphries – Jermaine Wattimena")
+        self.assertEqual(viaplay._partij("Ross Smith vs Stephen Bunting"), "Ross Smith – Stephen Bunting")
+        self.assertEqual(viaplay._partij("WK Darts: Finale"), "")
+
     def test_viaplay_koppel_aan_tv_uitzending(self):
         sessies = viaplay.parse(json.loads(lees("viaplay_darts_2026-12-15.json")))
         items = [

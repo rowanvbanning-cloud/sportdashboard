@@ -27,7 +27,8 @@ def _producten(o):
 
 
 def _partij(titel):
-    spelers = [PLAATSING.sub("", s).strip() for s in titel.split(" v ")]
+    # Tot eind december "A v B", daarna ook "A vs B" (30-12)
+    spelers = [PLAATSING.sub("", s).strip() for s in re.split(r"\s+vs?\.?\s+", titel)]
     return " – ".join(spelers) if len(spelers) == 2 and all(spelers) else ""
 
 
