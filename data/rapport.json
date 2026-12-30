@@ -1,5 +1,5 @@
 {
- "run": "2026-12-30T04:10+01:00",
+ "run": "2026-12-30T05:08+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 8893
+   "items": 9165
   },
   "tvgids": {
    "ok": true,
@@ -105,8 +105,8 @@
   "alleen op ziggosport.nl: 13-01 01:00 Ziggo Sport 6 TGL Golf League: Jupiter Links Golf Club - Boston Common Golf"
  ],
  "uitzendingen": 297,
- "onzeker": 20,
- "conflicten": 2,
- "toernooien": 76,
+ "onzeker": 18,
+ "conflicten": 1,
+ "toernooien": 75,
  "ongeldig": []
 }

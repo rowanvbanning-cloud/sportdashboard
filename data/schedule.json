@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-30T04:10+01:00",
+ "bijgewerkt": "2026-12-30T05:08+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-30T04:10+01:00",
-  "premierleague": "2026-12-30T04:10+01:00",
-  "wta": "2026-12-30T04:10+01:00",
-  "nos": "2026-12-30T04:10+01:00",
-  "uefa": "2026-12-30T04:10+01:00",
-  "nhl": "2026-12-30T04:10+01:00",
-  "eredivisie": "2026-12-30T04:10+01:00",
-  "umb": "2026-12-30T04:10+01:00",
-  "f1": "2026-12-30T04:10+01:00",
-  "padel-kalender": "2026-12-30T04:10+01:00",
-  "wnt": "2026-12-30T04:10+01:00",
-  "viaplay": "2026-12-30T04:10+01:00",
-  "ziggosport": "2026-12-30T04:10+01:00",
-  "ziggogo": "2026-12-30T04:10+01:00",
-  "padel-schema": "2026-12-30T04:10+01:00"
+  "tvgids": "2026-12-30T05:08+01:00",
+  "premierleague": "2026-12-30T05:08+01:00",
+  "wta": "2026-12-30T05:08+01:00",
+  "nos": "2026-12-30T05:08+01:00",
+  "uefa": "2026-12-30T05:08+01:00",
+  "nhl": "2026-12-30T05:08+01:00",
+  "eredivisie": "2026-12-30T05:08+01:00",
+  "umb": "2026-12-30T05:08+01:00",
+  "f1": "2026-12-30T05:08+01:00",
+  "padel-kalender": "2026-12-30T05:08+01:00",
+  "wnt": "2026-12-30T05:08+01:00",
+  "viaplay": "2026-12-30T05:08+01:00",
+  "ziggosport": "2026-12-30T05:08+01:00",
+  "ziggogo": "2026-12-30T05:08+01:00",
+  "padel-schema": "2026-12-30T05:08+01:00"
  },
  "uitzendingen": [
   {
@@ -819,7 +819,7 @@
    "competitie": "CFP Quarterfinal at the Rose Bowl",
    "titel": "Wake Forest - Texas",
    "start": "2027-01-02T02:00+01:00",
-   "eind": "2027-01-02T05:30+01:00",
+   "eind": "2027-01-02T05:51+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN 4"
@@ -944,7 +944,7 @@
    "competitie": "NOS Sport",
    "titel": "NK Shorttrack",
    "start": "2027-01-02T12:30+01:00",
-   "eind": "2027-01-02T15:50+01:00",
+   "eind": "2027-01-02T14:35+01:00",
    "tijd_volgt": false,
    "zenders": [
     "NPO 3",
@@ -1063,15 +1063,16 @@
    ]
   },
   {
-   "id": "c1ea4f14c2",
+   "id": "20d6d2926b",
    "sport": "schaatsen",
    "sub": null,
-   "competitie": "NK marathonschaatsen",
-   "titel": "",
-   "start": "2027-01-02T14:45+01:00",
-   "eind": null,
+   "competitie": "Speed Skating",
+   "titel": "NK Marathonschaatsen",
+   "start": "2027-01-02T14:35+01:00",
+   "eind": "2027-01-02T17:45+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "NPO 3",
     "NOS Live"
    ],
    "soort": "live",
@@ -1079,6 +1080,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -1132,27 +1135,6 @@
    "vanaf": {
     "Eurosport 1": "16:15"
    }
-  },
-  {
-   "id": "fdfa461eef",
-   "sport": "schaatsen",
-   "sub": null,
-   "competitie": "Speed Skating",
-   "titel": "NK Marathonschaatsen",
-   "start": "2027-01-02T15:50+01:00",
-   "eind": "2027-01-02T18:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "NPO 3"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "onzeker",
-   "afwijking": "tvgids.nl: 14:35",
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
   },
   {
    "id": "58b4e83fb4",
@@ -1319,7 +1301,7 @@
    "competitie": "FIS Ski Jumping",
    "titel": "Innsbruck: HS128 Mannen: Kwalificatie",
    "start": "2027-01-02T17:30+01:00",
-   "eind": "2027-01-02T18:50+01:00",
+   "eind": "2027-01-02T19:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -1354,11 +1336,11 @@
    ]
   },
   {
-   "id": "4bf10b219b",
+   "id": "0fdd7e670f",
    "sport": "basketbal",
    "sub": null,
-   "competitie": "NCAA College Basketball · CBB",
-   "titel": "Iowa State vs Arizona",
+   "competitie": "College Basketball",
+   "titel": "Iowa State - Arizona",
    "start": "2027-01-02T18:00+01:00",
    "eind": "2027-01-02T20:00+01:00",
    "tijd_volgt": false,
@@ -1367,9 +1349,10 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "tvgids"
    ]
   },
@@ -1449,7 +1432,7 @@
    "competitie": "Spanish Primera Division Soccer",
    "titel": "Real Sociedad - CA Osasuna",
    "start": "2027-01-02T18:25+01:00",
-   "eind": "2027-01-02T20:40+01:00",
+   "eind": "2027-01-02T20:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2",
@@ -1469,11 +1452,11 @@
    }
   },
   {
-   "id": "3240801dbe",
+   "id": "e6a9311bae",
    "sport": "ijshockey",
    "sub": null,
    "competitie": "NHL",
-   "titel": "Florida Panthers - Montreal Canadiens",
+   "titel": "Detroit Red Wings - Edmonton Oilers",
    "start": "2027-01-02T19:00+01:00",
    "eind": "2027-01-02T21:45+01:00",
    "tijd_volgt": false,
@@ -1482,14 +1465,14 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
+   "status": "onzeker",
+   "afwijking": "aanvang volgens het speelschema: 21:30",
    "bronnen": [
     "ziggogo",
     "tvgids",
     "nhl"
    ],
-   "aftrap": "2027-01-02T19:00+01:00"
+   "aftrap": "2027-01-02T21:30+01:00"
   },
   {
    "id": "44a9e64588",
@@ -1719,26 +1702,6 @@
    "bronnen": [
     "ziggogo",
     "tvgids"
-   ]
-  },
-  {
-   "id": "18c7aee5de",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "College Basketball",
-   "titel": "Iowa State - Arizona",
-   "start": "2027-01-03T02:00+01:00",
-   "eind": "2027-01-03T04:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 3"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo"
    ]
   },
   {
@@ -2472,9 +2435,10 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "tvgids",
     "nhl"
    ],
@@ -4331,11 +4295,11 @@
    }
   },
   {
-   "id": "bad2d30786",
+   "id": "80feb46473",
    "sport": "tennis",
    "sub": null,
    "competitie": "2027 Brisbane International Tennis",
-   "titel": "Vrouwen",
+   "titel": "Kwartfinales, Vrouwen",
    "start": "2027-01-08T02:00+01:00",
    "eind": "2027-01-08T02:45+01:00",
    "tijd_volgt": false,
@@ -4437,11 +4401,11 @@
    ]
   },
   {
-   "id": "e00c3a14fa",
+   "id": "e4111a8eb0",
    "sport": "tennis",
    "sub": null,
    "competitie": "2027 Brisbane International Tennis",
-   "titel": "Vrouwen",
+   "titel": "Kwartfinales, Vrouwen",
    "start": "2027-01-08T09:30+01:00",
    "eind": "2027-01-08T11:45+01:00",
    "tijd_volgt": false,
@@ -4580,15 +4544,16 @@
    ]
   },
   {
-   "id": "1372d12163",
+   "id": "a2051afa75",
    "sport": "schaatsen",
    "sub": null,
-   "competitie": "EK allround & sprint Heerenveen",
-   "titel": "",
-   "start": "2027-01-08T18:55+01:00",
-   "eind": null,
+   "competitie": "Speed Skating",
+   "titel": "ISU EK Allround & Sprint",
+   "start": "2027-01-08T18:40+01:00",
+   "eind": "2027-01-08T21:45+01:00",
    "tijd_volgt": false,
    "zenders": [
+    "NPO 3",
     "NOS Live"
    ],
    "soort": "live",
@@ -4596,6 +4561,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "nos"
    ]
   },
@@ -4852,6 +4818,26 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "797f0ccc52",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "Speed Skating",
+   "titel": "ISU EK Allround & Sprint",
+   "start": "2027-01-09T09:35+01:00",
+   "eind": "2027-01-09T17:40+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "NPO 3"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -5295,13 +5281,13 @@
    ]
   },
   {
-   "id": "aaaf8b2335",
+   "id": "f384fad9b9",
    "sport": "voetbal",
    "sub": "belangrijk",
    "competitie": "VriendenLoterij Eredivisie Hoogtepunten",
    "titel": "Willem II - Ajax",
-   "start": "2027-01-10T05:35+01:00",
-   "eind": "2027-01-10T05:45+01:00",
+   "start": "2027-01-10T05:30+01:00",
+   "eind": "2027-01-10T05:40+01:00",
    "tijd_volgt": false,
    "zenders": [
     "ESPN"
@@ -5856,6 +5842,26 @@
    "bronnen": [
     "ziggogo",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "517a9bf8f1",
+   "sport": "voetbal",
+   "sub": "belangrijk",
+   "competitie": "VriendenLoterij Eredivisie Hoogtepunten",
+   "titel": "Feyenoord - PSV",
+   "start": "2027-01-10T20:00+01:00",
+   "eind": "2027-01-10T20:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "samenvatting",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
    ]
   },
   {
@@ -6483,8 +6489,7 @@
     "dc6922c0aa",
     "dd0ba734d9",
     "9657b3f439",
-    "18c7aee5de",
-    "4bf10b219b",
+    "0fdd7e670f",
     "44a9e64588",
     "8fc76a919d"
    ],
@@ -6508,7 +6513,7 @@
    ],
    "uitzendingen": [
     "7c739b8b7b",
-    "3240801dbe",
+    "e6a9311bae",
     "43f339a2f2",
     "b04060de9f",
     "ba59dfb3af",
@@ -6637,27 +6642,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "schaatsen-nk-marathonschaatsen-2027-01-02",
-   "sport": "schaatsen",
-   "sub": null,
-   "naam": "NK marathonschaatsen",
-   "start": "2027-01-02",
-   "eind": "2027-01-02",
-   "plaats": "",
-   "zenders": [
-    "NOS Live",
-    "NPO 3"
-   ],
-   "uitzendingen": [
-    "c1ea4f14c2",
-    "fdfa461eef"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
    "id": "shorttrack-nos-sport-2027-01-02",
    "sport": "shorttrack",
    "sub": null,
@@ -6672,6 +6656,30 @@
    "uitzendingen": [
     "be9350dffd",
     "c55ba66939"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "schaatsen-speed-skating-2027-01-02",
+   "sport": "schaatsen",
+   "sub": null,
+   "naam": "Speed Skating",
+   "start": "2027-01-02",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "NPO 3",
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "20d6d2926b",
+    "a2051afa75",
+    "797f0ccc52",
+    "79cd4b4e3e",
+    "dc85e65deb"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6748,9 +6756,9 @@
     "836e0fda4d",
     "2d9b5307f5",
     "4bf473e896",
-    "bad2d30786",
+    "80feb46473",
     "3af3f0c97c",
-    "e00c3a14fa",
+    "e4111a8eb0",
     "0d61833b46",
     "0b60cd8d43",
     "62869030f6",
@@ -6919,27 +6927,6 @@
    "zenders": [],
    "uitzendingen": [],
    "bron": "wnt",
-   "niveau": null,
-   "lopend": false,
-   "eind_onbekend": false
-  },
-  {
-   "id": "schaatsen-ek-allround-sprint-heerenveen-2027-01-08",
-   "sport": "schaatsen",
-   "sub": null,
-   "naam": "EK allround & sprint Heerenveen",
-   "start": "2027-01-08",
-   "eind": "2027-01-10",
-   "plaats": "",
-   "zenders": [
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "1372d12163",
-    "79cd4b4e3e",
-    "dc85e65deb"
-   ],
-   "bron": "gids",
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
