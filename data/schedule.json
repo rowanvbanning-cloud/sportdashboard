@@ -1,67 +1,25 @@
 {
- "bijgewerkt": "2026-12-30T06:06+01:00",
+ "bijgewerkt": "2026-12-30T07:04+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-30T06:06+01:00",
-  "premierleague": "2026-12-30T06:06+01:00",
-  "wta": "2026-12-30T06:06+01:00",
-  "nos": "2026-12-30T06:06+01:00",
-  "uefa": "2026-12-30T06:06+01:00",
-  "nhl": "2026-12-30T06:06+01:00",
-  "eredivisie": "2026-12-30T06:06+01:00",
-  "umb": "2026-12-30T06:06+01:00",
-  "f1": "2026-12-30T06:06+01:00",
-  "padel-kalender": "2026-12-30T06:06+01:00",
-  "wnt": "2026-12-30T06:06+01:00",
-  "viaplay": "2026-12-30T06:06+01:00",
-  "ziggosport": "2026-12-30T06:06+01:00",
-  "ziggogo": "2026-12-30T06:06+01:00",
-  "padel-schema": "2026-12-30T06:06+01:00"
+  "tvgids": "2026-12-30T07:04+01:00",
+  "premierleague": "2026-12-30T07:04+01:00",
+  "wta": "2026-12-30T07:04+01:00",
+  "nos": "2026-12-30T07:04+01:00",
+  "uefa": "2026-12-30T07:04+01:00",
+  "nhl": "2026-12-30T07:04+01:00",
+  "eredivisie": "2026-12-30T07:04+01:00",
+  "umb": "2026-12-30T07:04+01:00",
+  "f1": "2026-12-30T07:04+01:00",
+  "padel-kalender": "2026-12-30T07:04+01:00",
+  "wnt": "2026-12-30T07:04+01:00",
+  "viaplay": "2026-12-30T07:04+01:00",
+  "ziggosport": "2026-12-30T07:04+01:00",
+  "ziggogo": "2026-12-30T07:04+01:00",
+  "padel-schema": "2026-12-30T07:04+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "d612b30de9",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Valero Alamo Bowl: Oregon - Houston",
-   "start": "2026-12-30T03:00+01:00",
-   "eind": "2026-12-30T06:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "1852a10790",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "NBA",
-   "titel": "Los Angeles Lakers - Houston Rockets",
-   "start": "2026-12-30T04:30+01:00",
-   "eind": "2026-12-30T07:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "e086dded0b",
    "sport": "darts",
@@ -6432,15 +6390,12 @@
    "sub": null,
    "naam": "Live: College Football",
    "start": "2026-12-30",
-   "eind": "2027-01-05",
+   "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "ESPN 4",
-    "ESPN",
-    "ESPN 3"
+    "ESPN 4"
    ],
    "uitzendingen": [
-    "d612b30de9",
     "d11bab8c95",
     "a32c9f2885",
     "e0f30a89cd",
@@ -6449,49 +6404,10 @@
     "3641ea9fbb",
     "e1cf79a370",
     "b99a1470a3",
-    "ede4ab54b2",
-    "e4afff6298",
-    "1efbd06602",
-    "c61ef1237e",
-    "cbdf2ed9bc",
-    "b2f21ff4bd",
     "bb7bf35b6d",
     "30cd3c87a0",
     "8a7b183aaa",
     "d1849cc7b4"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "basketbal-nba-2026-12-30",
-   "sport": "basketbal",
-   "sub": null,
-   "naam": "NBA",
-   "start": "2026-12-30",
-   "eind": "2027-01-09",
-   "plaats": "",
-   "zenders": [
-    "ESPN",
-    "ESPN 3",
-    "ESPN 4"
-   ],
-   "uitzendingen": [
-    "1852a10790",
-    "3a0df3cbee",
-    "00a94007fc",
-    "d18bbe5524",
-    "165343a61e",
-    "0aa9c8ed31",
-    "e1734b8052",
-    "dc6922c0aa",
-    "dd0ba734d9",
-    "9657b3f439",
-    "0fdd7e670f",
-    "44a9e64588",
-    "8fc76a919d"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6556,6 +6472,38 @@
    "eind_onbekend": false
   },
   {
+   "id": "basketbal-nba-2026-12-31",
+   "sport": "basketbal",
+   "sub": null,
+   "naam": "NBA",
+   "start": "2026-12-31",
+   "eind": "2027-01-09",
+   "plaats": "",
+   "zenders": [
+    "ESPN",
+    "ESPN 3",
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "3a0df3cbee",
+    "00a94007fc",
+    "d18bbe5524",
+    "165343a61e",
+    "0aa9c8ed31",
+    "e1734b8052",
+    "dc6922c0aa",
+    "dd0ba734d9",
+    "9657b3f439",
+    "0fdd7e670f",
+    "44a9e64588",
+    "8fc76a919d"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "wintersport-fis-cross-country-skiing-world-cup-2027-01-01",
    "sport": "wintersport",
    "sub": null,
@@ -6591,6 +6539,31 @@
     "7c08f620fc",
     "0110c9238b",
     "144dbd42b0"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "football-nfl-2027-01-01",
+   "sport": "football",
+   "sub": null,
+   "naam": "NFL",
+   "start": "2027-01-01",
+   "eind": "2027-01-05",
+   "plaats": "",
+   "zenders": [
+    "ESPN",
+    "ESPN 3"
+   ],
+   "uitzendingen": [
+    "ede4ab54b2",
+    "e4afff6298",
+    "1efbd06602",
+    "c61ef1237e",
+    "cbdf2ed9bc",
+    "b2f21ff4bd"
    ],
    "bron": "gids",
    "niveau": null,

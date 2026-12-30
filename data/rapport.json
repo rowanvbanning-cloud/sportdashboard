@@ -1,5 +1,5 @@
 {
- "run": "2026-12-30T06:06+01:00",
+ "run": "2026-12-30T07:04+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -25,13 +25,13 @@
    "ok": true,
    "items": 35
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
   },
   "wnt": {
    "ok": true,
@@ -104,9 +104,9 @@
   "alleen op ziggosport.nl: 13-01 01:30 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 13-01 01:00 Ziggo Sport 6 TGL Golf League: Jupiter Links Golf Club - Boston Common Golf"
  ],
- "uitzendingen": 297,
+ "uitzendingen": 295,
  "onzeker": 18,
  "conflicten": 1,
- "toernooien": 75,
+ "toernooien": 76,
  "ongeldig": []
 }
