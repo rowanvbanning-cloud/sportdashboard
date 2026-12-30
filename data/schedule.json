@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-30T21:35+01:00",
+ "bijgewerkt": "2026-12-30T22:33+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-30T21:35+01:00",
-  "premierleague": "2026-12-30T21:35+01:00",
-  "wta": "2026-12-30T21:35+01:00",
-  "nos": "2026-12-30T21:35+01:00",
-  "uefa": "2026-12-30T21:35+01:00",
-  "nhl": "2026-12-30T21:35+01:00",
-  "eredivisie": "2026-12-30T21:35+01:00",
-  "umb": "2026-12-30T21:35+01:00",
-  "f1": "2026-12-30T21:35+01:00",
-  "padel-kalender": "2026-12-30T21:35+01:00",
-  "wnt": "2026-12-30T21:35+01:00",
-  "viaplay": "2026-12-30T21:35+01:00",
-  "ziggosport": "2026-12-30T21:35+01:00",
-  "ziggogo": "2026-12-30T21:35+01:00",
-  "padel-schema": "2026-12-30T21:35+01:00"
+  "tvgids": "2026-12-30T22:33+01:00",
+  "premierleague": "2026-12-30T22:33+01:00",
+  "wta": "2026-12-30T22:33+01:00",
+  "nos": "2026-12-30T22:33+01:00",
+  "uefa": "2026-12-30T22:33+01:00",
+  "nhl": "2026-12-30T22:33+01:00",
+  "eredivisie": "2026-12-30T22:33+01:00",
+  "umb": "2026-12-30T22:33+01:00",
+  "f1": "2026-12-30T22:33+01:00",
+  "padel-kalender": "2026-12-30T22:33+01:00",
+  "wnt": "2026-12-30T22:33+01:00",
+  "viaplay": "2026-12-30T22:33+01:00",
+  "ziggosport": "2026-12-30T22:33+01:00",
+  "ziggogo": "2026-12-30T22:33+01:00",
+  "padel-schema": "2026-12-30T22:33+01:00"
  },
  "uitzendingen": [
   {
@@ -48,11 +48,11 @@
    ]
   },
   {
-   "id": "10a1efab79",
+   "id": "2976a107f7",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Coventry City - Brentford",
+   "titel": "Coventry - Brentford",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -64,10 +64,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-30T20:30+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "58dab4be72",
@@ -86,10 +84,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-30T20:30+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "29afd0bd25",
@@ -108,17 +104,15 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-30T20:30+01:00"
+    "viaplay"
+   ]
   },
   {
-   "id": "bda9c03ecc",
+   "id": "4d7ec23307",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Newcastle United - Nottingham Forest",
+   "titel": "Newcastle - Nottingham Forest",
    "start": "2026-12-30T20:20+01:00",
    "eind": "2026-12-30T23:00+01:00",
    "tijd_volgt": false,
@@ -130,10 +124,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2026-12-30T20:30+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "d2080dff0c",
@@ -1320,6 +1312,26 @@
    "aftrap": "2027-01-02T21:30+01:00"
   },
   {
+   "id": "47b852f431",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NCAA College Basketball · CBB",
+   "titel": "Pittsburgh vs Miami",
+   "start": "2027-01-02T20:00+01:00",
+   "eind": "2027-01-02T22:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "30142d48d9",
    "sport": "darts",
    "sub": null,
@@ -1489,6 +1501,26 @@
    ]
   },
   {
+   "id": "bb813a49a7",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NCAA College Basketball · CBB",
+   "titel": "Oklahoma vs Kentucky",
+   "start": "2027-01-02T22:00+01:00",
+   "eind": "2027-01-03T00:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "e4afff6298",
    "sport": "football",
    "sub": null,
@@ -1509,6 +1541,26 @@
    ]
   },
   {
+   "id": "759676f886",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NCAA College Basketball · CBB",
+   "titel": "Texas vs Florida",
+   "start": "2027-01-03T00:00+01:00",
+   "eind": "2027-01-03T02:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "b99a1470a3",
    "sport": "football",
    "sub": null,
@@ -1526,6 +1578,26 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "28c2827be5",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NCAA College Basketball · CBB",
+   "titel": "Tennessee vs Vanderbilt",
+   "start": "2027-01-03T02:00+01:00",
+   "eind": "2027-01-03T04:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
     "tvgids"
    ]
   },
@@ -3019,6 +3091,26 @@
    ]
   },
   {
+   "id": "5a13321121",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NCAA College Basketball · CBB",
+   "titel": "Syracuse vs Duke",
+   "start": "2027-01-06T00:59+01:00",
+   "eind": "2027-01-06T03:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "00a94007fc",
    "sport": "basketbal",
    "sub": null,
@@ -3059,6 +3151,26 @@
     "ziggogo",
     "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "8adf557605",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NCAA College Basketball · CBB",
+   "titel": "Louisville vs North Carolina",
+   "start": "2027-01-06T03:00+01:00",
+   "eind": "2027-01-06T05:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -6147,7 +6259,8 @@
    "plaats": "",
    "zenders": [
     "ESPN",
-    "ESPN 3"
+    "ESPN 3",
+    "ESPN 4"
    ],
    "uitzendingen": [
     "3a0df3cbee",
@@ -6157,6 +6270,12 @@
     "0aa9c8ed31",
     "e1734b8052",
     "dc6922c0aa",
+    "47b852f431",
+    "bb813a49a7",
+    "759676f886",
+    "28c2827be5",
+    "5a13321121",
+    "8adf557605",
     "dd0ba734d9",
     "9657b3f439",
     "0fdd7e670f"
