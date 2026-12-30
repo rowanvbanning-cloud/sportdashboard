@@ -1,5 +1,5 @@
 {
- "run": "2026-12-30T09:59+01:00",
+ "run": "2026-12-30T10:57+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -13,13 +13,13 @@
    "ok": true,
    "items": 42
   },
-  "uefa": {
-   "ok": true,
-   "items": 0
-  },
   "nhl": {
    "ok": true,
    "items": 160
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "wta": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9165
+   "items": 9174
   },
   "tvgids": {
    "ok": true,
