@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-31T16:57+01:00",
+ "bijgewerkt": "2026-12-31T17:55+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T16:57+01:00",
-  "premierleague": "2026-12-31T16:57+01:00",
-  "wta": "2026-12-31T16:57+01:00",
-  "nos": "2026-12-31T16:57+01:00",
-  "uefa": "2026-12-31T16:57+01:00",
-  "nhl": "2026-12-31T16:57+01:00",
-  "eredivisie": "2026-12-31T16:57+01:00",
-  "umb": "2026-12-31T16:57+01:00",
-  "f1": "2026-12-31T16:57+01:00",
-  "padel-kalender": "2026-12-31T16:57+01:00",
-  "wnt": "2026-12-31T16:57+01:00",
-  "viaplay": "2026-12-31T16:57+01:00",
-  "ziggosport": "2026-12-31T16:57+01:00",
-  "ziggogo": "2026-12-31T16:57+01:00",
-  "padel-schema": "2026-12-31T16:57+01:00"
+  "tvgids": "2026-12-31T17:55+01:00",
+  "premierleague": "2026-12-31T17:55+01:00",
+  "wta": "2026-12-31T17:55+01:00",
+  "nos": "2026-12-31T17:55+01:00",
+  "uefa": "2026-12-31T17:55+01:00",
+  "nhl": "2026-12-31T17:55+01:00",
+  "eredivisie": "2026-12-31T17:55+01:00",
+  "umb": "2026-12-31T17:55+01:00",
+  "f1": "2026-12-31T17:55+01:00",
+  "padel-kalender": "2026-12-31T17:55+01:00",
+  "wnt": "2026-12-31T17:55+01:00",
+  "viaplay": "2026-12-31T17:55+01:00",
+  "ziggosport": "2026-12-31T17:55+01:00",
+  "ziggogo": "2026-12-31T17:55+01:00",
+  "padel-schema": "2026-12-31T17:55+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "7b1f33cb9d",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Garmisch-Partenkirchen: HS142: Mannen: Kwalificatie",
-   "start": "2026-12-31T16:20+01:00",
-   "eind": "2026-12-31T17:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "e0f30a89cd",
    "sport": "football",
@@ -6388,34 +6367,6 @@
  ],
  "toernooien": [
   {
-   "id": "wintersport-fis-ski-jumping-2026-12-31",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Ski Jumping",
-   "start": "2026-12-31",
-   "eind": "2027-01-06",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "7b1f33cb9d",
-    "7dc0d28a96",
-    "c8133e8131",
-    "9911a3f25f",
-    "a580966a5a",
-    "6ecbc5fd13",
-    "0873d0b34b",
-    "f5634af792",
-    "4393caed5d"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "football-live-college-football-2026-12-31",
    "sport": "football",
    "sub": null,
@@ -6500,6 +6451,33 @@
     "7c08f620fc",
     "0110c9238b",
     "144dbd42b0"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-ski-jumping-2027-01-01",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Ski Jumping",
+   "start": "2027-01-01",
+   "eind": "2027-01-06",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1",
+    "Eurosport 2"
+   ],
+   "uitzendingen": [
+    "7dc0d28a96",
+    "c8133e8131",
+    "9911a3f25f",
+    "a580966a5a",
+    "6ecbc5fd13",
+    "0873d0b34b",
+    "f5634af792",
+    "4393caed5d"
    ],
    "bron": "gids",
    "niveau": null,
