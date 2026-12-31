@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-31T13:04+01:00",
+ "bijgewerkt": "2026-12-31T14:02+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T13:04+01:00",
-  "premierleague": "2026-12-31T13:04+01:00",
-  "wta": "2026-12-31T13:04+01:00",
-  "nos": "2026-12-31T13:04+01:00",
-  "uefa": "2026-12-31T13:04+01:00",
-  "nhl": "2026-12-31T13:04+01:00",
-  "eredivisie": "2026-12-31T13:04+01:00",
-  "umb": "2026-12-31T13:04+01:00",
-  "f1": "2026-12-31T13:04+01:00",
-  "padel-kalender": "2026-12-31T13:04+01:00",
-  "wnt": "2026-12-31T13:04+01:00",
-  "viaplay": "2026-12-31T13:04+01:00",
-  "ziggosport": "2026-12-31T13:04+01:00",
-  "ziggogo": "2026-12-31T13:04+01:00",
-  "padel-schema": "2026-12-31T13:04+01:00"
+  "tvgids": "2026-12-31T14:02+01:00",
+  "premierleague": "2026-12-31T14:02+01:00",
+  "wta": "2026-12-31T14:02+01:00",
+  "nos": "2026-12-31T14:02+01:00",
+  "uefa": "2026-12-31T14:02+01:00",
+  "nhl": "2026-12-31T14:02+01:00",
+  "eredivisie": "2026-12-31T14:02+01:00",
+  "umb": "2026-12-31T14:02+01:00",
+  "f1": "2026-12-31T14:02+01:00",
+  "padel-kalender": "2026-12-31T14:02+01:00",
+  "wnt": "2026-12-31T14:02+01:00",
+  "viaplay": "2026-12-31T14:02+01:00",
+  "ziggosport": "2026-12-31T14:02+01:00",
+  "ziggogo": "2026-12-31T14:02+01:00",
+  "padel-schema": "2026-12-31T14:02+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "243ee93a1e",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen: Kwalificatie",
-   "start": "2026-12-31T12:10+01:00",
-   "eind": "2026-12-31T13:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "771dcef0d3",
    "sport": "wintersport",
@@ -1375,7 +1354,7 @@
    "competitie": "Tennis ATP 250",
    "titel": "Brisbane International",
    "start": "2027-01-03T07:00+01:00",
-   "eind": "2027-01-03T09:00+01:00",
+   "eind": "2027-01-03T09:05+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 4"
@@ -6432,7 +6411,6 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "243ee93a1e",
     "771dcef0d3",
     "71e2729829",
     "7dc0d28a96",
