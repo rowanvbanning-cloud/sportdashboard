@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-31T23:43+01:00",
+ "bijgewerkt": "2027-01-01T00:41+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T23:43+01:00",
-  "premierleague": "2026-12-31T23:43+01:00",
-  "wta": "2026-12-31T23:43+01:00",
-  "nos": "2026-12-31T23:43+01:00",
-  "uefa": "2026-12-31T23:43+01:00",
-  "nhl": "2026-12-31T23:43+01:00",
-  "eredivisie": "2026-12-31T23:43+01:00",
-  "umb": "2026-12-31T23:43+01:00",
-  "f1": "2026-12-31T23:43+01:00",
-  "padel-kalender": "2026-12-31T23:43+01:00",
-  "wnt": "2026-12-31T23:43+01:00",
-  "viaplay": "2026-12-31T23:43+01:00",
-  "ziggosport": "2026-12-31T23:43+01:00",
-  "ziggogo": "2026-12-31T23:43+01:00",
-  "padel-schema": "2026-12-31T23:43+01:00"
+  "tvgids": "2027-01-01T00:41+01:00",
+  "premierleague": "2027-01-01T00:41+01:00",
+  "wta": "2027-01-01T00:41+01:00",
+  "nos": "2027-01-01T00:41+01:00",
+  "uefa": "2027-01-01T00:41+01:00",
+  "nhl": "2027-01-01T00:41+01:00",
+  "eredivisie": "2027-01-01T00:41+01:00",
+  "umb": "2027-01-01T00:41+01:00",
+  "f1": "2027-01-01T00:41+01:00",
+  "padel-kalender": "2027-01-01T00:41+01:00",
+  "wnt": "2027-01-01T00:41+01:00",
+  "viaplay": "2027-01-01T00:41+01:00",
+  "ziggosport": "2027-01-01T00:41+01:00",
+  "ziggogo": "2027-01-01T00:41+01:00",
+  "padel-schema": "2027-01-01T00:41+01:00"
  },
  "uitzendingen": [
   {
@@ -3863,6 +3863,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3884,6 +3885,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3905,6 +3907,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3926,6 +3929,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3946,7 +3950,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3966,7 +3971,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -3986,7 +3992,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4006,7 +4013,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4028,6 +4036,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -4049,6 +4058,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "eredivisie"
    ],
    "aftrap": "2027-01-08T20:00+01:00"
@@ -4112,6 +4122,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay"
    ]
   },
@@ -4153,6 +4164,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4173,7 +4185,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4194,6 +4207,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4215,6 +4229,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4235,7 +4250,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4256,6 +4272,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4277,7 +4294,48 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "c8ce3ad6b7",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "WTA ASB Classic",
+   "titel": "",
+   "start": "2027-01-09T05:30+01:00",
+   "eind": "2027-01-09T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
+   "id": "1d3fe73d2d",
+   "sport": "tennis",
+   "sub": "atp",
+   "competitie": "Tennis ATP 250",
+   "titel": "Brisbane International",
+   "start": "2027-01-09T05:30+01:00",
+   "eind": "2027-01-09T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -6363,6 +6421,319 @@
    "bronnen": [
     "ziggogo"
    ]
+  },
+  {
+   "id": "b493e22399",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Kwartfinales, Mannen",
+   "start": "2027-01-14T00:30+01:00",
+   "eind": "2027-01-14T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "d609bea2be",
+   "sport": "ijshockey",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Montreal Canadiens - New Jersey Devils",
+   "start": "2027-01-14T01:00+01:00",
+   "eind": "2027-01-14T03:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "nhl"
+   ],
+   "aftrap": "2027-01-14T01:00+01:00"
+  },
+  {
+   "id": "b55287102e",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NBA",
+   "titel": "Boston Celtics - New York Knicks",
+   "start": "2027-01-14T01:10+01:00",
+   "eind": "2027-01-14T03:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f29fa34a92",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Kwartfinales, Mannen",
+   "start": "2027-01-14T01:30+01:00",
+   "eind": "2027-01-14T04:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "cd79b2c8b2",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Kwartfinales, Vrouwen",
+   "start": "2027-01-14T01:30+01:00",
+   "eind": "2027-01-14T07:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "c4d47e1b80",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Live Tennis: WTA Hobart International 2027",
+   "titel": "Kwartfinales, Vrouwen",
+   "start": "2027-01-14T03:00+01:00",
+   "eind": "2027-01-14T11:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "52f396ca66",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NBA",
+   "titel": "Oklahoma City Thunder - Houston Rockets",
+   "start": "2027-01-14T03:35+01:00",
+   "eind": "2027-01-14T06:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "f89df5145a",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Kwartfinales, Mannen",
+   "start": "2027-01-14T05:30+01:00",
+   "eind": "2027-01-14T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "8340c21125",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Kwartfinales, Vrouwen",
+   "start": "2027-01-14T09:00+01:00",
+   "eind": "2027-01-14T11:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "09c0839ac2",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Kwartfinales, Mannen",
+   "start": "2027-01-14T10:30+01:00",
+   "eind": "2027-01-14T12:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "24fbf64e1b",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Kwartfinales, Mannen",
+   "start": "2027-01-14T12:30+01:00",
+   "eind": "2027-01-14T14:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "a9a010e426",
+   "sport": "handbal",
+   "sub": null,
+   "competitie": "Wereldkampioenschap handbal",
+   "titel": "Argentinië - Brazilië",
+   "start": "2027-01-14T17:55+01:00",
+   "eind": "2027-01-14T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "0d28591b81",
+   "sport": "handbal",
+   "sub": null,
+   "competitie": "Wereldkampioenschap handbal",
+   "titel": "Zweden - Griekenland",
+   "start": "2027-01-14T17:55+01:00",
+   "eind": "2027-01-14T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
+   "id": "ab63b24211",
+   "sport": "basketbal",
+   "sub": null,
+   "competitie": "NBA",
+   "titel": "Paris Game (NL): San Antonio Spurs - New Orleans Pelicans",
+   "start": "2027-01-14T20:00+01:00",
+   "eind": "2027-01-14T22:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2",
+    "ESPN 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "aeb6746497",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Dutch KNVB Beker Soccer",
+   "titel": "Go Ahead Eagles - NAC Breda",
+   "start": "2027-01-14T21:00+01:00",
+   "eind": "2027-01-14T22:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
   }
  ],
  "toernooien": [
@@ -6411,7 +6782,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6454,7 +6825,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6481,7 +6852,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6506,7 +6877,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6521,23 +6892,33 @@
    "uitzendingen": [],
    "bron": "wta",
    "niveau": "WTA 500",
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
-   "id": "basketbal-college-basketball-2027-01-02",
+   "id": "basketbal-nba-2027-01-02",
    "sport": "basketbal",
    "sub": null,
-   "naam": "College Basketball",
+   "naam": "NBA",
    "start": "2027-01-02",
-   "eind": "2027-01-13",
+   "eind": "2027-01-14",
    "plaats": "",
    "zenders": [
+    "ESPN",
     "ESPN 3",
-    "ESPN 4",
-    "ESPN"
+    "ESPN 2",
+    "ESPN 4"
    ],
    "uitzendingen": [
+    "00a94007fc",
+    "d18bbe5524",
+    "165343a61e",
+    "0aa9c8ed31",
+    "e1734b8052",
+    "dc6922c0aa",
+    "b55287102e",
+    "52f396ca66",
+    "ab63b24211",
     "0fdd7e670f",
     "5a1b90247e",
     "954921d6ad",
@@ -6545,13 +6926,7 @@
     "c224411161",
     "7383f7a163",
     "40c028ced0",
-    "93e42b9128",
-    "00a94007fc",
-    "d18bbe5524",
-    "165343a61e",
-    "0aa9c8ed31",
-    "e1734b8052",
-    "dc6922c0aa"
+    "93e42b9128"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6564,7 +6939,7 @@
    "sub": null,
    "naam": "NHL",
    "start": "2027-01-02",
-   "eind": "2027-01-10",
+   "eind": "2027-01-14",
    "plaats": "",
    "zenders": [
     "ESPN 2",
@@ -6577,12 +6952,13 @@
     "b04060de9f",
     "ba59dfb3af",
     "9b0e4bd27a",
-    "106d234cd4"
+    "106d234cd4",
+    "d609bea2be"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "shorttrack-nos-sport-2027-01-02",
@@ -6634,11 +7010,12 @@
    "sub": null,
    "naam": "2027 Bank of Hong Kong Tennis Open",
    "start": "2027-01-03",
-   "eind": "2027-01-13",
+   "eind": "2027-01-14",
    "plaats": "",
    "zenders": [
     "Ziggo Sport",
-    "Ziggo Sport 4"
+    "Ziggo Sport 4",
+    "Ziggo Sport 3"
    ],
    "uitzendingen": [
     "8b5de6c4d0",
@@ -6662,8 +7039,12 @@
     "32fa0958df",
     "69aae79a0a",
     "928c73dba4",
-    "6454719a41",
-    "383d4e33fd"
+    "b493e22399",
+    "f89df5145a",
+    "24fbf64e1b",
+    "383d4e33fd",
+    "1d3fe73d2d",
+    "6454719a41"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6766,7 +7147,7 @@
    "bron": "gids",
    "niveau": null,
    "lopend": false,
-   "eind_onbekend": true
+   "eind_onbekend": false
   },
   {
    "id": "wielrennen-uci-cyclo-cross-world-cup-2027-01-03",
@@ -6808,6 +7189,7 @@
     "dd0b82203b",
     "56a17cd965",
     "f951f2c98c",
+    "c8ce3ad6b7",
     "b6a3f4ebc1",
     "b183ceb575"
    ],
@@ -6955,7 +7337,12 @@
     "82f4250c3e",
     "6afbe463e5",
     "6aa9969963",
-    "cfd4200b40"
+    "cfd4200b40",
+    "f29fa34a92",
+    "cd79b2c8b2",
+    "c4d47e1b80",
+    "8340c21125",
+    "09c0839ac2"
    ],
    "bron": "wta",
    "niveau": "WTA 500",
@@ -7007,6 +7394,26 @@
    "uitzendingen": [
     "12d06d48ff",
     "9f5fbf5372"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "handbal-wereldkampioenschap-handbal-2027-01-14",
+   "sport": "handbal",
+   "sub": null,
+   "naam": "Wereldkampioenschap handbal",
+   "start": "2027-01-14",
+   "eind": "2027-01-14",
+   "plaats": "",
+   "zenders": [
+    "Viaplay"
+   ],
+   "uitzendingen": [
+    "a9a010e426",
+    "0d28591b81"
    ],
    "bron": "gids",
    "niveau": null,

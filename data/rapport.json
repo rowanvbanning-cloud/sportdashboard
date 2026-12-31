@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31T23:43+01:00",
+ "run": "2027-01-01T00:41+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -9,13 +9,13 @@
    "ok": true,
    "items": 60
   },
-  "nos": {
-   "ok": true,
-   "items": 42
-  },
   "nhl": {
    "ok": true,
-   "items": 155
+   "items": 156
+  },
+  "nos": {
+   "ok": true,
+   "items": 41
   },
   "uefa": {
    "ok": true,
@@ -25,7 +25,7 @@
    "ok": true,
    "items": 35
   },
-  "f1": {
+  "padel-kalender": {
    "ok": true,
    "items": 24
   },
@@ -33,29 +33,29 @@
    "ok": true,
    "items": 31
   },
+  "f1": {
+   "ok": true,
+   "items": 24
+  },
   "wnt": {
    "ok": true,
    "items": 44
   },
-  "padel-kalender": {
-   "ok": true,
-   "items": 49
-  },
   "viaplay": {
    "ok": true,
-   "items": 44
+   "items": 46
   },
   "ziggosport": {
    "ok": true,
-   "items": 256
+   "items": 276
   },
   "ziggogo": {
    "ok": true,
-   "items": 9210
+   "items": 9032
   },
   "tvgids": {
    "ok": true,
-   "items": 5104
+   "items": 5047
   },
   "padel-schema": {
    "ok": true,
@@ -94,17 +94,25 @@
   "alleen op ziggosport.nl: 12-01 07:00 Ziggo Sport 4 ATP 250: ASB Classic",
   "alleen op ziggosport.nl: 12-01 09:30 Ziggo Sport 4 ATP 250: Adelaide International",
   "alleen op ziggosport.nl: 12-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
-  "alleen op ziggosport.nl: 14-01 03:00 Ziggo Sport 2 WTA: Hobart International",
-  "alleen op ziggosport.nl: 14-01 01:30 Ziggo Sport 3 ATP 250: Adelaide International",
   "alleen op ziggosport.nl: 13-01 07:00 Ziggo Sport 4 ATP 250: ASB Classic",
   "alleen op ziggosport.nl: 13-01 09:30 Ziggo Sport 4 ATP 250: Adelaide International",
-  "alleen op ziggosport.nl: 14-01 05:30 Ziggo Sport 4 ATP 250: ASB Classic",
   "alleen op ziggosport.nl: 13-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
-  "alleen op ziggosport.nl: 14-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
+  "alleen op ziggosport.nl: 15-01 04:30 Ziggo Sport European Tour: Team Cup Day 1",
+  "alleen op ziggosport.nl: 14-01 07:00 Ziggo Sport 2 WTA: Hobart International",
+  "alleen op ziggosport.nl: 14-01 09:00 Ziggo Sport 2 WTA: Hobart International",
+  "alleen op ziggosport.nl: 15-01 05:00 Ziggo Sport 2 WTA: Hobart International",
+  "alleen op ziggosport.nl: 15-01 03:30 Ziggo Sport 3 ATP 250: Adelaide International",
+  "alleen op ziggosport.nl: 14-01 07:00 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 15-01 01:00 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 15-01 03:30 Ziggo Sport 4 ATP 250: ASB Classic",
+  "alleen op ziggosport.nl: 14-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
+  "alleen op ziggosport.nl: 15-01 01:30 Ziggo Sport 5 WTA: Adelaide International",
+  "alleen op ziggosport.nl: 15-01 05:30 Ziggo Sport 5 WTA: Adelaide International",
+  "alleen op ziggosport.nl: 15-01 04:30 Ziggo Sport 6 European Tour: Team Cup Day 1"
  ],
- "uitzendingen": 294,
- "onzeker": 5,
+ "uitzendingen": 311,
+ "onzeker": 7,
  "conflicten": 5,
- "toernooien": 75,
+ "toernooien": 76,
  "ongeldig": []
 }
