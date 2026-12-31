@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-31T00:29+01:00",
+ "bijgewerkt": "2026-12-31T01:28+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T00:29+01:00",
-  "premierleague": "2026-12-31T00:29+01:00",
-  "wta": "2026-12-31T00:29+01:00",
-  "nos": "2026-12-31T00:29+01:00",
-  "uefa": "2026-12-31T00:29+01:00",
-  "nhl": "2026-12-31T00:29+01:00",
-  "eredivisie": "2026-12-31T00:29+01:00",
-  "umb": "2026-12-31T00:29+01:00",
-  "f1": "2026-12-31T00:29+01:00",
-  "padel-kalender": "2026-12-31T00:29+01:00",
-  "wnt": "2026-12-31T00:29+01:00",
-  "viaplay": "2026-12-31T00:29+01:00",
-  "ziggosport": "2026-12-31T00:29+01:00",
-  "ziggogo": "2026-12-31T00:29+01:00",
-  "padel-schema": "2026-12-31T00:29+01:00"
+  "tvgids": "2026-12-31T01:28+01:00",
+  "premierleague": "2026-12-31T01:28+01:00",
+  "wta": "2026-12-31T01:28+01:00",
+  "nos": "2026-12-31T01:28+01:00",
+  "uefa": "2026-12-31T01:28+01:00",
+  "nhl": "2026-12-31T01:28+01:00",
+  "eredivisie": "2026-12-31T01:28+01:00",
+  "umb": "2026-12-31T01:28+01:00",
+  "f1": "2026-12-31T01:28+01:00",
+  "padel-kalender": "2026-12-31T01:28+01:00",
+  "wnt": "2026-12-31T01:28+01:00",
+  "viaplay": "2026-12-31T01:28+01:00",
+  "ziggosport": "2026-12-31T01:28+01:00",
+  "ziggogo": "2026-12-31T01:28+01:00",
+  "padel-schema": "2026-12-31T01:28+01:00"
  },
  "uitzendingen": [
   {
@@ -44,28 +44,6 @@
     "Luke Humphries – Jermaine Wattimena",
     "Ryan Joyce – Dave Chisnall"
    ]
-  },
-  {
-   "id": "7c739b8b7b",
-   "sport": "ijshockey",
-   "sub": null,
-   "competitie": "NHL",
-   "titel": "New York Islanders - Washington Capitals",
-   "start": "2026-12-30T22:00+01:00",
-   "eind": "2026-12-31T00:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids",
-    "nhl"
-   ],
-   "aftrap": "2026-12-30T22:00+01:00"
   },
   {
    "id": "dd0ba734d9",
@@ -650,7 +628,7 @@
    "competitie": "Serie A",
    "titel": "Cagliari - Genoa",
    "start": "2027-01-02T12:25+01:00",
-   "eind": "2027-01-02T14:35+01:00",
+   "eind": "2027-01-02T14:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2"
@@ -801,7 +779,7 @@
    "competitie": "Serie A",
    "titel": "Fiorentina - Lazio",
    "start": "2027-01-02T14:55+01:00",
-   "eind": "2027-01-02T17:05+01:00",
+   "eind": "2027-01-02T17:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2",
@@ -968,7 +946,7 @@
    "competitie": "Spanish Primera Division Soccer",
    "titel": "Levante UD - Valencia CF",
    "start": "2027-01-02T16:10+01:00",
-   "eind": "2027-01-02T18:20+01:00",
+   "eind": "2027-01-02T18:15+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 3"
@@ -1025,6 +1003,28 @@
    ]
   },
   {
+   "id": "751683a471",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "AS Roma - Frosinone",
+   "start": "2027-01-02T17:55+01:00",
+   "eind": "2027-01-02T20:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "ziggosport"
+   ]
+  },
+  {
    "id": "0fdd7e670f",
    "sport": "basketbal",
    "sub": null,
@@ -1064,28 +1064,6 @@
    "bronnen": [
     "ziggogo",
     "tvgids"
-   ]
-  },
-  {
-   "id": "b9bbe89b25",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "AS Roma - Frosinone",
-   "start": "2027-01-02T18:00+01:00",
-   "eind": "2027-01-02T20:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
    ]
   },
   {
@@ -1164,11 +1142,11 @@
    "aftrap": "2027-01-02T21:30+01:00"
   },
   {
-   "id": "47b852f431",
+   "id": "5a1b90247e",
    "sport": "basketbal",
    "sub": null,
-   "competitie": "NCAA College Basketball · CBB",
-   "titel": "Pittsburgh vs Miami",
+   "competitie": "College Basketball",
+   "titel": "Pittsburgh - Miami",
    "start": "2027-01-02T20:00+01:00",
    "eind": "2027-01-02T22:00+01:00",
    "tijd_volgt": false,
@@ -1177,9 +1155,10 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "tvgids"
    ]
   },
@@ -1211,7 +1190,7 @@
    "competitie": "Serie A",
    "titel": "Monza - AC Milan",
    "start": "2027-01-02T20:40+01:00",
-   "eind": "2027-01-02T22:50+01:00",
+   "eind": "2027-01-02T22:45+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2"
@@ -1247,6 +1226,28 @@
     "ziggogo",
     "tvgids",
     "viaplay"
+   ]
+  },
+  {
+   "id": "7cb99a36ca",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Espanyol - FC Barcelona",
+   "start": "2027-01-02T20:55+01:00",
+   "eind": "2027-01-02T23:10+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids",
+    "ziggosport"
    ]
   },
   {
@@ -1310,28 +1311,6 @@
    ]
   },
   {
-   "id": "9bd1e36f8d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "Espanyol - FC Barcelona",
-   "start": "2027-01-02T21:00+01:00",
-   "eind": "2027-01-02T23:10+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
-   ]
-  },
-  {
    "id": "e1cf79a370",
    "sport": "football",
    "sub": null,
@@ -1353,11 +1332,11 @@
    ]
   },
   {
-   "id": "bb813a49a7",
+   "id": "954921d6ad",
    "sport": "basketbal",
    "sub": null,
-   "competitie": "NCAA College Basketball · CBB",
-   "titel": "Oklahoma vs Kentucky",
+   "competitie": "College Basketball",
+   "titel": "Oklahoma - Kentucky",
    "start": "2027-01-02T22:00+01:00",
    "eind": "2027-01-03T00:00+01:00",
    "tijd_volgt": false,
@@ -1366,9 +1345,10 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "tvgids"
    ]
   },
@@ -1393,11 +1373,11 @@
    ]
   },
   {
-   "id": "759676f886",
+   "id": "0fccd54c41",
    "sport": "basketbal",
    "sub": null,
-   "competitie": "NCAA College Basketball · CBB",
-   "titel": "Texas vs Florida",
+   "competitie": "College Basketball",
+   "titel": "Texas - Florida",
    "start": "2027-01-03T00:00+01:00",
    "eind": "2027-01-03T02:00+01:00",
    "tijd_volgt": false,
@@ -1406,9 +1386,10 @@
    ],
    "soort": "live",
    "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
+   "status": "bevestigd",
+   "afwijking": null,
    "bronnen": [
+    "ziggogo",
     "tvgids"
    ]
   },
@@ -6404,31 +6385,41 @@
  ],
  "toernooien": [
   {
-   "id": "ijshockey-nhl-2026-12-30",
-   "sport": "ijshockey",
+   "id": "basketbal-college-basketball-2026-12-31",
+   "sport": "basketbal",
    "sub": null,
-   "naam": "NHL",
-   "start": "2026-12-30",
-   "eind": "2027-01-10",
+   "naam": "College Basketball",
+   "start": "2026-12-31",
+   "eind": "2027-01-13",
    "plaats": "",
    "zenders": [
-    "ESPN 2",
     "ESPN 3",
-    "ESPN 4"
+    "ESPN 4",
+    "ESPN"
    ],
    "uitzendingen": [
-    "7c739b8b7b",
-    "e6a9311bae",
-    "43f339a2f2",
-    "b04060de9f",
-    "ba59dfb3af",
-    "9b0e4bd27a",
-    "106d234cd4"
+    "dd0ba734d9",
+    "9657b3f439",
+    "0fdd7e670f",
+    "5a1b90247e",
+    "954921d6ad",
+    "0fccd54c41",
+    "93e42b9128",
+    "3a0df3cbee",
+    "00a94007fc",
+    "d18bbe5524",
+    "165343a61e",
+    "0aa9c8ed31",
+    "e1734b8052",
+    "dc6922c0aa",
+    "28c2827be5",
+    "5a13321121",
+    "8adf557605"
    ],
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": false
+   "eind_onbekend": true
   },
   {
    "id": "wintersport-fis-ski-jumping-2026-12-31",
@@ -6487,43 +6478,6 @@
    "niveau": null,
    "lopend": true,
    "eind_onbekend": false
-  },
-  {
-   "id": "basketbal-nba-2026-12-31",
-   "sport": "basketbal",
-   "sub": null,
-   "naam": "NBA",
-   "start": "2026-12-31",
-   "eind": "2027-01-13",
-   "plaats": "",
-   "zenders": [
-    "ESPN",
-    "ESPN 3",
-    "ESPN 4"
-   ],
-   "uitzendingen": [
-    "3a0df3cbee",
-    "00a94007fc",
-    "d18bbe5524",
-    "165343a61e",
-    "0aa9c8ed31",
-    "e1734b8052",
-    "dc6922c0aa",
-    "47b852f431",
-    "bb813a49a7",
-    "759676f886",
-    "28c2827be5",
-    "5a13321121",
-    "8adf557605",
-    "dd0ba734d9",
-    "9657b3f439",
-    "0fdd7e670f",
-    "93e42b9128"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
   },
   {
    "id": "darts-wk-darts-2026-12-30",
@@ -6645,6 +6599,32 @@
    "uitzendingen": [],
    "bron": "wta",
    "niveau": "WTA 500",
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "ijshockey-nhl-2027-01-02",
+   "sport": "ijshockey",
+   "sub": null,
+   "naam": "NHL",
+   "start": "2027-01-02",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "ESPN 2",
+    "ESPN 3",
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "e6a9311bae",
+    "43f339a2f2",
+    "b04060de9f",
+    "ba59dfb3af",
+    "9b0e4bd27a",
+    "106d234cd4"
+   ],
+   "bron": "gids",
+   "niveau": null,
    "lopend": false,
    "eind_onbekend": false
   },

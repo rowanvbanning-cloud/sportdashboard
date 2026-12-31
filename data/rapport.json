@@ -1,13 +1,13 @@
 {
- "run": "2026-12-31T00:29+01:00",
+ "run": "2026-12-31T01:28+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "nos": {
    "ok": true,
    "items": 41
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
   },
   "premierleague": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 8981
+   "items": 8993
   },
   "tvgids": {
    "ok": true,
@@ -103,8 +103,8 @@
   "alleen op ziggosport.nl: 13-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 14-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 296,
- "onzeker": 11,
+ "uitzendingen": 295,
+ "onzeker": 7,
  "conflicten": 2,
  "toernooien": 77,
  "ongeldig": []
