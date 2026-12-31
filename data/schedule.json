@@ -1,50 +1,25 @@
 {
- "bijgewerkt": "2026-12-31T01:28+01:00",
+ "bijgewerkt": "2026-12-31T02:26+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T01:28+01:00",
-  "premierleague": "2026-12-31T01:28+01:00",
-  "wta": "2026-12-31T01:28+01:00",
-  "nos": "2026-12-31T01:28+01:00",
-  "uefa": "2026-12-31T01:28+01:00",
-  "nhl": "2026-12-31T01:28+01:00",
-  "eredivisie": "2026-12-31T01:28+01:00",
-  "umb": "2026-12-31T01:28+01:00",
-  "f1": "2026-12-31T01:28+01:00",
-  "padel-kalender": "2026-12-31T01:28+01:00",
-  "wnt": "2026-12-31T01:28+01:00",
-  "viaplay": "2026-12-31T01:28+01:00",
-  "ziggosport": "2026-12-31T01:28+01:00",
-  "ziggogo": "2026-12-31T01:28+01:00",
-  "padel-schema": "2026-12-31T01:28+01:00"
+  "tvgids": "2026-12-31T02:26+01:00",
+  "premierleague": "2026-12-31T02:26+01:00",
+  "wta": "2026-12-31T02:26+01:00",
+  "nos": "2026-12-31T02:26+01:00",
+  "uefa": "2026-12-31T02:26+01:00",
+  "nhl": "2026-12-31T02:26+01:00",
+  "eredivisie": "2026-12-31T02:26+01:00",
+  "umb": "2026-12-31T02:26+01:00",
+  "f1": "2026-12-31T02:26+01:00",
+  "padel-kalender": "2026-12-31T02:26+01:00",
+  "wnt": "2026-12-31T02:26+01:00",
+  "viaplay": "2026-12-31T02:26+01:00",
+  "ziggosport": "2026-12-31T02:26+01:00",
+  "ziggogo": "2026-12-31T02:26+01:00",
+  "padel-schema": "2026-12-31T02:26+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "1755854c9b",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2026-12-30T19:55+01:00",
-   "eind": "2026-12-31T01:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Ross Smith – Stephen Bunting",
-    "Luke Humphries – Jermaine Wattimena",
-    "Ryan Joyce – Dave Chisnall"
-   ]
-  },
   {
    "id": "dd0ba734d9",
    "sport": "basketbal",
@@ -6477,25 +6452,6 @@
    "bron": "gids",
    "niveau": null,
    "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "darts-wk-darts-2026-12-30",
-   "sport": "darts",
-   "sub": null,
-   "naam": "WK darts",
-   "start": "2026-12-30",
-   "eind": "2026-12-30",
-   "plaats": "",
-   "zenders": [
-    "Viaplay"
-   ],
-   "uitzendingen": [
-    "1755854c9b"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": false,
    "eind_onbekend": false
   },
   {
