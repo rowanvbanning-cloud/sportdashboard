@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31T15:58+01:00",
+ "run": "2026-12-31T16:57+01:00",
  "bronnen": {
   "nos": {
    "ok": true,
@@ -25,21 +25,21 @@
    "ok": true,
    "items": 35
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
   },
-  "wnt": {
+  "f1": {
    "ok": true,
-   "items": 44
+   "items": 24
   },
   "padel-kalender": {
    "ok": true,
    "items": 49
+  },
+  "wnt": {
+   "ok": true,
+   "items": 44
   },
   "viaplay": {
    "ok": true,
