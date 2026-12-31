@@ -1,13 +1,17 @@
 {
- "run": "2026-12-31T04:22+01:00",
+ "run": "2026-12-31T05:20+01:00",
  "bronnen": {
-  "nos": {
+  "eredivisie": {
    "ok": true,
-   "items": 41
+   "items": 306
   },
   "premierleague": {
    "ok": true,
    "items": 60
+  },
+  "nos": {
+   "ok": true,
+   "items": 41
   },
   "nhl": {
    "ok": true,
@@ -16,10 +20,6 @@
   "uefa": {
    "ok": true,
    "items": 0
-  },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
   },
   "wta": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 8993
+   "items": 9206
   },
   "tvgids": {
    "ok": true,
@@ -69,15 +69,14 @@
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport 3 ATP 250: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 05-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
-  "alleen op ziggosport.nl: 07-01 05:30 Ziggo Sport 2 WTA: ASB Classic",
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 3 ATP 250: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 06-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 07-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
+  "alleen op ziggosport.nl: 07-01 07:00 Ziggo Sport 2 WTA: ASB Classic",
   "alleen op ziggosport.nl: 07-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 08-01 07:00 Ziggo Sport ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 08-01 07:00 Ziggo Sport 2 WTA: ASB Classic",
-  "alleen op ziggosport.nl: 09-01 04:00 Ziggo Sport 2 WTA: ASB Classic",
   "alleen op ziggosport.nl: 08-01 07:00 Ziggo Sport 3 ATP 250: Brisbane International presented by ANZ",
   "alleen op ziggosport.nl: 08-01 07:00 Ziggo Sport 4 ATP 250: Bank of China Hong Kong Tennis Open",
   "alleen op ziggosport.nl: 08-01 07:00 Ziggo Sport 5 WTA: Brisbane International presented by ANZ",
@@ -103,9 +102,9 @@
   "alleen op ziggosport.nl: 13-01 07:00 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 14-01 01:30 Ziggo Sport 5 WTA: Adelaide International"
  ],
- "uitzendingen": 293,
- "onzeker": 7,
- "conflicten": 2,
- "toernooien": 76,
+ "uitzendingen": 296,
+ "onzeker": 4,
+ "conflicten": 3,
+ "toernooien": 75,
  "ongeldig": []
 }
