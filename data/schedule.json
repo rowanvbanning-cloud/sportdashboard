@@ -1,54 +1,54 @@
 {
- "bijgewerkt": "2026-12-31T14:02+01:00",
+ "bijgewerkt": "2026-12-31T15:00+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T14:02+01:00",
-  "premierleague": "2026-12-31T14:02+01:00",
-  "wta": "2026-12-31T14:02+01:00",
-  "nos": "2026-12-31T14:02+01:00",
-  "uefa": "2026-12-31T14:02+01:00",
-  "nhl": "2026-12-31T14:02+01:00",
-  "eredivisie": "2026-12-31T14:02+01:00",
-  "umb": "2026-12-31T14:02+01:00",
-  "f1": "2026-12-31T14:02+01:00",
-  "padel-kalender": "2026-12-31T14:02+01:00",
-  "wnt": "2026-12-31T14:02+01:00",
-  "viaplay": "2026-12-31T14:02+01:00",
-  "ziggosport": "2026-12-31T14:02+01:00",
-  "ziggogo": "2026-12-31T14:02+01:00",
-  "padel-schema": "2026-12-31T14:02+01:00"
+  "tvgids": "2026-12-31T15:00+01:00",
+  "premierleague": "2026-12-31T15:00+01:00",
+  "wta": "2026-12-31T15:00+01:00",
+  "nos": "2026-12-31T15:00+01:00",
+  "uefa": "2026-12-31T15:00+01:00",
+  "nhl": "2026-12-31T15:00+01:00",
+  "eredivisie": "2026-12-31T15:00+01:00",
+  "umb": "2026-12-31T15:00+01:00",
+  "f1": "2026-12-31T15:00+01:00",
+  "padel-kalender": "2026-12-31T15:00+01:00",
+  "wnt": "2026-12-31T15:00+01:00",
+  "viaplay": "2026-12-31T15:00+01:00",
+  "ziggosport": "2026-12-31T15:00+01:00",
+  "ziggogo": "2026-12-31T15:00+01:00",
+  "padel-schema": "2026-12-31T15:00+01:00"
  },
  "uitzendingen": [
   {
-   "id": "771dcef0d3",
+   "id": "d3678246a5",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
-   "titel": "Garmisch-Partenkirchen: HS142: Mannen: Kwalificatie",
-   "start": "2026-12-31T13:45+01:00",
-   "eind": "2026-12-31T15:45+01:00",
+   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen",
+   "start": "2026-12-31T14:40+01:00",
+   "eind": "2026-12-31T15:50+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
    ],
    "soort": "live",
    "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
+   "status": "onzeker",
+   "afwijking": "tvgids.nl: 13:45",
    "bronnen": [
     "ziggogo",
     "tvgids"
    ]
   },
   {
-   "id": "71e2729829",
+   "id": "7b1f33cb9d",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
    "titel": "Garmisch-Partenkirchen: HS142: Mannen: Kwalificatie",
-   "start": "2026-12-31T16:15+01:00",
-   "eind": "2026-12-31T17:40+01:00",
+   "start": "2026-12-31T16:20+01:00",
+   "eind": "2026-12-31T17:45+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -208,7 +208,12 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Alan Soutar – Ryan Joyce",
+    "Gary Anderson – Ross Smith"
    ]
   },
   {
@@ -358,7 +363,12 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
+    "tvgids",
+    "viaplay"
+   ],
+   "partijen": [
+    "Luke Humphries – Andrew Gilding",
+    "Luke Littler – Rob Cross"
    ]
   },
   {
@@ -6411,8 +6421,8 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "771dcef0d3",
-    "71e2729829",
+    "d3678246a5",
+    "7b1f33cb9d",
     "7dc0d28a96",
     "c8133e8131",
     "9911a3f25f",
