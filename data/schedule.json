@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-31T10:10+01:00",
+ "bijgewerkt": "2026-12-31T11:08+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T10:10+01:00",
-  "premierleague": "2026-12-31T10:10+01:00",
-  "wta": "2026-12-31T10:10+01:00",
-  "nos": "2026-12-31T10:10+01:00",
-  "uefa": "2026-12-31T10:10+01:00",
-  "nhl": "2026-12-31T10:10+01:00",
-  "eredivisie": "2026-12-31T10:10+01:00",
-  "umb": "2026-12-31T10:10+01:00",
-  "f1": "2026-12-31T10:10+01:00",
-  "padel-kalender": "2026-12-31T10:10+01:00",
-  "wnt": "2026-12-31T10:10+01:00",
-  "viaplay": "2026-12-31T10:10+01:00",
-  "ziggosport": "2026-12-31T10:10+01:00",
-  "ziggogo": "2026-12-31T10:10+01:00",
-  "padel-schema": "2026-12-31T10:10+01:00"
+  "tvgids": "2026-12-31T11:08+01:00",
+  "premierleague": "2026-12-31T11:08+01:00",
+  "wta": "2026-12-31T11:08+01:00",
+  "nos": "2026-12-31T11:08+01:00",
+  "uefa": "2026-12-31T11:08+01:00",
+  "nhl": "2026-12-31T11:08+01:00",
+  "eredivisie": "2026-12-31T11:08+01:00",
+  "umb": "2026-12-31T11:08+01:00",
+  "f1": "2026-12-31T11:08+01:00",
+  "padel-kalender": "2026-12-31T11:08+01:00",
+  "wnt": "2026-12-31T11:08+01:00",
+  "viaplay": "2026-12-31T11:08+01:00",
+  "ziggosport": "2026-12-31T11:08+01:00",
+  "ziggogo": "2026-12-31T11:08+01:00",
+  "padel-schema": "2026-12-31T11:08+01:00"
  },
  "uitzendingen": [
   {
@@ -42,11 +42,11 @@
    ]
   },
   {
-   "id": "82120add1e",
+   "id": "771dcef0d3",
    "sport": "wintersport",
    "sub": null,
    "competitie": "FIS Ski Jumping",
-   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen",
+   "titel": "Garmisch-Partenkirchen: HS142: Mannen: Kwalificatie",
    "start": "2026-12-31T13:45+01:00",
    "eind": "2026-12-31T15:45+01:00",
    "tijd_volgt": false,
@@ -280,7 +280,7 @@
    "competitie": "EFL Championship",
    "titel": "Wrexham AFC - Bolton Wanderers",
    "start": "2027-01-01T15:55+01:00",
-   "eind": "2027-01-01T18:25+01:00",
+   "eind": "2027-01-01T17:50+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -345,7 +345,7 @@
    "competitie": "EFL Championship",
    "titel": "Burnley - Sheffield United",
    "start": "2027-01-01T18:25+01:00",
-   "eind": "2027-01-01T20:55+01:00",
+   "eind": "2027-01-01T20:30+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -389,7 +389,7 @@
    "competitie": "Premier League",
    "titel": "Leeds United - Everton",
    "start": "2027-01-01T20:55+01:00",
-   "eind": "2027-01-01T23:00+01:00",
+   "eind": "2027-01-01T21:05+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Viaplay TV",
@@ -4107,6 +4107,26 @@
    "aftrap": "2027-01-08T20:00+01:00"
   },
   {
+   "id": "28a807e863",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "FA Cup",
+   "titel": "Wolverhampton - Everton",
+   "start": "2027-01-08T20:20+01:00",
+   "eind": "2027-01-08T23:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "viaplay"
+   ]
+  },
+  {
    "id": "4165baf5af",
    "sport": "voetbal",
    "sub": null,
@@ -6373,7 +6393,7 @@
    ],
    "uitzendingen": [
     "243ee93a1e",
-    "82120add1e",
+    "771dcef0d3",
     "71e2729829",
     "7dc0d28a96",
     "c8133e8131",
