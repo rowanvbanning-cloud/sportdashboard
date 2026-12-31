@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31T22:45+01:00",
+ "run": "2026-12-31T23:43+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -13,13 +13,13 @@
    "ok": true,
    "items": 42
   },
-  "uefa": {
-   "ok": true,
-   "items": 0
-  },
   "nhl": {
    "ok": true,
    "items": 155
+  },
+  "uefa": {
+   "ok": true,
+   "items": 0
   },
   "wta": {
    "ok": true,
