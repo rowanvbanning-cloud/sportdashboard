@@ -1,6 +1,10 @@
 {
- "run": "2026-12-31T19:51+01:00",
+ "run": "2026-12-31T20:49+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "nos": {
    "ok": true,
    "items": 42
@@ -12,10 +16,6 @@
   "nhl": {
    "ok": true,
    "items": 155
-  },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
   },
   "uefa": {
    "ok": true,
@@ -33,13 +33,13 @@
    "ok": true,
    "items": 31
   },
-  "wnt": {
-   "ok": true,
-   "items": 44
-  },
   "padel-kalender": {
    "ok": true,
    "items": 49
+  },
+  "wnt": {
+   "ok": true,
+   "items": 44
   },
   "viaplay": {
    "ok": true,
