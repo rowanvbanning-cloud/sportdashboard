@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-31T15:00+01:00",
+ "bijgewerkt": "2026-12-31T15:58+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T15:00+01:00",
-  "premierleague": "2026-12-31T15:00+01:00",
-  "wta": "2026-12-31T15:00+01:00",
-  "nos": "2026-12-31T15:00+01:00",
-  "uefa": "2026-12-31T15:00+01:00",
-  "nhl": "2026-12-31T15:00+01:00",
-  "eredivisie": "2026-12-31T15:00+01:00",
-  "umb": "2026-12-31T15:00+01:00",
-  "f1": "2026-12-31T15:00+01:00",
-  "padel-kalender": "2026-12-31T15:00+01:00",
-  "wnt": "2026-12-31T15:00+01:00",
-  "viaplay": "2026-12-31T15:00+01:00",
-  "ziggosport": "2026-12-31T15:00+01:00",
-  "ziggogo": "2026-12-31T15:00+01:00",
-  "padel-schema": "2026-12-31T15:00+01:00"
+  "tvgids": "2026-12-31T15:58+01:00",
+  "premierleague": "2026-12-31T15:58+01:00",
+  "wta": "2026-12-31T15:58+01:00",
+  "nos": "2026-12-31T15:58+01:00",
+  "uefa": "2026-12-31T15:58+01:00",
+  "nhl": "2026-12-31T15:58+01:00",
+  "eredivisie": "2026-12-31T15:58+01:00",
+  "umb": "2026-12-31T15:58+01:00",
+  "f1": "2026-12-31T15:58+01:00",
+  "padel-kalender": "2026-12-31T15:58+01:00",
+  "wnt": "2026-12-31T15:58+01:00",
+  "viaplay": "2026-12-31T15:58+01:00",
+  "ziggosport": "2026-12-31T15:58+01:00",
+  "ziggogo": "2026-12-31T15:58+01:00",
+  "padel-schema": "2026-12-31T15:58+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "d3678246a5",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Garmisch-Partenkirchen: HS142: Vrouwen",
-   "start": "2026-12-31T14:40+01:00",
-   "eind": "2026-12-31T15:50+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "tvgids.nl: 13:45",
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "7b1f33cb9d",
    "sport": "wintersport",
@@ -6421,7 +6400,6 @@
     "Eurosport 2"
    ],
    "uitzendingen": [
-    "d3678246a5",
     "7b1f33cb9d",
     "7dc0d28a96",
     "c8133e8131",
