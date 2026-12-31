@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31T21:47+01:00",
+ "run": "2026-12-31T22:45+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "nos": {
    "ok": true,
-   "items": 41
+   "items": 42
   },
   "uefa": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 46
+   "items": 44
   },
   "ziggosport": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9211
+   "items": 9210
   },
   "tvgids": {
    "ok": true,
