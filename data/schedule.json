@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2026-12-31T03:24+01:00",
+ "bijgewerkt": "2026-12-31T04:22+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2026-12-31T03:24+01:00",
-  "premierleague": "2026-12-31T03:24+01:00",
-  "wta": "2026-12-31T03:24+01:00",
-  "nos": "2026-12-31T03:24+01:00",
-  "uefa": "2026-12-31T03:24+01:00",
-  "nhl": "2026-12-31T03:24+01:00",
-  "eredivisie": "2026-12-31T03:24+01:00",
-  "umb": "2026-12-31T03:24+01:00",
-  "f1": "2026-12-31T03:24+01:00",
-  "padel-kalender": "2026-12-31T03:24+01:00",
-  "wnt": "2026-12-31T03:24+01:00",
-  "viaplay": "2026-12-31T03:24+01:00",
-  "ziggosport": "2026-12-31T03:24+01:00",
-  "ziggogo": "2026-12-31T03:24+01:00",
-  "padel-schema": "2026-12-31T03:24+01:00"
+  "tvgids": "2026-12-31T04:22+01:00",
+  "premierleague": "2026-12-31T04:22+01:00",
+  "wta": "2026-12-31T04:22+01:00",
+  "nos": "2026-12-31T04:22+01:00",
+  "uefa": "2026-12-31T04:22+01:00",
+  "nhl": "2026-12-31T04:22+01:00",
+  "eredivisie": "2026-12-31T04:22+01:00",
+  "umb": "2026-12-31T04:22+01:00",
+  "f1": "2026-12-31T04:22+01:00",
+  "padel-kalender": "2026-12-31T04:22+01:00",
+  "wnt": "2026-12-31T04:22+01:00",
+  "viaplay": "2026-12-31T04:22+01:00",
+  "ziggosport": "2026-12-31T04:22+01:00",
+  "ziggogo": "2026-12-31T04:22+01:00",
+  "padel-schema": "2026-12-31T04:22+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "dd0ba734d9",
-   "sport": "basketbal",
-   "sub": null,
-   "competitie": "College Basketball",
-   "titel": "Georgia Tech - Duke",
-   "start": "2026-12-31T01:30+01:00",
-   "eind": "2026-12-31T03:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 3"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "bb7bf35b6d",
    "sport": "football",
@@ -6360,43 +6339,6 @@
  ],
  "toernooien": [
   {
-   "id": "basketbal-college-basketball-2026-12-31",
-   "sport": "basketbal",
-   "sub": null,
-   "naam": "College Basketball",
-   "start": "2026-12-31",
-   "eind": "2027-01-13",
-   "plaats": "",
-   "zenders": [
-    "ESPN 3",
-    "ESPN 4",
-    "ESPN"
-   ],
-   "uitzendingen": [
-    "dd0ba734d9",
-    "9657b3f439",
-    "0fdd7e670f",
-    "5a1b90247e",
-    "954921d6ad",
-    "0fccd54c41",
-    "93e42b9128",
-    "3a0df3cbee",
-    "00a94007fc",
-    "d18bbe5524",
-    "165343a61e",
-    "0aa9c8ed31",
-    "e1734b8052",
-    "dc6922c0aa",
-    "28c2827be5",
-    "5a13321121",
-    "8adf557605"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": true
-  },
-  {
    "id": "wintersport-fis-ski-jumping-2026-12-31",
    "sport": "wintersport",
    "sub": null,
@@ -6453,6 +6395,42 @@
    "niveau": null,
    "lopend": true,
    "eind_onbekend": false
+  },
+  {
+   "id": "basketbal-nba-2026-12-31",
+   "sport": "basketbal",
+   "sub": null,
+   "naam": "NBA",
+   "start": "2026-12-31",
+   "eind": "2027-01-13",
+   "plaats": "",
+   "zenders": [
+    "ESPN",
+    "ESPN 3",
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "3a0df3cbee",
+    "00a94007fc",
+    "d18bbe5524",
+    "165343a61e",
+    "0aa9c8ed31",
+    "e1734b8052",
+    "dc6922c0aa",
+    "9657b3f439",
+    "0fdd7e670f",
+    "5a1b90247e",
+    "954921d6ad",
+    "0fccd54c41",
+    "93e42b9128",
+    "28c2827be5",
+    "5a13321121",
+    "8adf557605"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": true
   },
   {
    "id": "darts-2027-pdc-world-darts-championship-2027-01-01",
