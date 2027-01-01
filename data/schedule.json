@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2027-01-01T21:00+01:00",
+ "bijgewerkt": "2027-01-01T21:58+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
   "tvgids": "2027-01-01T21:00+01:00",
-  "premierleague": "2027-01-01T21:00+01:00",
-  "wta": "2027-01-01T21:00+01:00",
-  "nos": "2027-01-01T21:00+01:00",
-  "uefa": "2027-01-01T21:00+01:00",
-  "nhl": "2027-01-01T21:00+01:00",
-  "eredivisie": "2027-01-01T21:00+01:00",
-  "umb": "2027-01-01T21:00+01:00",
-  "f1": "2027-01-01T21:00+01:00",
-  "padel-kalender": "2027-01-01T21:00+01:00",
-  "wnt": "2027-01-01T21:00+01:00",
-  "viaplay": "2027-01-01T21:00+01:00",
-  "ziggosport": "2027-01-01T21:00+01:00",
-  "ziggogo": "2027-01-01T21:00+01:00",
-  "padel-schema": "2027-01-01T21:00+01:00"
+  "premierleague": "2027-01-01T21:58+01:00",
+  "wta": "2027-01-01T21:58+01:00",
+  "nos": "2027-01-01T21:58+01:00",
+  "uefa": "2027-01-01T21:58+01:00",
+  "nhl": "2027-01-01T21:58+01:00",
+  "eredivisie": "2027-01-01T21:58+01:00",
+  "umb": "2027-01-01T21:58+01:00",
+  "f1": "2027-01-01T21:58+01:00",
+  "padel-kalender": "2027-01-01T21:58+01:00",
+  "wnt": "2027-01-01T21:58+01:00",
+  "viaplay": "2027-01-01T21:58+01:00",
+  "ziggosport": "2027-01-01T21:58+01:00",
+  "ziggogo": "2027-01-01T21:58+01:00",
+  "padel-schema": "2027-01-01T21:58+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "30cd3c87a0",
-   "sport": "football",
-   "sub": null,
-   "competitie": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-   "titel": "Notre Dame - Iowa",
-   "start": "2027-01-01T18:00+01:00",
-   "eind": "2027-01-01T21:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "434f771ee3",
    "sport": "darts",
@@ -66,31 +45,6 @@
     "Luke Humphries – Andrew Gilding",
     "Luke Littler – Rob Cross"
    ]
-  },
-  {
-   "id": "68e5055f5d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Leeds United - Everton",
-   "start": "2027-01-01T20:55+01:00",
-   "eind": "2027-01-01T21:05+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-01T21:00+01:00"
   },
   {
    "id": "8a7b183aaa",
@@ -1051,7 +1005,8 @@
    "afwijking": "alleen in tvgids.nl",
    "bronnen": [
     "tvgids"
-   ]
+   ],
+   "bewaard": "2027-01-01T21:00+01:00"
   },
   {
    "id": "383d4e33fd",
@@ -1072,7 +1027,8 @@
    "bronnen": [
     "tvgids",
     "ziggosport"
-   ]
+   ],
+   "bewaard": "2027-01-01T21:00+01:00"
   },
   {
    "id": "48b7e485f4",
@@ -1091,8 +1047,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -1112,8 +1067,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -1175,8 +1129,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -1198,7 +1151,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "nos"
    ]
   },
@@ -1245,8 +1197,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -1268,7 +1219,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -1315,7 +1265,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "viaplay"
    ]
   },
@@ -1360,7 +1309,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "nos"
    ]
   },
@@ -1381,8 +1329,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -1424,8 +1371,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -1447,7 +1393,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "viaplay"
    ]
   },
@@ -1490,7 +1435,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -1558,7 +1502,8 @@
    "afwijking": "alleen in tvgids.nl",
    "bronnen": [
     "tvgids"
-   ]
+   ],
+   "bewaard": "2027-01-01T21:00+01:00"
   },
   {
    "id": "1efbd06602",
@@ -1598,7 +1543,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "ziggosport"
    ]
   },
@@ -1643,16 +1587,15 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "viaplay"
    ]
   },
   {
-   "id": "d1a6cfc065",
+   "id": "f4a6046ca2",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 20: Finale",
+   "titel": "",
    "start": "2027-01-03T20:45+01:00",
    "eind": "2027-01-03T23:30+01:00",
    "tijd_volgt": false,
@@ -1664,8 +1607,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids"
+    "ziggogo"
    ]
   },
   {
@@ -1708,7 +1650,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
     "nhl"
    ],
    "aftrap": "2027-01-03T21:00+01:00"
@@ -6550,7 +6491,7 @@
    "uitzendingen": [
     "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065"
+    "f4a6046ca2"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6572,7 +6513,6 @@
     "3641ea9fbb",
     "e1cf79a370",
     "b99a1470a3",
-    "30cd3c87a0",
     "8a7b183aaa",
     "d1849cc7b4"
    ],
