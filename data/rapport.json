@@ -1,35 +1,35 @@
 {
- "run": "2027-01-01T09:24+01:00",
+ "run": "2027-01-01T10:21+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "premierleague": {
    "ok": true,
    "items": 60
   },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "nos": {
    "ok": true,
-   "items": 41
+   "items": 40
   },
   "uefa": {
    "ok": true,
    "items": 0
   },
-  "wta": {
-   "ok": true,
-   "items": 35
-  },
   "nhl": {
    "ok": true,
    "items": 156
   },
-  "f1": {
+  "wta": {
+   "ok": true,
+   "items": 35
+  },
+  "padel-kalender": {
    "ok": true,
    "items": 24
   },
-  "padel-kalender": {
+  "f1": {
    "ok": true,
    "items": 24
   },
@@ -43,7 +43,7 @@
   },
   "viaplay": {
    "ok": true,
-   "items": 46
+   "items": 48
   },
   "ziggosport": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9033
+   "items": 9034
   },
   "tvgids": {
    "ok": true,
@@ -110,7 +110,7 @@
   "alleen op ziggosport.nl: 15-01 05:30 Ziggo Sport 5 WTA: Adelaide International",
   "alleen op ziggosport.nl: 15-01 04:30 Ziggo Sport 6 European Tour: Team Cup Day 1"
  ],
- "uitzendingen": 309,
+ "uitzendingen": 310,
  "onzeker": 8,
  "conflicten": 6,
  "toernooien": 76,
