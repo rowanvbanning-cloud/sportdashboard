@@ -1,18 +1,6 @@
 {
- "run": "2027-01-01T00:41+01:00",
+ "run": "2027-01-01T01:39+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
-  "premierleague": {
-   "ok": true,
-   "items": 60
-  },
-  "nhl": {
-   "ok": true,
-   "items": 156
-  },
   "nos": {
    "ok": true,
    "items": 41
@@ -20,6 +8,18 @@
   "uefa": {
    "ok": true,
    "items": 0
+  },
+  "premierleague": {
+   "ok": true,
+   "items": 60
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
+  "nhl": {
+   "ok": true,
+   "items": 156
   },
   "wta": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9032
+   "items": 9028
   },
   "tvgids": {
    "ok": true,
@@ -111,8 +111,8 @@
   "alleen op ziggosport.nl: 15-01 04:30 Ziggo Sport 6 European Tour: Team Cup Day 1"
  ],
  "uitzendingen": 311,
- "onzeker": 7,
- "conflicten": 5,
+ "onzeker": 8,
+ "conflicten": 6,
  "toernooien": 76,
  "ongeldig": []
 }

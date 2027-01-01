@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2027-01-01T00:41+01:00",
+ "bijgewerkt": "2027-01-01T01:39+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-01T00:41+01:00",
-  "premierleague": "2027-01-01T00:41+01:00",
-  "wta": "2027-01-01T00:41+01:00",
-  "nos": "2027-01-01T00:41+01:00",
-  "uefa": "2027-01-01T00:41+01:00",
-  "nhl": "2027-01-01T00:41+01:00",
-  "eredivisie": "2027-01-01T00:41+01:00",
-  "umb": "2027-01-01T00:41+01:00",
-  "f1": "2027-01-01T00:41+01:00",
-  "padel-kalender": "2027-01-01T00:41+01:00",
-  "wnt": "2027-01-01T00:41+01:00",
-  "viaplay": "2027-01-01T00:41+01:00",
-  "ziggosport": "2027-01-01T00:41+01:00",
-  "ziggogo": "2027-01-01T00:41+01:00",
-  "padel-schema": "2027-01-01T00:41+01:00"
+  "tvgids": "2027-01-01T01:39+01:00",
+  "premierleague": "2027-01-01T01:39+01:00",
+  "wta": "2027-01-01T01:39+01:00",
+  "nos": "2027-01-01T01:39+01:00",
+  "uefa": "2027-01-01T01:39+01:00",
+  "nhl": "2027-01-01T01:39+01:00",
+  "eredivisie": "2027-01-01T01:39+01:00",
+  "umb": "2027-01-01T01:39+01:00",
+  "f1": "2027-01-01T01:39+01:00",
+  "padel-kalender": "2027-01-01T01:39+01:00",
+  "wnt": "2027-01-01T01:39+01:00",
+  "viaplay": "2027-01-01T01:39+01:00",
+  "ziggosport": "2027-01-01T01:39+01:00",
+  "ziggogo": "2027-01-01T01:39+01:00",
+  "padel-schema": "2027-01-01T01:39+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "efaff54458",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Las Vegas Bowl: Ole Miss - USC",
-   "start": "2026-12-31T21:45+01:00",
-   "eind": "2027-01-01T01:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "251e4151ef",
    "sport": "football",
@@ -1280,7 +1259,7 @@
    "competitie": "2027 Brisbane International Tennis",
    "titel": "Dag 1, Mannen",
    "start": "2027-01-03T05:00+01:00",
-   "eind": "2027-01-03T06:00+01:00",
+   "eind": "2027-01-03T09:05+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 4"
@@ -1491,11 +1470,11 @@
    }
   },
   {
-   "id": "9f3c81a3f6",
+   "id": "f7357d7d93",
    "sport": "wintersport",
    "sub": null,
    "competitie": "IBU Biathlon World Cup",
-   "titel": "Pokljuka: Relay: Vrouwen",
+   "titel": "Pokljuka: Sprint: Vrouwen",
    "start": "2027-01-03T14:00+01:00",
    "eind": "2027-01-03T15:30+01:00",
    "tijd_volgt": false,
@@ -1543,7 +1522,7 @@
    "competitie": "Serie A",
    "titel": "Como - Lecce",
    "start": "2027-01-03T14:55+01:00",
-   "eind": "2027-01-03T17:05+01:00",
+   "eind": "2027-01-03T17:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2"
@@ -1588,7 +1567,7 @@
    "competitie": "Serie A",
    "titel": "Udinese - Atalanta",
    "start": "2027-01-03T14:55+01:00",
-   "eind": "2027-01-03T17:05+01:00",
+   "eind": "2027-01-03T17:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 3"
@@ -1676,7 +1655,7 @@
    "competitie": "FIS Ski Jumping",
    "titel": "Innsbruck: HS128: Mannen",
    "start": "2027-01-03T16:30+01:00",
-   "eind": "2027-01-03T18:45+01:00",
+   "eind": "2027-01-03T20:00+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -1800,6 +1779,26 @@
     "ziggogo",
     "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "ef554578ea",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Biatlon",
+   "titel": "Wereldbeker Pokljuka (m) · Relay",
+   "start": "2027-01-03T18:45+01:00",
+   "eind": "2027-01-03T19:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -1993,6 +1992,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -6738,32 +6738,6 @@
  ],
  "toernooien": [
   {
-   "id": "football-live-college-football-2026-12-31",
-   "sport": "football",
-   "sub": null,
-   "naam": "Live: College Football",
-   "start": "2026-12-31",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "ESPN 4"
-   ],
-   "uitzendingen": [
-    "efaff54458",
-    "251e4151ef",
-    "3641ea9fbb",
-    "e1cf79a370",
-    "b99a1470a3",
-    "30cd3c87a0",
-    "8a7b183aaa",
-    "d1849cc7b4"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "darts-2027-pdc-world-darts-championship-2027-01-01",
    "sport": "darts",
    "sub": null,
@@ -6814,13 +6788,14 @@
     "cba724648e",
     "20d3b8e221",
     "53e0196261",
-    "9f3c81a3f6",
+    "f7357d7d93",
     "a5c89ad3ff",
     "224413d072",
     "fc7fcfbecf",
     "007dbacc3d",
     "7c08f620fc",
     "0110c9238b",
+    "ef554578ea",
     "144dbd42b0"
    ],
    "bron": "gids",
@@ -6849,6 +6824,31 @@
     "0873d0b34b",
     "f5634af792",
     "4393caed5d"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "football-live-college-football-2027-01-01",
+   "sport": "football",
+   "sub": null,
+   "naam": "Live: College Football",
+   "start": "2027-01-01",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "ESPN 4"
+   ],
+   "uitzendingen": [
+    "251e4151ef",
+    "3641ea9fbb",
+    "e1cf79a370",
+    "b99a1470a3",
+    "30cd3c87a0",
+    "8a7b183aaa",
+    "d1849cc7b4"
    ],
    "bron": "gids",
    "niveau": null,
