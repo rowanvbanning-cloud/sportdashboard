@@ -1,35 +1,35 @@
 {
- "run": "2027-01-01T06:29+01:00",
+ "run": "2027-01-01T07:27+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
    "items": 306
   },
-  "nos": {
-   "ok": true,
-   "items": 41
-  },
   "premierleague": {
    "ok": true,
    "items": 60
+  },
+  "nos": {
+   "ok": true,
+   "items": 41
   },
   "nhl": {
    "ok": true,
    "items": 156
   },
-  "wta": {
-   "ok": true,
-   "items": 35
-  },
   "uefa": {
    "ok": true,
    "items": 0
   },
-  "padel-kalender": {
+  "wta": {
+   "ok": true,
+   "items": 35
+  },
+  "f1": {
    "ok": true,
    "items": 24
   },
-  "f1": {
+  "padel-kalender": {
    "ok": true,
    "items": 24
   },
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 9032
+   "items": 9033
   },
   "tvgids": {
    "ok": true,
