@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01T08:25+01:00",
+ "run": "2027-01-01T09:24+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -13,10 +13,6 @@
    "ok": true,
    "items": 41
   },
-  "nhl": {
-   "ok": true,
-   "items": 156
-  },
   "uefa": {
    "ok": true,
    "items": 0
@@ -25,11 +21,15 @@
    "ok": true,
    "items": 35
   },
-  "padel-kalender": {
+  "nhl": {
+   "ok": true,
+   "items": 156
+  },
+  "f1": {
    "ok": true,
    "items": 24
   },
-  "f1": {
+  "padel-kalender": {
    "ok": true,
    "items": 24
   },
