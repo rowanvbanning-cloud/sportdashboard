@@ -1,67 +1,25 @@
 {
- "bijgewerkt": "2027-01-01T04:33+01:00",
+ "bijgewerkt": "2027-01-01T05:31+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-01T04:33+01:00",
-  "premierleague": "2027-01-01T04:33+01:00",
-  "wta": "2027-01-01T04:33+01:00",
-  "nos": "2027-01-01T04:33+01:00",
-  "uefa": "2027-01-01T04:33+01:00",
-  "nhl": "2027-01-01T04:33+01:00",
-  "eredivisie": "2027-01-01T04:33+01:00",
-  "umb": "2027-01-01T04:33+01:00",
-  "f1": "2027-01-01T04:33+01:00",
-  "padel-kalender": "2027-01-01T04:33+01:00",
-  "wnt": "2027-01-01T04:33+01:00",
-  "viaplay": "2027-01-01T04:33+01:00",
-  "ziggosport": "2027-01-01T04:33+01:00",
-  "ziggogo": "2027-01-01T04:33+01:00",
-  "padel-schema": "2027-01-01T04:33+01:00"
+  "tvgids": "2027-01-01T05:31+01:00",
+  "premierleague": "2027-01-01T05:31+01:00",
+  "wta": "2027-01-01T05:31+01:00",
+  "nos": "2027-01-01T05:31+01:00",
+  "uefa": "2027-01-01T05:31+01:00",
+  "nhl": "2027-01-01T05:31+01:00",
+  "eredivisie": "2027-01-01T05:31+01:00",
+  "umb": "2027-01-01T05:31+01:00",
+  "f1": "2027-01-01T05:31+01:00",
+  "padel-kalender": "2027-01-01T05:31+01:00",
+  "wnt": "2027-01-01T05:31+01:00",
+  "viaplay": "2027-01-01T05:31+01:00",
+  "ziggosport": "2027-01-01T05:31+01:00",
+  "ziggogo": "2027-01-01T05:31+01:00",
+  "padel-schema": "2027-01-01T05:31+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "251e4151ef",
-   "sport": "football",
-   "sub": null,
-   "competitie": "Live: College Football",
-   "titel": "Texas Bowl: Missouri - Baylor",
-   "start": "2027-01-01T01:30+01:00",
-   "eind": "2027-01-01T05:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "ede4ab54b2",
-   "sport": "football",
-   "sub": null,
-   "competitie": "NFL",
-   "titel": "Cincinnati Bengals - Baltimore Ravens",
-   "start": "2027-01-01T02:15+01:00",
-   "eind": "2027-01-01T05:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "7b4e6467de",
    "sport": "wintersport",
@@ -6842,38 +6800,12 @@
     "ESPN 4"
    ],
    "uitzendingen": [
-    "251e4151ef",
     "3641ea9fbb",
     "e1cf79a370",
     "b99a1470a3",
     "30cd3c87a0",
     "8a7b183aaa",
     "d1849cc7b4"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
-   "id": "football-nfl-2027-01-01",
-   "sport": "football",
-   "sub": null,
-   "naam": "NFL",
-   "start": "2027-01-01",
-   "eind": "2027-01-05",
-   "plaats": "",
-   "zenders": [
-    "ESPN",
-    "ESPN 3"
-   ],
-   "uitzendingen": [
-    "ede4ab54b2",
-    "e4afff6298",
-    "1efbd06602",
-    "c61ef1237e",
-    "cbdf2ed9bc",
-    "b2f21ff4bd"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6932,6 +6864,30 @@
    "niveau": null,
    "lopend": false,
    "eind_onbekend": true
+  },
+  {
+   "id": "football-nfl-2027-01-02",
+   "sport": "football",
+   "sub": null,
+   "naam": "NFL",
+   "start": "2027-01-02",
+   "eind": "2027-01-05",
+   "plaats": "",
+   "zenders": [
+    "ESPN",
+    "ESPN 3"
+   ],
+   "uitzendingen": [
+    "e4afff6298",
+    "1efbd06602",
+    "c61ef1237e",
+    "cbdf2ed9bc",
+    "b2f21ff4bd"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
   },
   {
    "id": "ijshockey-nhl-2027-01-02",
