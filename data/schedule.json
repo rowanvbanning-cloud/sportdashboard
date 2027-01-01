@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2027-01-01T16:10+01:00",
+ "bijgewerkt": "2027-01-01T17:08+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-01T15:12+01:00",
-  "premierleague": "2027-01-01T16:10+01:00",
-  "wta": "2027-01-01T16:10+01:00",
-  "nos": "2027-01-01T16:10+01:00",
-  "uefa": "2027-01-01T16:10+01:00",
-  "nhl": "2027-01-01T16:10+01:00",
-  "eredivisie": "2027-01-01T16:10+01:00",
-  "umb": "2027-01-01T16:10+01:00",
-  "f1": "2027-01-01T16:10+01:00",
-  "padel-kalender": "2027-01-01T16:10+01:00",
-  "wnt": "2027-01-01T16:10+01:00",
-  "viaplay": "2027-01-01T16:10+01:00",
-  "ziggosport": "2027-01-01T16:10+01:00",
-  "ziggogo": "2027-01-01T16:10+01:00",
-  "padel-schema": "2027-01-01T16:10+01:00"
+  "tvgids": "2027-01-01T17:08+01:00",
+  "premierleague": "2027-01-01T17:08+01:00",
+  "wta": "2027-01-01T17:08+01:00",
+  "nos": "2027-01-01T17:08+01:00",
+  "uefa": "2027-01-01T17:08+01:00",
+  "nhl": "2027-01-01T17:08+01:00",
+  "eredivisie": "2027-01-01T17:08+01:00",
+  "umb": "2027-01-01T17:08+01:00",
+  "f1": "2027-01-01T17:08+01:00",
+  "padel-kalender": "2027-01-01T17:08+01:00",
+  "wnt": "2027-01-01T17:08+01:00",
+  "viaplay": "2027-01-01T17:08+01:00",
+  "ziggosport": "2027-01-01T17:08+01:00",
+  "ziggogo": "2027-01-01T17:08+01:00",
+  "padel-schema": "2027-01-01T17:08+01:00"
  },
  "uitzendingen": [
   {
@@ -3757,6 +3757,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3770,8 +3771,7 @@
    "eind": "2027-01-08T13:10+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Ziggo Sport 3",
-    "Ziggo Sport 4"
+    "Ziggo Sport 3"
    ],
    "soort": "live",
    "gratis": false,
@@ -3779,6 +3779,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3800,6 +3801,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -3928,6 +3930,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "eredivisie"
    ],
    "aftrap": "2027-01-08T20:00+01:00"
@@ -4054,7 +4057,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4097,6 +4101,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4117,7 +4122,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4138,6 +4144,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4174,6 +4181,26 @@
    "tijd_volgt": false,
    "zenders": [
     "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
+   "id": "1d3fe73d2d",
+   "sport": "tennis",
+   "sub": "atp",
+   "competitie": "Tennis ATP 250",
+   "titel": "Brisbane International",
+   "start": "2027-01-09T05:30+01:00",
+   "eind": "2027-01-09T07:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
    ],
    "soort": "live",
    "gratis": false,
@@ -6894,7 +6921,8 @@
    "plaats": "",
    "zenders": [
     "Ziggo Sport",
-    "Ziggo Sport 4"
+    "Ziggo Sport 4",
+    "Ziggo Sport 3"
    ],
    "uitzendingen": [
     "8b5de6c4d0",
@@ -6921,8 +6949,9 @@
     "b493e22399",
     "f89df5145a",
     "24fbf64e1b",
-    "6454719a41",
-    "383d4e33fd"
+    "383d4e33fd",
+    "1d3fe73d2d",
+    "6454719a41"
    ],
    "bron": "gids",
    "niveau": null,
