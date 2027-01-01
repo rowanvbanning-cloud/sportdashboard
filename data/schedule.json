@@ -1,44 +1,42 @@
 {
- "bijgewerkt": "2027-01-01T23:54+01:00",
+ "bijgewerkt": "2027-01-02T00:52+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-01T23:54+01:00",
-  "premierleague": "2027-01-01T23:54+01:00",
-  "wta": "2027-01-01T23:54+01:00",
-  "nos": "2027-01-01T23:54+01:00",
-  "uefa": "2027-01-01T23:54+01:00",
-  "nhl": "2027-01-01T23:54+01:00",
-  "eredivisie": "2027-01-01T23:54+01:00",
-  "umb": "2027-01-01T23:54+01:00",
-  "f1": "2027-01-01T23:54+01:00",
-  "padel-kalender": "2027-01-01T23:54+01:00",
-  "wnt": "2027-01-01T23:54+01:00",
-  "viaplay": "2027-01-01T23:54+01:00",
-  "ziggosport": "2027-01-01T23:54+01:00",
-  "ziggogo": "2027-01-01T23:54+01:00",
-  "padel-schema": "2027-01-01T23:54+01:00"
+  "tvgids": "2027-01-02T00:52+01:00",
+  "premierleague": "2027-01-02T00:52+01:00",
+  "wta": "2027-01-02T00:52+01:00",
+  "nos": "2027-01-02T00:52+01:00",
+  "uefa": "2027-01-02T00:52+01:00",
+  "nhl": "2027-01-02T00:52+01:00",
+  "eredivisie": "2027-01-02T00:52+01:00",
+  "umb": "2027-01-02T00:52+01:00",
+  "f1": "2027-01-02T00:52+01:00",
+  "padel-kalender": "2027-01-02T00:52+01:00",
+  "wnt": "2027-01-02T00:52+01:00",
+  "viaplay": "2027-01-02T00:52+01:00",
+  "ziggosport": "2027-01-02T00:52+01:00",
+  "ziggogo": "2027-01-02T00:52+01:00",
+  "padel-schema": "2027-01-02T00:52+01:00"
  },
  "uitzendingen": [
   {
-   "id": "434f771ee3",
+   "id": "6aba69e49f",
    "sport": "darts",
    "sub": null,
-   "competitie": "2027 PDC World Darts Championship",
-   "titel": "Dag 18: Kwartfinales",
-   "start": "2027-01-01T20:00+01:00",
-   "eind": "2027-01-02T00:00+01:00",
+   "competitie": "WK darts",
+   "titel": "",
+   "start": "2027-01-01T19:55+01:00",
+   "eind": "2027-01-02T01:30+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay"
    ],
    "soort": "live",
    "gratis": false,
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo",
-    "tvgids",
     "viaplay"
    ],
    "partijen": [
@@ -4049,6 +4047,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4071,6 +4070,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ],
    "vanaf": {
@@ -4094,7 +4094,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4115,6 +4116,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4137,6 +4139,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -4161,6 +4164,26 @@
    ]
   },
   {
+   "id": "5939c48df8",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Alpineskiën",
+   "titel": "Wereldbeker Adelboden",
+   "start": "2027-01-09T10:15+01:00",
+   "eind": "2027-01-09T11:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "dcfdbf6638",
    "sport": "wintersport",
    "sub": null,
@@ -4181,6 +4204,26 @@
    ]
   },
   {
+   "id": "6559b71bc2",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Alpineskiën",
+   "titel": "Wereldbeker Val di Fassa",
+   "start": "2027-01-09T11:30+01:00",
+   "eind": "2027-01-09T13:15+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "1a751a786f",
    "sport": "wintersport",
    "sub": null,
@@ -4197,7 +4240,28 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "12f7592b23",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Alpineskiën",
+   "titel": "Wereldbeker Adelboden",
+   "start": "2027-01-09T13:15+01:00",
+   "eind": "2027-01-09T14:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -4217,7 +4281,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4238,6 +4303,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4258,7 +4324,28 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
+   "id": "f037ecc375",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Biatlon",
+   "titel": "Wereldbeker Ruhpolding (m) · Sprint",
+   "start": "2027-01-09T14:30+01:00",
+   "eind": "2027-01-09T15:50+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -4278,7 +4365,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -4300,6 +4388,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ],
    "vanaf": {
@@ -4347,6 +4436,26 @@
    ]
   },
   {
+   "id": "c937e93ffa",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Wereldbeker Tour de Ski Val di Fiemme",
+   "titel": "Sprint Vrije Stijl",
+   "start": "2027-01-09T15:50+01:00",
+   "eind": "2027-01-09T17:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "e70e49a22b",
    "sport": "voetbal",
    "sub": null,
@@ -4364,7 +4473,28 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "b7fdcb3487",
+   "sport": "overig",
+   "sub": null,
+   "competitie": "Keuken Kampioen Divisie",
+   "titel": "FC Emmen - RKC",
+   "start": "2027-01-09T16:20+01:00",
+   "eind": "2027-01-09T18:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -4388,6 +4518,28 @@
    ]
   },
   {
+   "id": "2e778c9077",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Eredivisie",
+   "titel": "Sparta - Excelsior · Sparta - Excelsior",
+   "start": "2027-01-09T16:30+01:00",
+   "eind": "2027-01-09T18:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids",
+    "eredivisie"
+   ],
+   "aftrap": "2027-01-09T16:30+01:00"
+  },
+  {
    "id": "6b62aab79f",
    "sport": "biljart",
    "sub": "pool",
@@ -4408,6 +4560,46 @@
    ]
   },
   {
+   "id": "e8a0a03743",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Alpineskiën",
+   "titel": "Wereldbeker Adelboden",
+   "start": "2027-01-09T17:00+01:00",
+   "eind": "2027-01-09T17:35+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
+   "id": "9b1db2074b",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Snowboarden",
+   "titel": "Wereldbeker Kreischberg",
+   "start": "2027-01-09T17:35+01:00",
+   "eind": "2027-01-09T19:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
    "id": "181a157516",
    "sport": "voetbal",
    "sub": null,
@@ -4425,6 +4617,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4446,6 +4639,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4467,6 +4661,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nhl"
    ],
    "aftrap": "2027-01-09T18:00+01:00"
@@ -4489,6 +4684,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4510,9 +4706,30 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "eredivisie"
    ],
    "aftrap": "2027-01-09T18:45+01:00"
+  },
+  {
+   "id": "dc3440cc5f",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Wereldbeker Tour de Ski Val di Fiemme",
+   "titel": "Sprint Vrije Stijl",
+   "start": "2027-01-09T19:25+01:00",
+   "eind": "2027-01-09T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
   },
   {
    "id": "b1b44db07a",
@@ -4532,6 +4749,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "eredivisie"
    ],
    "aftrap": "2027-01-09T20:00+01:00"
@@ -4554,6 +4772,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -4576,7 +4795,90 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "bbd6c221ac",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Eredivisie",
+   "titel": "AZ - sc Heerenveen · AZ - sc Heerenveen",
+   "start": "2027-01-09T21:00+01:00",
+   "eind": "2027-01-09T22:55+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids",
+    "eredivisie"
+   ],
+   "aftrap": "2027-01-09T21:00+01:00"
+  },
+  {
+   "id": "d4d16aa936",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Alpineskiën",
+   "titel": "Wereldbeker Adelboden",
+   "start": "2027-01-10T00:30+01:00",
+   "eind": "2027-01-10T01:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
+   "id": "c0e7c1b244",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Biatlon",
+   "titel": "Wereldbeker Ruhpolding (m) · Sprint",
+   "start": "2027-01-10T03:00+01:00",
+   "eind": "2027-01-10T04:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
+   ]
+  },
+  {
+   "id": "7008f8c68c",
+   "sport": "wintersport",
+   "sub": null,
+   "competitie": "Snowboarden",
+   "titel": "Wereldbeker Kreischberg",
+   "start": "2027-01-10T04:00+01:00",
+   "eind": "2027-01-10T05:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "onzeker",
+   "afwijking": "alleen in tvgids.nl",
+   "bronnen": [
+    "tvgids"
    ]
   },
   {
@@ -4597,6 +4899,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -6467,6 +6770,364 @@
    "bronnen": [
     "ziggogo"
    ]
+  },
+  {
+   "id": "30712c16c0",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Halve Finales, Mannen",
+   "start": "2027-01-15T01:00+01:00",
+   "eind": "2027-01-15T03:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "14c523f7aa",
+   "sport": "football",
+   "sub": null,
+   "competitie": "CFP Semifinal at the Capital One Orange Bowl",
+   "titel": "Halve Finale",
+   "start": "2027-01-15T01:30+01:00",
+   "eind": "2027-01-15T04:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "151d5f2a00",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Halve Finales, Vrouwen",
+   "start": "2027-01-15T01:30+01:00",
+   "eind": "2027-01-15T03:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "d0e4cf688b",
+   "sport": "ijshockey",
+   "sub": null,
+   "competitie": "NHL",
+   "titel": "Minnesota Wild - Florida Panthers",
+   "start": "2027-01-15T03:00+01:00",
+   "eind": "2027-01-15T05:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "ESPN 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "nhl"
+   ],
+   "aftrap": "2027-01-15T03:30+01:00"
+  },
+  {
+   "id": "aa1668c778",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Halve Finales, Mannen",
+   "start": "2027-01-15T03:30+01:00",
+   "eind": "2027-01-15T06:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 3"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "67466fb625",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Halve Finales, Mannen",
+   "start": "2027-01-15T03:30+01:00",
+   "eind": "2027-01-15T05:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "a28a84e688",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "DP World Tour Golf",
+   "titel": "Team Cup 2027: Dag 1",
+   "start": "2027-01-15T04:30+01:00",
+   "eind": "2027-01-15T14:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 6"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "520de9bd23",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Live Tennis: WTA Hobart International 2027",
+   "titel": "Halve Finales, Vrouwen",
+   "start": "2027-01-15T05:00+01:00",
+   "eind": "2027-01-15T09:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "351cebe365",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Halve Finales, Vrouwen",
+   "start": "2027-01-15T05:30+01:00",
+   "eind": "2027-01-15T07:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 5"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "840392b451",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "Tennis: Adelaide International 2027",
+   "titel": "Halve Finales, Mannen",
+   "start": "2027-01-15T09:00+01:00",
+   "eind": "2027-01-15T11:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "81fc64f868",
+   "sport": "tennis",
+   "sub": null,
+   "competitie": "2027 ASB Classic Tennis",
+   "titel": "Halve Finales, Mannen",
+   "start": "2027-01-15T11:00+01:00",
+   "eind": "2027-01-15T13:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 4"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "2ad41f802c",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "PDC European Tour",
+   "titel": "",
+   "start": "2027-01-15T13:00+01:00",
+   "eind": "2027-01-15T17:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "b040d9f3a5",
+   "sport": "golf",
+   "sub": null,
+   "competitie": "DP World Tour Golf",
+   "titel": "Team Cup 2027: Dag 1",
+   "start": "2027-01-15T13:00+01:00",
+   "eind": "2027-01-15T14:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "88f9d5d5a4",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Parma - Internazionale",
+   "start": "2027-01-15T18:25+01:00",
+   "eind": "2027-01-15T20:30+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "6b5c8a29c6",
+   "sport": "darts",
+   "sub": null,
+   "competitie": "PDC European Tour",
+   "titel": "",
+   "start": "2027-01-15T18:45+01:00",
+   "eind": "2027-01-15T23:00+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo"
+   ]
+  },
+  {
+   "id": "1bc31e419d",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Serie A",
+   "titel": "Atalanta - AS Roma",
+   "start": "2027-01-15T20:40+01:00",
+   "eind": "2027-01-15T22:45+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
+  },
+  {
+   "id": "3a4a1b7df6",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Spanish Primera Division Soccer",
+   "titel": "Levante UD - Espanyol",
+   "start": "2027-01-15T20:55+01:00",
+   "eind": "2027-01-15T23:05+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Ziggo Sport 2"
+   ],
+   "soort": "live",
+   "gratis": false,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "ziggosport"
+   ]
   }
  ],
  "toernooien": [
@@ -6479,12 +7140,13 @@
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "Viaplay TV+"
+    "Viaplay TV+",
+    "Viaplay"
    ],
    "uitzendingen": [
-    "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065"
+    "d1a6cfc065",
+    "6aba69e49f"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6562,11 +7224,15 @@
     "007dbacc3d",
     "7c08f620fc",
     "0110c9238b",
+    "f037ecc375",
+    "c0e7c1b244",
+    "c937e93ffa",
+    "dc3440cc5f",
     "144dbd42b0"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6592,7 +7258,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6630,8 +7296,8 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
-   "eind_onbekend": true
+   "lopend": true,
+   "eind_onbekend": false
   },
   {
    "id": "football-nfl-2027-01-02",
@@ -6654,7 +7320,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6663,7 +7329,7 @@
    "sub": null,
    "naam": "NHL",
    "start": "2027-01-02",
-   "eind": "2027-01-14",
+   "eind": "2027-01-15",
    "plaats": "",
    "zenders": [
     "ESPN 2",
@@ -6677,11 +7343,12 @@
     "ba59dfb3af",
     "9b0e4bd27a",
     "106d234cd4",
-    "d609bea2be"
+    "d609bea2be",
+    "d0e4cf688b"
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": true
   },
   {
@@ -6702,7 +7369,7 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
@@ -6725,35 +7392,23 @@
    ],
    "bron": "gids",
    "niveau": null,
-   "lopend": false,
+   "lopend": true,
    "eind_onbekend": false
   },
   {
-   "id": "tennis-2027-bank-of-hong-kong-tennis-open-2027-01-03",
+   "id": "tennis-2027-asb-classic-tennis-2027-01-03",
    "sport": "tennis",
    "sub": null,
-   "naam": "2027 Bank of Hong Kong Tennis Open",
+   "naam": "2027 ASB Classic Tennis",
    "start": "2027-01-03",
-   "eind": "2027-01-14",
+   "eind": "2027-01-15",
    "plaats": "",
    "zenders": [
-    "Ziggo Sport",
     "Ziggo Sport 4",
+    "Ziggo Sport",
     "Ziggo Sport 3"
    ],
    "uitzendingen": [
-    "8b5de6c4d0",
-    "55972aa4dc",
-    "fc971dd13a",
-    "53bc5ada58",
-    "70d03663af",
-    "7d1e59cbb5",
-    "8da7af5bd9",
-    "cce54c6231",
-    "a353c7a583",
-    "cbc53538e1",
-    "1a15bb7118",
-    "c4d8a51c5f",
     "7b1d66db64",
     "e2bb43aa2b",
     "b4bd4776d5",
@@ -6766,6 +7421,21 @@
     "b493e22399",
     "f89df5145a",
     "24fbf64e1b",
+    "30712c16c0",
+    "67466fb625",
+    "81fc64f868",
+    "8b5de6c4d0",
+    "55972aa4dc",
+    "fc971dd13a",
+    "53bc5ada58",
+    "70d03663af",
+    "7d1e59cbb5",
+    "8da7af5bd9",
+    "cce54c6231",
+    "a353c7a583",
+    "cbc53538e1",
+    "1a15bb7118",
+    "c4d8a51c5f",
     "383d4e33fd",
     "1d3fe73d2d",
     "6454719a41"
@@ -6842,7 +7512,12 @@
     "293cccc63f",
     "ad860b5ab9",
     "e0c1937b15",
-    "7a33fa4423"
+    "7a33fa4423",
+    "5939c48df8",
+    "6559b71bc2",
+    "12f7592b23",
+    "e8a0a03743",
+    "d4d16aa936"
    ],
    "bron": "gids",
    "niveau": null,
@@ -7033,6 +7708,45 @@
    "eind_onbekend": false
   },
   {
+   "id": "overig-keuken-kampioen-divisie-2027-01-09",
+   "sport": "overig",
+   "sub": null,
+   "naam": "Keuken Kampioen Divisie",
+   "start": "2027-01-09",
+   "eind": "2027-01-09",
+   "plaats": "",
+   "zenders": [
+    "ESPN"
+   ],
+   "uitzendingen": [
+    "b7fdcb3487"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-snowboarden-2027-01-09",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "Snowboarden",
+   "start": "2027-01-09",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "uitzendingen": [
+    "9b1db2074b",
+    "7008f8c68c"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "tennis-adelaide-international-2027-01-11",
    "sport": "tennis",
    "sub": "wta",
@@ -7066,7 +7780,12 @@
     "cd79b2c8b2",
     "c4d47e1b80",
     "8340c21125",
-    "09c0839ac2"
+    "09c0839ac2",
+    "151d5f2a00",
+    "aa1668c778",
+    "520de9bd23",
+    "351cebe365",
+    "840392b451"
    ],
    "bron": "wta",
    "niveau": "WTA 500",
@@ -7138,6 +7857,66 @@
    "uitzendingen": [
     "a9a010e426",
     "0d28591b81"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "football-cfp-semifinal-at-the-capital-one-orange-bowl-2027-01-15",
+   "sport": "football",
+   "sub": null,
+   "naam": "CFP Semifinal at the Capital One Orange Bowl",
+   "start": "2027-01-15",
+   "eind": "2027-01-15",
+   "plaats": "",
+   "zenders": [
+    "ESPN"
+   ],
+   "uitzendingen": [
+    "14c523f7aa"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
+  },
+  {
+   "id": "golf-dp-world-tour-golf-2027-01-15",
+   "sport": "golf",
+   "sub": null,
+   "naam": "DP World Tour Golf",
+   "start": "2027-01-15",
+   "eind": "2027-01-15",
+   "plaats": "",
+   "zenders": [
+    "Ziggo Sport",
+    "Ziggo Sport 6"
+   ],
+   "uitzendingen": [
+    "a28a84e688",
+    "b040d9f3a5"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": true
+  },
+  {
+   "id": "darts-pdc-european-tour-2027-01-15",
+   "sport": "darts",
+   "sub": null,
+   "naam": "PDC European Tour",
+   "start": "2027-01-15",
+   "eind": "2027-01-15",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV"
+   ],
+   "uitzendingen": [
+    "2ad41f802c",
+    "6b5c8a29c6"
    ],
    "bron": "gids",
    "niveau": null,
