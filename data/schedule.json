@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2027-01-01T21:58+01:00",
+ "bijgewerkt": "2027-01-01T22:56+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-01T21:00+01:00",
-  "premierleague": "2027-01-01T21:58+01:00",
-  "wta": "2027-01-01T21:58+01:00",
-  "nos": "2027-01-01T21:58+01:00",
-  "uefa": "2027-01-01T21:58+01:00",
-  "nhl": "2027-01-01T21:58+01:00",
-  "eredivisie": "2027-01-01T21:58+01:00",
-  "umb": "2027-01-01T21:58+01:00",
-  "f1": "2027-01-01T21:58+01:00",
-  "padel-kalender": "2027-01-01T21:58+01:00",
-  "wnt": "2027-01-01T21:58+01:00",
-  "viaplay": "2027-01-01T21:58+01:00",
-  "ziggosport": "2027-01-01T21:58+01:00",
-  "ziggogo": "2027-01-01T21:58+01:00",
-  "padel-schema": "2027-01-01T21:58+01:00"
+  "tvgids": "2027-01-01T22:56+01:00",
+  "premierleague": "2027-01-01T22:56+01:00",
+  "wta": "2027-01-01T22:56+01:00",
+  "nos": "2027-01-01T22:56+01:00",
+  "uefa": "2027-01-01T22:56+01:00",
+  "nhl": "2027-01-01T22:56+01:00",
+  "eredivisie": "2027-01-01T22:56+01:00",
+  "umb": "2027-01-01T22:56+01:00",
+  "f1": "2027-01-01T22:56+01:00",
+  "padel-kalender": "2027-01-01T22:56+01:00",
+  "wnt": "2027-01-01T22:56+01:00",
+  "viaplay": "2027-01-01T22:56+01:00",
+  "ziggosport": "2027-01-01T22:56+01:00",
+  "ziggogo": "2027-01-01T22:56+01:00",
+  "padel-schema": "2027-01-01T22:56+01:00"
  },
  "uitzendingen": [
   {
@@ -1005,8 +1005,7 @@
    "afwijking": "alleen in tvgids.nl",
    "bronnen": [
     "tvgids"
-   ],
-   "bewaard": "2027-01-01T21:00+01:00"
+   ]
   },
   {
    "id": "383d4e33fd",
@@ -1027,8 +1026,7 @@
    "bronnen": [
     "tvgids",
     "ziggosport"
-   ],
-   "bewaard": "2027-01-01T21:00+01:00"
+   ]
   },
   {
    "id": "48b7e485f4",
@@ -1047,7 +1045,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1057,7 +1056,7 @@
    "competitie": "IBU Biathlon World Cup",
    "titel": "Pokljuka: Relay: Mannen",
    "start": "2027-01-03T11:20+01:00",
-   "eind": "2027-01-03T12:55+01:00",
+   "eind": "2027-01-03T12:50+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -1067,7 +1066,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1129,7 +1129,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1151,6 +1152,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -1197,7 +1199,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1219,6 +1222,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -1265,6 +1269,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay"
    ]
   },
@@ -1309,6 +1314,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nos"
    ]
   },
@@ -1329,7 +1335,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1361,7 +1368,7 @@
    "competitie": "FIS Ski Jumping",
    "titel": "Innsbruck: HS128: Mannen",
    "start": "2027-01-03T16:30+01:00",
-   "eind": "2027-01-03T20:00+01:00",
+   "eind": "2027-01-03T18:45+01:00",
    "tijd_volgt": false,
    "zenders": [
     "Eurosport 1"
@@ -1371,7 +1378,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1393,6 +1401,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay"
    ]
   },
@@ -1435,6 +1444,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay",
     "premierleague"
    ],
@@ -1485,27 +1495,6 @@
    ]
   },
   {
-   "id": "ef554578ea",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "Biatlon",
-   "titel": "Wereldbeker Pokljuka (m) · Relay",
-   "start": "2027-01-03T18:45+01:00",
-   "eind": "2027-01-03T19:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
-    "tvgids"
-   ],
-   "bewaard": "2027-01-01T21:00+01:00"
-  },
-  {
    "id": "1efbd06602",
    "sport": "football",
    "sub": null,
@@ -1543,6 +1532,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "ziggosport"
    ]
   },
@@ -1587,15 +1577,16 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "viaplay"
    ]
   },
   {
-   "id": "f4a6046ca2",
+   "id": "d1a6cfc065",
    "sport": "darts",
    "sub": null,
    "competitie": "2027 PDC World Darts Championship",
-   "titel": "",
+   "titel": "Dag 20: Finale",
    "start": "2027-01-03T20:45+01:00",
    "eind": "2027-01-03T23:30+01:00",
    "tijd_volgt": false,
@@ -1607,7 +1598,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "ziggogo"
+    "ziggogo",
+    "tvgids"
    ]
   },
   {
@@ -1650,6 +1642,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
+    "tvgids",
     "nhl"
    ],
    "aftrap": "2027-01-03T21:00+01:00"
@@ -6491,7 +6484,7 @@
    "uitzendingen": [
     "434f771ee3",
     "30142d48d9",
-    "f4a6046ca2"
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6569,7 +6562,6 @@
     "007dbacc3d",
     "7c08f620fc",
     "0110c9238b",
-    "ef554578ea",
     "144dbd42b0"
    ],
    "bron": "gids",
