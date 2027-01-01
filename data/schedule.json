@@ -1,69 +1,25 @@
 {
- "bijgewerkt": "2027-01-01T18:06+01:00",
+ "bijgewerkt": "2027-01-01T19:04+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-01T17:08+01:00",
-  "premierleague": "2027-01-01T18:06+01:00",
-  "wta": "2027-01-01T18:06+01:00",
-  "nos": "2027-01-01T18:06+01:00",
-  "uefa": "2027-01-01T18:06+01:00",
-  "nhl": "2027-01-01T18:06+01:00",
-  "eredivisie": "2027-01-01T18:06+01:00",
-  "umb": "2027-01-01T18:06+01:00",
-  "f1": "2027-01-01T18:06+01:00",
-  "padel-kalender": "2027-01-01T18:06+01:00",
-  "wnt": "2027-01-01T18:06+01:00",
-  "viaplay": "2027-01-01T18:06+01:00",
-  "ziggosport": "2027-01-01T18:06+01:00",
-  "ziggogo": "2027-01-01T18:06+01:00",
-  "padel-schema": "2027-01-01T18:06+01:00"
+  "tvgids": "2027-01-01T19:04+01:00",
+  "premierleague": "2027-01-01T19:04+01:00",
+  "wta": "2027-01-01T19:04+01:00",
+  "nos": "2027-01-01T19:04+01:00",
+  "uefa": "2027-01-01T19:04+01:00",
+  "nhl": "2027-01-01T19:04+01:00",
+  "eredivisie": "2027-01-01T19:04+01:00",
+  "umb": "2027-01-01T19:04+01:00",
+  "f1": "2027-01-01T19:04+01:00",
+  "padel-kalender": "2027-01-01T19:04+01:00",
+  "wnt": "2027-01-01T19:04+01:00",
+  "viaplay": "2027-01-01T19:04+01:00",
+  "ziggosport": "2027-01-01T19:04+01:00",
+  "ziggogo": "2027-01-01T19:04+01:00",
+  "padel-schema": "2027-01-01T19:04+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "66be679275",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2027-01-01T13:25+01:00",
-   "eind": "2027-01-01T18:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Alan Soutar – Ryan Joyce",
-    "Gary Anderson – Ross Smith"
-   ]
-  },
-  {
-   "id": "4d2b6f2488",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "League Two",
-   "titel": "Accrington - Shrewsbury",
-   "start": "2027-01-01T15:55+01:00",
-   "eind": "2027-01-01T18:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
   {
    "id": "1d6a69c22d",
    "sport": "wintersport",
@@ -1317,11 +1273,11 @@
    }
   },
   {
-   "id": "f7357d7d93",
+   "id": "9f3c81a3f6",
    "sport": "wintersport",
    "sub": null,
    "competitie": "IBU Biathlon World Cup",
-   "titel": "Pokljuka: Sprint: Vrouwen",
+   "titel": "Pokljuka: Relay: Vrouwen",
    "start": "2027-01-03T14:00+01:00",
    "eind": "2027-01-03T15:30+01:00",
    "tijd_volgt": false,
@@ -6633,14 +6589,12 @@
    "eind": "2027-01-03",
    "plaats": "",
    "zenders": [
-    "Viaplay TV+",
-    "Viaplay"
+    "Viaplay TV+"
    ],
    "uitzendingen": [
     "434f771ee3",
     "30142d48d9",
-    "d1a6cfc065",
-    "66be679275"
+    "d1a6cfc065"
    ],
    "bron": "gids",
    "niveau": null,
@@ -6739,7 +6693,7 @@
     "9da5a0c8d9",
     "3e03ab528b",
     "53e0196261",
-    "f7357d7d93",
+    "9f3c81a3f6",
     "a5c89ad3ff",
     "224413d072",
     "fc7fcfbecf",
