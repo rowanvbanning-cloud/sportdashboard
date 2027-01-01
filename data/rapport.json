@@ -1,13 +1,13 @@
 {
- "run": "2027-01-01T22:56+01:00",
+ "run": "2027-01-01T23:54+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "nos": {
    "ok": true,
    "items": 39
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
   },
   "premierleague": {
    "ok": true,
@@ -25,6 +25,10 @@
    "ok": true,
    "items": 35
   },
+  "padel-kalender": {
+   "ok": true,
+   "items": 24
+  },
   "f1": {
    "ok": true,
    "items": 24
@@ -36,10 +40,6 @@
   "wnt": {
    "ok": true,
    "items": 44
-  },
-  "padel-kalender": {
-   "ok": true,
-   "items": 24
   },
   "viaplay": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5047
+   "items": 5046
   },
   "padel-schema": {
    "ok": true,
