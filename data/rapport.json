@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01T07:27+01:00",
+ "run": "2027-01-01T08:25+01:00",
  "bronnen": {
   "eredivisie": {
    "ok": true,
@@ -25,11 +25,11 @@
    "ok": true,
    "items": 35
   },
-  "f1": {
+  "padel-kalender": {
    "ok": true,
    "items": 24
   },
-  "padel-kalender": {
+  "f1": {
    "ok": true,
    "items": 24
   },
