@@ -1,114 +1,25 @@
 {
- "bijgewerkt": "2027-01-02T14:25+01:00",
+ "bijgewerkt": "2027-01-02T15:23+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [
-  "premierleague",
-  "wta"
- ],
+ "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2027-01-02T13:27+01:00",
-  "wta": "2027-01-02T13:27+01:00",
-  "tvgids": "2027-01-02T14:25+01:00",
-  "nos": "2027-01-02T14:25+01:00",
-  "uefa": "2027-01-02T14:25+01:00",
-  "nhl": "2027-01-02T14:25+01:00",
-  "eredivisie": "2027-01-02T14:25+01:00",
-  "umb": "2027-01-02T14:25+01:00",
-  "f1": "2027-01-02T14:25+01:00",
-  "padel-kalender": "2027-01-02T14:25+01:00",
-  "wnt": "2027-01-02T14:25+01:00",
-  "viaplay": "2027-01-02T14:25+01:00",
-  "ziggosport": "2027-01-02T14:25+01:00",
-  "ziggogo": "2027-01-02T14:25+01:00",
-  "padel-schema": "2027-01-02T14:25+01:00"
+  "premierleague": "2027-01-02T15:23+01:00",
+  "wta": "2027-01-02T15:23+01:00",
+  "tvgids": "2027-01-02T15:23+01:00",
+  "nos": "2027-01-02T15:23+01:00",
+  "uefa": "2027-01-02T15:23+01:00",
+  "nhl": "2027-01-02T15:23+01:00",
+  "eredivisie": "2027-01-02T15:23+01:00",
+  "umb": "2027-01-02T15:23+01:00",
+  "f1": "2027-01-02T15:23+01:00",
+  "padel-kalender": "2027-01-02T15:23+01:00",
+  "wnt": "2027-01-02T15:23+01:00",
+  "viaplay": "2027-01-02T15:23+01:00",
+  "ziggosport": "2027-01-02T15:23+01:00",
+  "ziggogo": "2027-01-02T15:23+01:00",
+  "padel-schema": "2027-01-02T15:23+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "01a30b8e75",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "Cagliari - Genoa",
-   "start": "2027-01-02T12:25+01:00",
-   "eind": "2027-01-02T14:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
-   ]
-  },
-  {
-   "id": "be9350dffd",
-   "sport": "shorttrack",
-   "sub": null,
-   "competitie": "NOS Sport",
-   "titel": "NK Shorttrack",
-   "start": "2027-01-02T12:30+01:00",
-   "eind": "2027-01-02T14:35+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "NPO 3",
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "nos"
-   ]
-  },
-  {
-   "id": "4c6485024d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brighton - Manchester United",
-   "start": "2027-01-02T13:30+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "zender nog onbekend",
-   "bronnen": [
-    "premierleague"
-   ],
-   "aftrap": "2027-01-02T13:30+01:00",
-   "bewaard": "2027-01-02T13:27+01:00"
-  },
-  {
-   "id": "18e13112a2",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "IBU Biathlon World Cup",
-   "titel": "Pokljuka: Relay: Vrouwen",
-   "start": "2027-01-02T13:35+01:00",
-   "eind": "2027-01-02T15:02+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "tvgids.nl: 14:00",
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "6d101696b7",
    "sport": "voetbal",
@@ -206,11 +117,11 @@
    }
   },
   {
-   "id": "9934f0165d",
+   "id": "58b4e83fb4",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich",
+   "titel": "Arsenal - Ipswich Town",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -222,7 +133,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -243,16 +155,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
   {
-   "id": "c1a9b2587e",
+   "id": "f2f928ad7d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull",
+   "titel": "Sunderland - Hull City",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -264,7 +177,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -288,7 +202,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -312,7 +227,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -336,6 +252,26 @@
     "ziggogo",
     "tvgids",
     "ziggosport"
+   ]
+  },
+  {
+   "id": "5919ad89c5",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "NK marathonschaatsen (m)",
+   "titel": "",
+   "start": "2027-01-02T16:15+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
    ]
   },
   {
@@ -464,7 +400,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T18:30+01:00"
   },
@@ -1094,7 +1031,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T15:00+01:00"
   },
@@ -1166,11 +1104,11 @@
    ]
   },
   {
-   "id": "9f0c0a30f1",
+   "id": "9aa389a453",
    "sport": "wielrennen",
    "sub": null,
    "competitie": "UCI Cyclo-cross World Cup",
-   "titel": "Zonhoven - Mannen",
+   "titel": "Zonhoven : Mannen",
    "start": "2027-01-03T15:00+01:00",
    "eind": "2027-01-03T16:30+01:00",
    "tijd_volgt": false,
@@ -1315,7 +1253,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T17:30+01:00"
   },
@@ -2139,7 +2078,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2160,16 +2100,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "ff0a4b1fb7",
+   "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Nottingham Forest - Hull",
+   "titel": "Nottingham Forest - Hull City",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
@@ -2181,7 +2122,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2206,7 +2148,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2297,8 +2240,7 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2027-01-05T21:15+01:00",
-   "bewaard": "2027-01-02T13:27+01:00"
+   "aftrap": "2027-01-05T21:15+01:00"
   },
   {
    "id": "938fb8d320",
@@ -2712,28 +2654,6 @@
    ]
   },
   {
-   "id": "de6d130034",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Everton - Aston Villa",
-   "start": "2027-01-06T18:10+01:00",
-   "eind": "2027-01-06T20:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+",
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "f0c08da9ed",
    "sport": "voetbal",
    "sub": null,
@@ -2772,16 +2692,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
   {
-   "id": "a53f9f9096",
+   "id": "a3314f2cd8",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Fulham - Tottenham",
+   "titel": "Fulham - Tottenham Hotspur",
    "start": "2027-01-06T20:20+01:00",
    "eind": "2027-01-06T23:00+01:00",
    "tijd_volgt": false,
@@ -2793,7 +2714,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -2818,7 +2740,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -2871,11 +2794,11 @@
    }
   },
   {
-   "id": "7a29b979d2",
+   "id": "faffdcc19b",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Leeds - Man City",
+   "titel": "Leeds United - Manchester City",
    "start": "2027-01-06T21:05+01:00",
    "eind": "2027-01-06T23:45+01:00",
    "tijd_volgt": false,
@@ -2887,7 +2810,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T21:15+01:00"
   },
@@ -3216,7 +3140,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-07T21:00+01:00"
   },
@@ -7052,46 +6977,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-fis-cross-country-skiing-world-cup-2027-01-02",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Cross-Country Skiing World Cup",
-   "start": "2027-01-02",
-   "eind": "2027-01-10",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 2",
-    "Eurosport 1"
-   ],
-   "uitzendingen": [
-    "41710f466c",
-    "7098a1cf51",
-    "5d27c1bbf5",
-    "2d20e85c92",
-    "875350c967",
-    "4dd407ad30",
-    "221a7919c9",
-    "5e3c84f18a",
-    "68010c86d2",
-    "18e13112a2",
-    "53e0196261",
-    "9f3c81a3f6",
-    "a5c89ad3ff",
-    "224413d072",
-    "fc7fcfbecf",
-    "007dbacc3d",
-    "f037ecc375",
-    "c0e7c1b244",
-    "c937e93ffa",
-    "dc3440cc5f",
-    "144dbd42b0"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "wintersport-fis-ski-jumping-2027-01-02",
    "sport": "wintersport",
    "sub": null,
@@ -7230,27 +7115,6 @@
    "eind_onbekend": true
   },
   {
-   "id": "shorttrack-nos-sport-2027-01-02",
-   "sport": "shorttrack",
-   "sub": null,
-   "naam": "NOS Sport",
-   "start": "2027-01-02",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "NPO 3",
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "be9350dffd",
-    "c55ba66939"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "schaatsen-speed-skating-2027-01-02",
    "sport": "schaatsen",
    "sub": null,
@@ -7266,6 +7130,7 @@
     "20d6d2926b",
     "a2051afa75",
     "d956abf238",
+    "5919ad89c5",
     "dc85e65deb"
    ],
    "bron": "gids",
@@ -7403,6 +7268,64 @@
    "eind_onbekend": false
   },
   {
+   "id": "wintersport-fis-cross-country-skiing-world-cup-2027-01-03",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Cross-Country Skiing World Cup",
+   "start": "2027-01-03",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 2",
+    "Eurosport 1"
+   ],
+   "uitzendingen": [
+    "41710f466c",
+    "7098a1cf51",
+    "5d27c1bbf5",
+    "2d20e85c92",
+    "875350c967",
+    "4dd407ad30",
+    "221a7919c9",
+    "5e3c84f18a",
+    "68010c86d2",
+    "53e0196261",
+    "9f3c81a3f6",
+    "a5c89ad3ff",
+    "224413d072",
+    "fc7fcfbecf",
+    "007dbacc3d",
+    "f037ecc375",
+    "c0e7c1b244",
+    "c937e93ffa",
+    "dc3440cc5f",
+    "144dbd42b0"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "shorttrack-odido-nk-shorttrack-2027-01-03",
+   "sport": "shorttrack",
+   "sub": null,
+   "naam": "Odido NK shorttrack",
+   "start": "2027-01-03",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "c55ba66939"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
    "id": "golf-tgl-golf-2027-01-03",
    "sport": "golf",
    "sub": null,
@@ -7440,7 +7363,7 @@
    ],
    "uitzendingen": [
     "969585a3da",
-    "9f0c0a30f1"
+    "9aa389a453"
    ],
    "bron": "gids",
    "niveau": null,

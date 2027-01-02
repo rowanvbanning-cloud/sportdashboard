@@ -1,23 +1,35 @@
 {
- "run": "2027-01-02T14:25+01:00",
+ "run": "2027-01-02T15:23+01:00",
  "bronnen": {
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "nos": {
    "ok": true,
-   "items": 40
+   "items": 41
   },
-  "nhl": {
+  "premierleague": {
    "ok": true,
-   "items": 158
+   "items": 60
   },
   "uefa": {
    "ok": true,
    "items": 0
   },
+  "nhl": {
+   "ok": true,
+   "items": 158
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
+  "wta": {
+   "ok": true,
+   "items": 35
+  },
   "padel-kalender": {
+   "ok": true,
+   "items": 24
+  },
+  "f1": {
    "ok": true,
    "items": 24
   },
@@ -25,21 +37,9 @@
    "ok": true,
    "items": 31
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
-  "premierleague": {
-   "ok": false,
-   "fout": "HTTPError: HTTP Error 401: Unauthorized"
-  },
   "wnt": {
    "ok": true,
    "items": 44
-  },
-  "wta": {
-   "ok": false,
-   "fout": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "viaplay": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "tvgids": {
    "ok": true,
-   "items": 5008
+   "items": 5009
   },
   "padel-schema": {
    "ok": true,
@@ -114,8 +114,8 @@
   "alleen op ziggosport.nl: 15-01 07:00 Ziggo Sport 6 European Tour: Team Cup Day 1",
   "alleen op ziggosport.nl: 16-01 04:30 Ziggo Sport 6 European Tour: Team Cup Day 2"
  ],
- "uitzendingen": 325,
- "onzeker": 23,
+ "uitzendingen": 321,
+ "onzeker": 21,
  "conflicten": 10,
  "toernooien": 81,
  "ongeldig": []
