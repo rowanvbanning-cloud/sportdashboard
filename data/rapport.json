@@ -1,5 +1,5 @@
 {
- "run": "2027-01-02T00:52+01:00",
+ "run": "2027-01-02T01:50+01:00",
  "bronnen": {
   "nos": {
    "ok": true,
@@ -9,13 +9,13 @@
    "ok": true,
    "items": 60
   },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "nhl": {
    "ok": true,
    "items": 158
+  },
+  "eredivisie": {
+   "ok": true,
+   "items": 306
   },
   "uefa": {
    "ok": true,
@@ -29,13 +29,13 @@
    "ok": true,
    "items": 24
   },
-  "umb": {
-   "ok": true,
-   "items": 31
-  },
   "f1": {
    "ok": true,
    "items": 24
+  },
+  "umb": {
+   "ok": true,
+   "items": 31
   },
   "wnt": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 8855
+   "items": 8857
   },
   "tvgids": {
    "ok": true,
@@ -114,7 +114,7 @@
   "alleen op ziggosport.nl: 15-01 07:00 Ziggo Sport 6 European Tour: Team Cup Day 1",
   "alleen op ziggosport.nl: 16-01 04:30 Ziggo Sport 6 European Tour: Team Cup Day 2"
  ],
- "uitzendingen": 330,
+ "uitzendingen": 329,
  "onzeker": 20,
  "conflicten": 8,
  "toernooien": 81,

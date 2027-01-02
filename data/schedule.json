@@ -1,49 +1,25 @@
 {
- "bijgewerkt": "2027-01-02T00:52+01:00",
+ "bijgewerkt": "2027-01-02T01:50+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-02T00:52+01:00",
-  "premierleague": "2027-01-02T00:52+01:00",
-  "wta": "2027-01-02T00:52+01:00",
-  "nos": "2027-01-02T00:52+01:00",
-  "uefa": "2027-01-02T00:52+01:00",
-  "nhl": "2027-01-02T00:52+01:00",
-  "eredivisie": "2027-01-02T00:52+01:00",
-  "umb": "2027-01-02T00:52+01:00",
-  "f1": "2027-01-02T00:52+01:00",
-  "padel-kalender": "2027-01-02T00:52+01:00",
-  "wnt": "2027-01-02T00:52+01:00",
-  "viaplay": "2027-01-02T00:52+01:00",
-  "ziggosport": "2027-01-02T00:52+01:00",
-  "ziggogo": "2027-01-02T00:52+01:00",
-  "padel-schema": "2027-01-02T00:52+01:00"
+  "tvgids": "2027-01-02T01:50+01:00",
+  "premierleague": "2027-01-02T01:50+01:00",
+  "wta": "2027-01-02T01:50+01:00",
+  "nos": "2027-01-02T01:50+01:00",
+  "uefa": "2027-01-02T01:50+01:00",
+  "nhl": "2027-01-02T01:50+01:00",
+  "eredivisie": "2027-01-02T01:50+01:00",
+  "umb": "2027-01-02T01:50+01:00",
+  "f1": "2027-01-02T01:50+01:00",
+  "padel-kalender": "2027-01-02T01:50+01:00",
+  "wnt": "2027-01-02T01:50+01:00",
+  "viaplay": "2027-01-02T01:50+01:00",
+  "ziggosport": "2027-01-02T01:50+01:00",
+  "ziggogo": "2027-01-02T01:50+01:00",
+  "padel-schema": "2027-01-02T01:50+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "6aba69e49f",
-   "sport": "darts",
-   "sub": null,
-   "competitie": "WK darts",
-   "titel": "",
-   "start": "2027-01-01T19:55+01:00",
-   "eind": "2027-01-02T01:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ],
-   "partijen": [
-    "Luke Humphries – Andrew Gilding",
-    "Luke Littler – Rob Cross"
-   ]
-  },
   {
    "id": "8a7b183aaa",
    "sport": "football",
@@ -7132,28 +7108,6 @@
  ],
  "toernooien": [
   {
-   "id": "darts-2027-pdc-world-darts-championship-2027-01-01",
-   "sport": "darts",
-   "sub": null,
-   "naam": "2027 PDC World Darts Championship",
-   "start": "2027-01-01",
-   "eind": "2027-01-03",
-   "plaats": "",
-   "zenders": [
-    "Viaplay TV+",
-    "Viaplay"
-   ],
-   "uitzendingen": [
-    "30142d48d9",
-    "d1a6cfc065",
-    "6aba69e49f"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "football-live-college-football-2027-01-01",
    "sport": "football",
    "sub": null,
@@ -7188,6 +7142,26 @@
    "uitzendingen": [],
    "bron": "wta",
    "niveau": "WTA 500",
+   "lopend": true,
+   "eind_onbekend": false
+  },
+  {
+   "id": "darts-2027-pdc-world-darts-championship-2027-01-02",
+   "sport": "darts",
+   "sub": null,
+   "naam": "2027 PDC World Darts Championship",
+   "start": "2027-01-02",
+   "eind": "2027-01-03",
+   "plaats": "",
+   "zenders": [
+    "Viaplay TV+"
+   ],
+   "uitzendingen": [
+    "30142d48d9",
+    "d1a6cfc065"
+   ],
+   "bron": "gids",
+   "niveau": null,
    "lopend": true,
    "eind_onbekend": false
   },
