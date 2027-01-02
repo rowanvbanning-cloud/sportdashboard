@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2027-01-02T12:29+01:00",
+ "bijgewerkt": "2027-01-02T13:27+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2027-01-02T12:29+01:00",
-  "wta": "2027-01-02T12:29+01:00",
-  "tvgids": "2027-01-02T12:29+01:00",
-  "nos": "2027-01-02T12:29+01:00",
-  "uefa": "2027-01-02T12:29+01:00",
-  "nhl": "2027-01-02T12:29+01:00",
-  "eredivisie": "2027-01-02T12:29+01:00",
-  "umb": "2027-01-02T12:29+01:00",
-  "f1": "2027-01-02T12:29+01:00",
-  "padel-kalender": "2027-01-02T12:29+01:00",
-  "wnt": "2027-01-02T12:29+01:00",
-  "viaplay": "2027-01-02T12:29+01:00",
-  "ziggosport": "2027-01-02T12:29+01:00",
-  "ziggogo": "2027-01-02T12:29+01:00",
-  "padel-schema": "2027-01-02T12:29+01:00"
+  "premierleague": "2027-01-02T13:27+01:00",
+  "wta": "2027-01-02T13:27+01:00",
+  "tvgids": "2027-01-02T13:27+01:00",
+  "nos": "2027-01-02T13:27+01:00",
+  "uefa": "2027-01-02T13:27+01:00",
+  "nhl": "2027-01-02T13:27+01:00",
+  "eredivisie": "2027-01-02T13:27+01:00",
+  "umb": "2027-01-02T13:27+01:00",
+  "f1": "2027-01-02T13:27+01:00",
+  "padel-kalender": "2027-01-02T13:27+01:00",
+  "wnt": "2027-01-02T13:27+01:00",
+  "viaplay": "2027-01-02T13:27+01:00",
+  "ziggosport": "2027-01-02T13:27+01:00",
+  "ziggogo": "2027-01-02T13:27+01:00",
+  "padel-schema": "2027-01-02T13:27+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "9da5a0c8d9",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "IBU Biathlon World Cup",
-   "titel": "Pokljuka : Relay, Mannen",
-   "start": "2027-01-02T11:15+01:00",
-   "eind": "2027-01-02T12:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "01a30b8e75",
    "sport": "voetbal",
@@ -7085,7 +7064,6 @@
     "221a7919c9",
     "5e3c84f18a",
     "68010c86d2",
-    "9da5a0c8d9",
     "3e03ab528b",
     "53e0196261",
     "9f3c81a3f6",
