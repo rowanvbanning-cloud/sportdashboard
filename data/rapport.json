@@ -1,35 +1,23 @@
 {
- "run": "2027-01-02T15:23+01:00",
+ "run": "2027-01-02T16:21+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "nos": {
    "ok": true,
-   "items": 41
-  },
-  "premierleague": {
-   "ok": true,
-   "items": 60
-  },
-  "uefa": {
-   "ok": true,
-   "items": 0
+   "items": 39
   },
   "nhl": {
    "ok": true,
    "items": 158
   },
-  "eredivisie": {
+  "uefa": {
    "ok": true,
-   "items": 306
-  },
-  "wta": {
-   "ok": true,
-   "items": 35
+   "items": 0
   },
   "padel-kalender": {
-   "ok": true,
-   "items": 24
-  },
-  "f1": {
    "ok": true,
    "items": 24
   },
@@ -37,9 +25,21 @@
    "ok": true,
    "items": 31
   },
+  "premierleague": {
+   "ok": false,
+   "fout": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
+  },
   "wnt": {
    "ok": true,
    "items": 44
+  },
+  "wta": {
+   "ok": false,
+   "fout": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "viaplay": {
    "ok": true,

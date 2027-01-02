@@ -1,47 +1,28 @@
 {
- "bijgewerkt": "2027-01-02T15:23+01:00",
+ "bijgewerkt": "2027-01-02T16:21+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [],
+ "bronnen_uitgevallen": [
+  "premierleague",
+  "wta"
+ ],
  "laatst_goed": {
   "premierleague": "2027-01-02T15:23+01:00",
   "wta": "2027-01-02T15:23+01:00",
-  "tvgids": "2027-01-02T15:23+01:00",
-  "nos": "2027-01-02T15:23+01:00",
-  "uefa": "2027-01-02T15:23+01:00",
-  "nhl": "2027-01-02T15:23+01:00",
-  "eredivisie": "2027-01-02T15:23+01:00",
-  "umb": "2027-01-02T15:23+01:00",
-  "f1": "2027-01-02T15:23+01:00",
-  "padel-kalender": "2027-01-02T15:23+01:00",
-  "wnt": "2027-01-02T15:23+01:00",
-  "viaplay": "2027-01-02T15:23+01:00",
-  "ziggosport": "2027-01-02T15:23+01:00",
-  "ziggogo": "2027-01-02T15:23+01:00",
-  "padel-schema": "2027-01-02T15:23+01:00"
+  "tvgids": "2027-01-02T16:21+01:00",
+  "nos": "2027-01-02T16:21+01:00",
+  "uefa": "2027-01-02T16:21+01:00",
+  "nhl": "2027-01-02T16:21+01:00",
+  "eredivisie": "2027-01-02T16:21+01:00",
+  "umb": "2027-01-02T16:21+01:00",
+  "f1": "2027-01-02T16:21+01:00",
+  "padel-kalender": "2027-01-02T16:21+01:00",
+  "wnt": "2027-01-02T16:21+01:00",
+  "viaplay": "2027-01-02T16:21+01:00",
+  "ziggosport": "2027-01-02T16:21+01:00",
+  "ziggogo": "2027-01-02T16:21+01:00",
+  "padel-schema": "2027-01-02T16:21+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "6d101696b7",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "Rayo Vallecano - Atlético Madrid",
-   "start": "2027-01-02T13:55+01:00",
-   "eind": "2027-01-02T16:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
-   ]
-  },
   {
    "id": "20d6d2926b",
    "sport": "schaatsen",
@@ -52,8 +33,7 @@
    "eind": "2027-01-02T17:45+01:00",
    "tijd_volgt": false,
    "zenders": [
-    "NPO 3",
-    "NOS Live"
+    "NPO 3"
    ],
    "soort": "live",
    "gratis": true,
@@ -61,8 +41,7 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids",
-    "nos"
+    "tvgids"
    ]
   },
   {
@@ -117,11 +96,11 @@
    }
   },
   {
-   "id": "58b4e83fb4",
+   "id": "9934f0165d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich Town",
+   "titel": "Arsenal - Ipswich",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -133,8 +112,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -155,17 +133,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
   {
-   "id": "f2f928ad7d",
+   "id": "c1a9b2587e",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull City",
+   "titel": "Sunderland - Hull",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -177,8 +154,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -202,8 +178,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -227,10 +202,29 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
+  },
+  {
+   "id": "5301d7aa72",
+   "sport": "schaatsen",
+   "sub": null,
+   "competitie": "Kijk hier live mee naar de NK marathonschaatsen (m)",
+   "titel": "",
+   "start": "2027-01-02T16:09+01:00",
+   "eind": null,
+   "tijd_volgt": false,
+   "zenders": [
+    "NOS Live"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "nos"
+   ]
   },
   {
    "id": "74efe5128c",
@@ -252,26 +246,6 @@
     "ziggogo",
     "tvgids",
     "ziggosport"
-   ]
-  },
-  {
-   "id": "5919ad89c5",
-   "sport": "schaatsen",
-   "sub": null,
-   "competitie": "NK marathonschaatsen (m)",
-   "titel": "",
-   "start": "2027-01-02T16:15+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
    ]
   },
   {
@@ -400,8 +374,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-02T18:30+01:00"
   },
@@ -1031,8 +1004,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-03T15:00+01:00"
   },
@@ -1253,8 +1225,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-03T17:30+01:00"
   },
@@ -2078,8 +2049,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2100,17 +2070,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "8ac848df00",
+   "id": "ff0a4b1fb7",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Nottingham Forest - Hull City",
+   "titel": "Nottingham Forest - Hull",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
@@ -2122,8 +2091,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2148,8 +2116,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2240,7 +2207,8 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2027-01-05T21:15+01:00"
+   "aftrap": "2027-01-05T21:15+01:00",
+   "bewaard": "2027-01-02T15:23+01:00"
   },
   {
    "id": "938fb8d320",
@@ -2654,6 +2622,28 @@
    ]
   },
   {
+   "id": "de6d130034",
+   "sport": "voetbal",
+   "sub": null,
+   "competitie": "Premier League",
+   "titel": "Everton - Aston Villa",
+   "start": "2027-01-06T18:10+01:00",
+   "eind": "2027-01-06T20:25+01:00",
+   "tijd_volgt": false,
+   "zenders": [
+    "Viaplay TV+",
+    "Viaplay TV"
+   ],
+   "soort": "live",
+   "gratis": true,
+   "status": "bevestigd",
+   "afwijking": null,
+   "bronnen": [
+    "ziggogo",
+    "tvgids"
+   ]
+  },
+  {
    "id": "f0c08da9ed",
    "sport": "voetbal",
    "sub": null,
@@ -2692,17 +2682,16 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
   {
-   "id": "a3314f2cd8",
+   "id": "a53f9f9096",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Fulham - Tottenham Hotspur",
+   "titel": "Fulham - Tottenham",
    "start": "2027-01-06T20:20+01:00",
    "eind": "2027-01-06T23:00+01:00",
    "tijd_volgt": false,
@@ -2714,8 +2703,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -2740,8 +2728,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -2794,11 +2781,11 @@
    }
   },
   {
-   "id": "faffdcc19b",
+   "id": "7a29b979d2",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Leeds United - Manchester City",
+   "titel": "Leeds - Man City",
    "start": "2027-01-06T21:05+01:00",
    "eind": "2027-01-06T23:45+01:00",
    "tijd_volgt": false,
@@ -2810,8 +2797,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-06T21:15+01:00"
   },
@@ -3140,8 +3126,7 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay",
-    "premierleague"
+    "viaplay"
    ],
    "aftrap": "2027-01-07T21:00+01:00"
   },
@@ -7130,7 +7115,7 @@
     "20d6d2926b",
     "a2051afa75",
     "d956abf238",
-    "5919ad89c5",
+    "5301d7aa72",
     "dc85e65deb"
    ],
    "bron": "gids",
