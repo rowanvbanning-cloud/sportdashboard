@@ -1,10 +1,6 @@
 {
- "run": "2027-01-02T09:35+01:00",
+ "run": "2027-01-02T10:33+01:00",
  "bronnen": {
-  "nos": {
-   "ok": true,
-   "items": 39
-  },
   "premierleague": {
    "ok": true,
    "items": 60
@@ -13,13 +9,17 @@
    "ok": true,
    "items": 306
   },
-  "nhl": {
+  "nos": {
    "ok": true,
-   "items": 158
+   "items": 39
   },
   "uefa": {
    "ok": true,
    "items": 0
+  },
+  "nhl": {
+   "ok": true,
+   "items": 158
   },
   "wta": {
    "ok": true,
@@ -29,13 +29,13 @@
    "ok": true,
    "items": 24
   },
-  "f1": {
-   "ok": true,
-   "items": 24
-  },
   "umb": {
    "ok": true,
    "items": 31
+  },
+  "f1": {
+   "ok": true,
+   "items": 24
   },
   "wnt": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "ziggogo": {
    "ok": true,
-   "items": 8949
+   "items": 8952
   },
   "tvgids": {
    "ok": true,
