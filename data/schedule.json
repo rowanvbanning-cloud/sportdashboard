@@ -1,26 +1,23 @@
 {
- "bijgewerkt": "2027-01-02T16:21+01:00",
+ "bijgewerkt": "2027-01-02T17:19+01:00",
  "update_mislukt": false,
- "bronnen_uitgevallen": [
-  "premierleague",
-  "wta"
- ],
+ "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2027-01-02T15:23+01:00",
-  "wta": "2027-01-02T15:23+01:00",
-  "tvgids": "2027-01-02T16:21+01:00",
-  "nos": "2027-01-02T16:21+01:00",
-  "uefa": "2027-01-02T16:21+01:00",
-  "nhl": "2027-01-02T16:21+01:00",
-  "eredivisie": "2027-01-02T16:21+01:00",
-  "umb": "2027-01-02T16:21+01:00",
-  "f1": "2027-01-02T16:21+01:00",
-  "padel-kalender": "2027-01-02T16:21+01:00",
-  "wnt": "2027-01-02T16:21+01:00",
-  "viaplay": "2027-01-02T16:21+01:00",
-  "ziggosport": "2027-01-02T16:21+01:00",
-  "ziggogo": "2027-01-02T16:21+01:00",
-  "padel-schema": "2027-01-02T16:21+01:00"
+  "premierleague": "2027-01-02T17:19+01:00",
+  "wta": "2027-01-02T17:19+01:00",
+  "tvgids": "2027-01-02T17:19+01:00",
+  "nos": "2027-01-02T17:19+01:00",
+  "uefa": "2027-01-02T17:19+01:00",
+  "nhl": "2027-01-02T17:19+01:00",
+  "eredivisie": "2027-01-02T17:19+01:00",
+  "umb": "2027-01-02T17:19+01:00",
+  "f1": "2027-01-02T17:19+01:00",
+  "padel-kalender": "2027-01-02T17:19+01:00",
+  "wnt": "2027-01-02T17:19+01:00",
+  "viaplay": "2027-01-02T17:19+01:00",
+  "ziggosport": "2027-01-02T17:19+01:00",
+  "ziggogo": "2027-01-02T17:19+01:00",
+  "padel-schema": "2027-01-02T17:19+01:00"
  },
  "uitzendingen": [
   {
@@ -45,62 +42,11 @@
    ]
   },
   {
-   "id": "f4e2b7336c",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Serie A",
-   "titel": "Fiorentina - Lazio",
-   "start": "2027-01-02T14:55+01:00",
-   "eind": "2027-01-02T17:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 2",
-    "Ziggo Sport"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
-   ],
-   "vanaf": {
-    "Ziggo Sport": "16:00"
-   }
-  },
-  {
-   "id": "59bc0c7280",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Innsbruck: HS128 Mannen: Kwalificatie",
-   "start": "2027-01-02T15:02+01:00",
-   "eind": "2027-01-02T17:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2",
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "tvgids.nl: 15:25",
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ],
-   "vanaf": {
-    "Eurosport 1": "16:15"
-   }
-  },
-  {
-   "id": "9934f0165d",
+   "id": "58b4e83fb4",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich",
+   "titel": "Arsenal - Ipswich Town",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -112,7 +58,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -133,16 +80,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
   {
-   "id": "c1a9b2587e",
+   "id": "f2f928ad7d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull",
+   "titel": "Sunderland - Hull City",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -154,7 +102,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -178,7 +127,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -202,7 +152,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T16:00+01:00"
   },
@@ -374,7 +325,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-02T18:30+01:00"
   },
@@ -1004,7 +956,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T15:00+01:00"
   },
@@ -1225,7 +1178,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-03T17:30+01:00"
   },
@@ -2049,7 +2003,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2070,16 +2025,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
   {
-   "id": "ff0a4b1fb7",
+   "id": "8ac848df00",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Nottingham Forest - Hull",
+   "titel": "Nottingham Forest - Hull City",
    "start": "2027-01-05T20:20+01:00",
    "eind": "2027-01-05T23:00+01:00",
    "tijd_volgt": false,
@@ -2091,7 +2047,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2116,7 +2073,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-05T20:30+01:00"
   },
@@ -2207,8 +2165,7 @@
    "bronnen": [
     "premierleague"
    ],
-   "aftrap": "2027-01-05T21:15+01:00",
-   "bewaard": "2027-01-02T15:23+01:00"
+   "aftrap": "2027-01-05T21:15+01:00"
   },
   {
    "id": "938fb8d320",
@@ -2622,28 +2579,6 @@
    ]
   },
   {
-   "id": "de6d130034",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Everton - Aston Villa",
-   "start": "2027-01-06T18:10+01:00",
-   "eind": "2027-01-06T20:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+",
-    "Viaplay TV"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
    "id": "f0c08da9ed",
    "sport": "voetbal",
    "sub": null,
@@ -2682,16 +2617,17 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
   {
-   "id": "a53f9f9096",
+   "id": "a3314f2cd8",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Fulham - Tottenham",
+   "titel": "Fulham - Tottenham Hotspur",
    "start": "2027-01-06T20:20+01:00",
    "eind": "2027-01-06T23:00+01:00",
    "tijd_volgt": false,
@@ -2703,7 +2639,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -2728,7 +2665,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T20:30+01:00"
   },
@@ -2781,11 +2719,11 @@
    }
   },
   {
-   "id": "7a29b979d2",
+   "id": "faffdcc19b",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Leeds - Man City",
+   "titel": "Leeds United - Manchester City",
    "start": "2027-01-06T21:05+01:00",
    "eind": "2027-01-06T23:45+01:00",
    "tijd_volgt": false,
@@ -2797,7 +2735,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-06T21:15+01:00"
   },
@@ -3126,7 +3065,8 @@
    "bronnen": [
     "ziggogo",
     "tvgids",
-    "viaplay"
+    "viaplay",
+    "premierleague"
    ],
    "aftrap": "2027-01-07T21:00+01:00"
   },
@@ -6970,11 +6910,10 @@
    "eind": "2027-01-06",
    "plaats": "",
    "zenders": [
-    "Eurosport 2",
-    "Eurosport 1"
+    "Eurosport 1",
+    "Eurosport 2"
    ],
    "uitzendingen": [
-    "59bc0c7280",
     "9911a3f25f",
     "a580966a5a",
     "6ecbc5fd13",
