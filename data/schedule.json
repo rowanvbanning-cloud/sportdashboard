@@ -1,46 +1,25 @@
 {
- "bijgewerkt": "2027-01-02T05:42+01:00",
+ "bijgewerkt": "2027-01-02T06:41+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "tvgids": "2027-01-02T05:42+01:00",
-  "premierleague": "2027-01-02T05:42+01:00",
-  "wta": "2027-01-02T05:42+01:00",
-  "nos": "2027-01-02T05:42+01:00",
-  "uefa": "2027-01-02T05:42+01:00",
-  "nhl": "2027-01-02T05:42+01:00",
-  "eredivisie": "2027-01-02T05:42+01:00",
-  "umb": "2027-01-02T05:42+01:00",
-  "f1": "2027-01-02T05:42+01:00",
-  "padel-kalender": "2027-01-02T05:42+01:00",
-  "wnt": "2027-01-02T05:42+01:00",
-  "viaplay": "2027-01-02T05:42+01:00",
-  "ziggosport": "2027-01-02T05:42+01:00",
-  "ziggogo": "2027-01-02T05:42+01:00",
-  "padel-schema": "2027-01-02T05:42+01:00"
+  "tvgids": "2027-01-02T06:41+01:00",
+  "premierleague": "2027-01-02T06:41+01:00",
+  "wta": "2027-01-02T06:41+01:00",
+  "nos": "2027-01-02T06:41+01:00",
+  "uefa": "2027-01-02T06:41+01:00",
+  "nhl": "2027-01-02T06:41+01:00",
+  "eredivisie": "2027-01-02T06:41+01:00",
+  "umb": "2027-01-02T06:41+01:00",
+  "f1": "2027-01-02T06:41+01:00",
+  "padel-kalender": "2027-01-02T06:41+01:00",
+  "wnt": "2027-01-02T06:41+01:00",
+  "viaplay": "2027-01-02T06:41+01:00",
+  "ziggosport": "2027-01-02T06:41+01:00",
+  "ziggogo": "2027-01-02T06:41+01:00",
+  "padel-schema": "2027-01-02T06:41+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "d1849cc7b4",
-   "sport": "football",
-   "sub": null,
-   "competitie": "CFP Quarterfinal at the Rose Bowl",
-   "titel": "Wake Forest - Texas",
-   "start": "2027-01-02T02:00+01:00",
-   "eind": "2027-01-02T05:51+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "ESPN 4"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "7c08f620fc",
    "sport": "wintersport",
@@ -7205,8 +7184,7 @@
    "uitzendingen": [
     "3641ea9fbb",
     "e1cf79a370",
-    "b99a1470a3",
-    "d1849cc7b4"
+    "b99a1470a3"
    ],
    "bron": "gids",
    "niveau": null,
