@@ -1,85 +1,25 @@
 {
- "bijgewerkt": "2027-01-02T18:17+01:00",
+ "bijgewerkt": "2027-01-02T19:15+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2027-01-02T18:17+01:00",
-  "wta": "2027-01-02T18:17+01:00",
-  "tvgids": "2027-01-02T18:17+01:00",
-  "nos": "2027-01-02T18:17+01:00",
-  "uefa": "2027-01-02T18:17+01:00",
-  "nhl": "2027-01-02T18:17+01:00",
-  "eredivisie": "2027-01-02T18:17+01:00",
-  "umb": "2027-01-02T18:17+01:00",
-  "f1": "2027-01-02T18:17+01:00",
-  "padel-kalender": "2027-01-02T18:17+01:00",
-  "wnt": "2027-01-02T18:17+01:00",
-  "viaplay": "2027-01-02T18:17+01:00",
-  "ziggosport": "2027-01-02T18:17+01:00",
-  "ziggogo": "2027-01-02T18:17+01:00",
-  "padel-schema": "2027-01-02T18:17+01:00"
+  "premierleague": "2027-01-02T19:15+01:00",
+  "wta": "2027-01-02T19:15+01:00",
+  "tvgids": "2027-01-02T19:15+01:00",
+  "nos": "2027-01-02T19:15+01:00",
+  "uefa": "2027-01-02T19:15+01:00",
+  "nhl": "2027-01-02T19:15+01:00",
+  "eredivisie": "2027-01-02T19:15+01:00",
+  "umb": "2027-01-02T19:15+01:00",
+  "f1": "2027-01-02T19:15+01:00",
+  "padel-kalender": "2027-01-02T19:15+01:00",
+  "wnt": "2027-01-02T19:15+01:00",
+  "viaplay": "2027-01-02T19:15+01:00",
+  "ziggosport": "2027-01-02T19:15+01:00",
+  "ziggogo": "2027-01-02T19:15+01:00",
+  "padel-schema": "2027-01-02T19:15+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "9934f0165d",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich",
-   "start": "2027-01-02T15:50+01:00",
-   "eind": "2027-01-02T18:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
-  {
-   "id": "18e278eb4e",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Nottingham Forest - Fulham",
-   "start": "2027-01-02T15:50+01:00",
-   "eind": "2027-01-02T18:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
-  {
-   "id": "c1a9b2587e",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Sunderland - Hull",
-   "start": "2027-01-02T15:50+01:00",
-   "eind": "2027-01-02T18:30+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "viaplay"
-   ]
-  },
   {
    "id": "c782e31b4a",
    "sport": "voetbal",
@@ -98,27 +38,6 @@
    "afwijking": null,
    "bronnen": [
     "viaplay"
-   ]
-  },
-  {
-   "id": "9911a3f25f",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Ski Jumping",
-   "titel": "Innsbruck: HS128 Mannen: Kwalificatie",
-   "start": "2027-01-02T17:30+01:00",
-   "eind": "2027-01-02T19:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
    ]
   },
   {
@@ -278,26 +197,6 @@
    "afwijking": null,
    "bronnen": [
     "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "a801aba91e",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "Vierschansentoernooi Innsbruck (m)",
-   "titel": "Kwalificaties",
-   "start": "2027-01-02T20:15+01:00",
-   "eind": "2027-01-02T21:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "onzeker",
-   "afwijking": "alleen in tvgids.nl",
-   "bronnen": [
     "tvgids"
    ]
   },
@@ -6783,32 +6682,6 @@
    "eind_onbekend": false
   },
   {
-   "id": "wintersport-fis-ski-jumping-2027-01-02",
-   "sport": "wintersport",
-   "sub": null,
-   "naam": "FIS Ski Jumping",
-   "start": "2027-01-02",
-   "eind": "2027-01-06",
-   "plaats": "",
-   "zenders": [
-    "Eurosport 1",
-    "Eurosport 2"
-   ],
-   "uitzendingen": [
-    "9911a3f25f",
-    "a580966a5a",
-    "6ecbc5fd13",
-    "0873d0b34b",
-    "f5634af792",
-    "4393caed5d",
-    "a801aba91e"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "football-live-college-football-2027-01-02",
    "sport": "football",
    "sub": null,
@@ -7081,6 +6954,29 @@
     "c937e93ffa",
     "dc3440cc5f",
     "144dbd42b0"
+   ],
+   "bron": "gids",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "wintersport-fis-ski-jumping-2027-01-03",
+   "sport": "wintersport",
+   "sub": null,
+   "naam": "FIS Ski Jumping",
+   "start": "2027-01-03",
+   "eind": "2027-01-06",
+   "plaats": "",
+   "zenders": [
+    "Eurosport 1"
+   ],
+   "uitzendingen": [
+    "a580966a5a",
+    "6ecbc5fd13",
+    "0873d0b34b",
+    "f5634af792",
+    "4393caed5d"
    ],
    "bron": "gids",
    "niveau": null,

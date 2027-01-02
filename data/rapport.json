@@ -1,6 +1,10 @@
 {
- "run": "2027-01-02T18:17+01:00",
+ "run": "2027-01-02T19:15+01:00",
  "bronnen": {
+  "eredivisie": {
+   "ok": true,
+   "items": 306
+  },
   "premierleague": {
    "ok": true,
    "items": 60
@@ -13,10 +17,6 @@
    "ok": true,
    "items": 158
   },
-  "eredivisie": {
-   "ok": true,
-   "items": 306
-  },
   "uefa": {
    "ok": true,
    "items": 0
@@ -25,11 +25,11 @@
    "ok": true,
    "items": 35
   },
-  "padel-kalender": {
+  "f1": {
    "ok": true,
    "items": 24
   },
-  "f1": {
+  "padel-kalender": {
    "ok": true,
    "items": 24
   },
@@ -114,9 +114,9 @@
   "alleen op ziggosport.nl: 15-01 07:00 Ziggo Sport 6 European Tour: Team Cup Day 1",
   "alleen op ziggosport.nl: 16-01 04:30 Ziggo Sport 6 European Tour: Team Cup Day 2"
  ],
- "uitzendingen": 313,
- "onzeker": 20,
- "conflicten": 10,
+ "uitzendingen": 308,
+ "onzeker": 19,
+ "conflicten": 8,
  "toernooien": 81,
  "ongeldig": []
 }
