@@ -1,52 +1,31 @@
 {
- "bijgewerkt": "2027-01-02T17:19+01:00",
+ "bijgewerkt": "2027-01-02T18:17+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2027-01-02T17:19+01:00",
-  "wta": "2027-01-02T17:19+01:00",
-  "tvgids": "2027-01-02T17:19+01:00",
-  "nos": "2027-01-02T17:19+01:00",
-  "uefa": "2027-01-02T17:19+01:00",
-  "nhl": "2027-01-02T17:19+01:00",
-  "eredivisie": "2027-01-02T17:19+01:00",
-  "umb": "2027-01-02T17:19+01:00",
-  "f1": "2027-01-02T17:19+01:00",
-  "padel-kalender": "2027-01-02T17:19+01:00",
-  "wnt": "2027-01-02T17:19+01:00",
-  "viaplay": "2027-01-02T17:19+01:00",
-  "ziggosport": "2027-01-02T17:19+01:00",
-  "ziggogo": "2027-01-02T17:19+01:00",
-  "padel-schema": "2027-01-02T17:19+01:00"
+  "premierleague": "2027-01-02T18:17+01:00",
+  "wta": "2027-01-02T18:17+01:00",
+  "tvgids": "2027-01-02T18:17+01:00",
+  "nos": "2027-01-02T18:17+01:00",
+  "uefa": "2027-01-02T18:17+01:00",
+  "nhl": "2027-01-02T18:17+01:00",
+  "eredivisie": "2027-01-02T18:17+01:00",
+  "umb": "2027-01-02T18:17+01:00",
+  "f1": "2027-01-02T18:17+01:00",
+  "padel-kalender": "2027-01-02T18:17+01:00",
+  "wnt": "2027-01-02T18:17+01:00",
+  "viaplay": "2027-01-02T18:17+01:00",
+  "ziggosport": "2027-01-02T18:17+01:00",
+  "ziggogo": "2027-01-02T18:17+01:00",
+  "padel-schema": "2027-01-02T18:17+01:00"
  },
  "uitzendingen": [
   {
-   "id": "20d6d2926b",
-   "sport": "schaatsen",
-   "sub": null,
-   "competitie": "Speed Skating",
-   "titel": "NK Marathonschaatsen",
-   "start": "2027-01-02T14:35+01:00",
-   "eind": "2027-01-02T17:45+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "NPO 3"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "58b4e83fb4",
+   "id": "9934f0165d",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Arsenal - Ipswich Town",
+   "titel": "Arsenal - Ipswich",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -58,10 +37,8 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-02T16:00+01:00"
+    "viaplay"
+   ]
   },
   {
    "id": "18e278eb4e",
@@ -80,17 +57,15 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-02T16:00+01:00"
+    "viaplay"
+   ]
   },
   {
-   "id": "f2f928ad7d",
+   "id": "c1a9b2587e",
    "sport": "voetbal",
    "sub": null,
    "competitie": "Premier League",
-   "titel": "Sunderland - Hull City",
+   "titel": "Sunderland - Hull",
    "start": "2027-01-02T15:50+01:00",
    "eind": "2027-01-02T18:30+01:00",
    "tijd_volgt": false,
@@ -102,101 +77,7 @@
    "status": "bevestigd",
    "afwijking": null,
    "bronnen": [
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-02T16:00+01:00"
-  },
-  {
-   "id": "1dd77c661b",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Brentford - Crystal Palace",
-   "start": "2027-01-02T15:55+01:00",
-   "eind": "2027-01-02T18:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV",
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-02T16:00+01:00"
-  },
-  {
-   "id": "9f4a821e2c",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Premier League",
-   "titel": "Liverpool - Coventry City",
-   "start": "2027-01-02T15:55+01:00",
-   "eind": "2027-01-02T18:00+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Viaplay TV+",
-    "Viaplay"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "viaplay",
-    "premierleague"
-   ],
-   "aftrap": "2027-01-02T16:00+01:00"
-  },
-  {
-   "id": "5301d7aa72",
-   "sport": "schaatsen",
-   "sub": null,
-   "competitie": "Kijk hier live mee naar de NK marathonschaatsen (m)",
-   "titel": "",
-   "start": "2027-01-02T16:09+01:00",
-   "eind": null,
-   "tijd_volgt": false,
-   "zenders": [
-    "NOS Live"
-   ],
-   "soort": "live",
-   "gratis": true,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "nos"
-   ]
-  },
-  {
-   "id": "74efe5128c",
-   "sport": "voetbal",
-   "sub": null,
-   "competitie": "Spanish Primera Division Soccer",
-   "titel": "Levante UD - Valencia CF",
-   "start": "2027-01-02T16:10+01:00",
-   "eind": "2027-01-02T18:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Ziggo Sport 3"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids",
-    "ziggosport"
+    "viaplay"
    ]
   },
   {
@@ -7039,30 +6920,6 @@
    "eind_onbekend": true
   },
   {
-   "id": "schaatsen-speed-skating-2027-01-02",
-   "sport": "schaatsen",
-   "sub": null,
-   "naam": "Speed Skating",
-   "start": "2027-01-02",
-   "eind": "2027-01-10",
-   "plaats": "",
-   "zenders": [
-    "NPO 3",
-    "NOS Live"
-   ],
-   "uitzendingen": [
-    "20d6d2926b",
-    "a2051afa75",
-    "d956abf238",
-    "5301d7aa72",
-    "dc85e65deb"
-   ],
-   "bron": "gids",
-   "niveau": null,
-   "lopend": true,
-   "eind_onbekend": false
-  },
-  {
    "id": "tennis-2027-asb-classic-tennis-2027-01-03",
    "sport": "tennis",
    "sub": null,
@@ -7363,6 +7220,28 @@
    "zenders": [],
    "uitzendingen": [],
    "bron": "wnt",
+   "niveau": null,
+   "lopend": false,
+   "eind_onbekend": false
+  },
+  {
+   "id": "schaatsen-speed-skating-2027-01-08",
+   "sport": "schaatsen",
+   "sub": null,
+   "naam": "Speed Skating",
+   "start": "2027-01-08",
+   "eind": "2027-01-10",
+   "plaats": "",
+   "zenders": [
+    "NPO 3",
+    "NOS Live"
+   ],
+   "uitzendingen": [
+    "a2051afa75",
+    "d956abf238",
+    "dc85e65deb"
+   ],
+   "bron": "gids",
    "niveau": null,
    "lopend": false,
    "eind_onbekend": false
