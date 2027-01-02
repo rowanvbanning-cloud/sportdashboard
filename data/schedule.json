@@ -1,67 +1,25 @@
 {
- "bijgewerkt": "2027-01-02T10:33+01:00",
+ "bijgewerkt": "2027-01-02T11:31+01:00",
  "update_mislukt": false,
  "bronnen_uitgevallen": [],
  "laatst_goed": {
-  "premierleague": "2027-01-02T10:33+01:00",
-  "wta": "2027-01-02T10:33+01:00",
-  "tvgids": "2027-01-02T10:33+01:00",
-  "nos": "2027-01-02T10:33+01:00",
-  "uefa": "2027-01-02T10:33+01:00",
-  "nhl": "2027-01-02T10:33+01:00",
-  "eredivisie": "2027-01-02T10:33+01:00",
-  "umb": "2027-01-02T10:33+01:00",
-  "f1": "2027-01-02T10:33+01:00",
-  "padel-kalender": "2027-01-02T10:33+01:00",
-  "wnt": "2027-01-02T10:33+01:00",
-  "viaplay": "2027-01-02T10:33+01:00",
-  "ziggosport": "2027-01-02T10:33+01:00",
-  "ziggogo": "2027-01-02T10:33+01:00",
-  "padel-schema": "2027-01-02T10:33+01:00"
+  "premierleague": "2027-01-02T11:31+01:00",
+  "wta": "2027-01-02T11:31+01:00",
+  "tvgids": "2027-01-02T11:31+01:00",
+  "nos": "2027-01-02T11:31+01:00",
+  "uefa": "2027-01-02T11:31+01:00",
+  "nhl": "2027-01-02T11:31+01:00",
+  "eredivisie": "2027-01-02T11:31+01:00",
+  "umb": "2027-01-02T11:31+01:00",
+  "f1": "2027-01-02T11:31+01:00",
+  "padel-kalender": "2027-01-02T11:31+01:00",
+  "wnt": "2027-01-02T11:31+01:00",
+  "viaplay": "2027-01-02T11:31+01:00",
+  "ziggosport": "2027-01-02T11:31+01:00",
+  "ziggogo": "2027-01-02T11:31+01:00",
+  "padel-schema": "2027-01-02T11:31+01:00"
  },
  "uitzendingen": [
-  {
-   "id": "7c08f620fc",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Alpine Skiing",
-   "titel": "Kranjska Gora: Reuzenslalom: Run 1 Mannen",
-   "start": "2027-01-02T09:45+01:00",
-   "eind": "2027-01-02T11:15+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 1"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
-  {
-   "id": "baa48fc779",
-   "sport": "wintersport",
-   "sub": null,
-   "competitie": "FIS Cross-Country Skiing World Cup",
-   "titel": "Les Rousses: Mannen 20km Massastart Klassiek",
-   "start": "2027-01-02T10:15+01:00",
-   "eind": "2027-01-02T11:25+01:00",
-   "tijd_volgt": false,
-   "zenders": [
-    "Eurosport 2"
-   ],
-   "soort": "live",
-   "gratis": false,
-   "status": "bevestigd",
-   "afwijking": null,
-   "bronnen": [
-    "ziggogo",
-    "tvgids"
-   ]
-  },
   {
    "id": "9da5a0c8d9",
    "sport": "wintersport",
@@ -7118,7 +7076,6 @@
     "Eurosport 1"
    ],
    "uitzendingen": [
-    "baa48fc779",
     "41710f466c",
     "7098a1cf51",
     "5d27c1bbf5",
@@ -7136,12 +7093,11 @@
     "224413d072",
     "fc7fcfbecf",
     "007dbacc3d",
-    "7c08f620fc",
-    "0110c9238b",
     "f037ecc375",
     "c0e7c1b244",
     "c937e93ffa",
     "dc3440cc5f",
+    "0110c9238b",
     "144dbd42b0"
    ],
    "bron": "gids",
